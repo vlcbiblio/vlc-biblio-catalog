@@ -6,4 +6,9 @@
 .city-status { flex-basis:100%; overflow-wrap:anywhere; }
 .city-status:empty { display:none; }
 select.language-toggle { width:auto; min-width:66px; flex-shrink:0; padding:7px; }
+.city-bar [data-city-locale] { display:none; }
+html:not([data-city-locale]) .city-bar [data-city-locale="ru"],
+html[data-city-locale="ru"] .city-bar [data-city-locale="ru"],
+html[data-city-locale="es"] .city-bar [data-city-locale="es"],
+html[data-city-locale="en"] .city-bar [data-city-locale="en"] { display:inline; }
 @media(max-width:560px) { .city-bar { gap:6px; padding:10px; } .city-bar > span:first-child { flex-basis:100%; } }

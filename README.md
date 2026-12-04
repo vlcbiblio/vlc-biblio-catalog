@@ -18,10 +18,16 @@ Checks: `python -X utf8 -m unittest test_cities test_english_dictionary test_gen
 
 - Valencia keeps the existing catalog and all existing book URLs. `/valencia/`
   opens it explicitly, even after Barcelona was selected.
-- `/barcelona/` has its own empty catalog and event section. It never loads
-  `data/books.js` or Valencia contacts. `data/cities/barcelona.js` is the separate
-  public payload; adding books later also requires a Barcelona catalog renderer,
-  reviewed categories and explicit local ordering routes before publication.
+- `/barcelona/` and its event, archive, selection and information pages are generated
+  from the same root HTML templates by `generate_catalog_site.py`. Styles, layout
+  and catalogue controls are shared. Its empty payload is `data/cities/barcelona.js`;
+  local RU/ES/EN text is in `data/cities/barcelona-content.json` (the corresponding
+  JS file is generated). Unknown contacts and order routes stay unavailable.
+  Add reviewed local books and explicit local ordering routes before publication.
+- City labels are present as ASCII HTML entities in the initial document. The head
+  script selects their language before paint; CSS keeps other languages hidden.
+  Labels stay readable when JavaScript is delayed or disabled. Rebuild after edits
+  to the templates so the generated city and book pages stay in sync.
 - The city selector remembers the choice in this browser. The common home URL
   follows that preference; direct Valencia book/event links remain direct links.
   `?city=valencia` and `?city=barcelona` explicitly select a city on the home URL.

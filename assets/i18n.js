@@ -790,6 +790,7 @@
   };
 
   function t(key, fallback) {
+    if (Object.hasOwn(window.BIBLIO_CITY_COPY?.[locale] || {}, key)) return window.BIBLIO_CITY_COPY[locale][key];
     if (locale === "en" && Object.hasOwn(en, key)) return en[key];
     if (locale === "ru" && Object.hasOwn(ru, key)) return ru[key];
     if (locale === "es" && Object.hasOwn(es, key)) return es[key];
@@ -845,10 +846,18 @@
   }
 
   function withLanguage(href) {
-    if (locale !== "en" && !supported.has(requestedLocale)) return href;
     const url = new URL(href, document.baseURI);
-    if (url.origin === location.origin) url.searchParams.set("lang", locale);
-    return url.href;
+    let changed = false;
+    if (url.origin === location.origin && document.documentElement.dataset.biblioCity === "barcelona") {
+      const base = new URL("./", document.baseURI);
+      for (const page of ["events.html", "events-archive.html", "new-year.html", "privacy.html", "legal.html"]) {
+        if (url.pathname === base.pathname + page) { url.pathname = base.pathname + "barcelona/" + page; changed = true; break; }
+      }
+    }
+    if (url.origin === location.origin && (locale === "en" || supported.has(requestedLocale))) {
+      url.searchParams.set("lang", locale); changed = true;
+    }
+    return changed ? url.href : href;
   }
 
   // Keep the chosen language on dynamic book links, including when storage is blocked.

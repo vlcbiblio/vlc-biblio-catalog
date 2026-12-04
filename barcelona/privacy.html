@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="../" />
+    <meta name="description" content="Политика конфиденциальности VLC Biblio — каталога книг на русском языке в Валенсии." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/privacy.html" />
+    <title data-i18n="privacy.pageTitle">Privacidad | VLC Biblio</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f4ee;
+        --ink: #26231f;
+        --muted: #716b63;
+        --line: #ddd4c5;
+        --paper: #fffdf8;
+        --blue: #315f86;
+        --shadow: 0 14px 36px rgba(38, 35, 31, 0.1);
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      .page {
+        width: min(840px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 28px 0 44px;
+      }
+
+      .top-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 18px;
+      }
+
+      .back,
+      .privacy a {
+        color: var(--blue);
+        font-weight: 700;
+      }
+
+      .back {
+        display: inline-flex;
+        text-decoration: none;
+      }
+
+      .back:hover,
+      .privacy a:hover { text-decoration: underline; }
+
+      .language-toggle {
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        color: var(--ink);
+        background: var(--paper);
+        cursor: pointer;
+        font: inherit;
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      .language-toggle:hover,
+      .language-toggle:focus-visible { background: rgba(49, 95, 134, 0.07); }
+
+      .privacy {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        box-shadow: var(--shadow);
+        padding: 28px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(32px, 6vw, 52px);
+        line-height: 1.05;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 18px;
+        line-height: 1.25;
+      }
+
+      p,
+      li {
+        color: #4d473f;
+        font-size: 15px;
+        line-height: 1.58;
+      }
+
+      p { margin: 0 0 14px; }
+      ul { margin: 0 0 16px; padding-left: 20px; }
+
+      .muted {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      @media (max-width: 560px) {
+        .page {
+          width: min(100% - 20px, 840px);
+          padding-top: 18px;
+        }
+
+        .privacy { padding: 20px; }
+      }
+    </style>
+    <link rel="stylesheet" href="./assets/cities.css?v=shared-city-20261205-1" />
+    <script src="./assets/cities.js?v=shared-city-20261205-1"></script>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="city-bar" data-city-selector aria-label="City"><span><span data-city-locale="ru">&#1042;&#1072;&#1096; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Tu ciudad</span><span data-city-locale="en">Your city</span></span><a href="./?city=valencia" data-city="valencia"><span data-city-locale="ru">&#1042;&#1072;&#1083;&#1077;&#1085;&#1089;&#1080;&#1103;</span><span data-city-locale="es">Val&#232;ncia</span><span data-city-locale="en">Valencia</span></a><a href="./barcelona/" data-city="barcelona" aria-current="location"><span data-city-locale="ru">&#1041;&#1072;&#1088;&#1089;&#1077;&#1083;&#1086;&#1085;&#1072;</span><span data-city-locale="es">Barcelona</span><span data-city-locale="en">Barcelona</span></a><button type="button"><span data-city-locale="ru">&#1054;&#1087;&#1088;&#1077;&#1076;&#1077;&#1083;&#1080;&#1090;&#1100; &#1084;&#1086;&#1081; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Detectar mi ciudad</span><span data-city-locale="en">Detect my city</span></button><span class="city-status" role="status"></span></nav>
+      <div class="top-nav">
+        <a class="back" href="./barcelona/" data-i18n="catalog.back">← Volver al catálogo</a>
+        <button class="language-toggle" type="button" data-language-toggle aria-label="Cambiar el idioma a ruso">RU</button>
+      </div>
+      <article class="privacy">
+        <h1 data-i18n="privacy.title">Privacidad</h1>
+        <p class="muted" data-i18n="privacy.updated">Última actualización: 15 de noviembre de 2026</p>
+
+        <p data-i18n="privacy.intro">
+          VLC Biblio mantiene un catálogo público y un bot de Telegram para entregar libros a la
+          biblioteca Pilar Faus y prestar temporalmente libros entre participantes.
+        </p>
+
+        <h2 data-i18n="privacy.controller.title">Responsable del tratamiento</h2>
+        <p data-i18n-html="privacy.controller.p">
+          VLC Biblio es una iniciativa ciudadana y cultural comunitaria sin ánimo de lucro con sede en
+          Valencia (España). Para cualquier consulta o ejercicio de derechos de protección de datos,
+          puedes dirigirte a <a href="mailto:freetemplatespaula@gmail.com">freetemplatespaula@gmail.com</a> o contactar
+          a través de Telegram en <a href="https://t.me/bibliotecavlc" target="_blank" rel="noreferrer">@bibliotecavlc</a>.
+        </p>
+
+        <h2 data-i18n="privacy.public.title">Sitio web público</h2>
+        <p data-i18n="privacy.public.p1">
+          Este sitio es un catálogo estático. No utiliza píxeles publicitarios ni formularios de
+          registro, y solo activa la analítica web si aceptas expresamente las cookies de medición.
+        </p>
+        <p data-i18n="privacy.public.p2">
+          El catálogo publica información bibliográfica sobre los libros: título, autor, ISBN, editorial,
+          año, descripción, estado, fecha de actualización y un enlace para solicitar el libro mediante
+          Telegram. Los nombres, identificadores de Telegram y de chat, las fotografías originales
+          de los usuarios y las notas internas no se publican en el catálogo.
+        </p>
+
+        <h2 data-i18n="privacy.analytics.title">Analítica web (Google Analytics 4)</h2>
+        <p data-i18n="privacy.analytics.p1">
+          Con tu consentimiento previo (Google Consent Mode v2), el sitio utiliza Google Analytics 4 para
+          medir las visitas diarias y entender en qué paso del proceso de solicitud de libros se detienen
+          las personas usuarias (consulta de ficha, añadido a la cesta, apertura de la cesta y clic hacia
+          el bot de Telegram).
+        </p>
+        <p data-i18n="privacy.analytics.p2">
+          La personalización publicitaria está desactivada y las cookies de analítica no se cargan si
+          rechazas el aviso o aún no has elegido. Puedes cambiar o retirar tu consentimiento en cualquier
+          momento:
+        </p>
+        <p>
+          <button class="language-toggle" style="width: auto; padding: 0 14px;" type="button" onclick="window.BiblioAnalytics && window.BiblioAnalytics.openConsent()" data-i18n="privacy.analytics.manage">Cambiar preferencias de analítica</button>
+        </p>
+
+        <h2 data-i18n="privacy.lists.title">Cesta y favoritos</h2>
+        <p data-i18n="privacy.lists.p1">
+          La cesta y los favoritos se guardan en el almacenamiento local de tu navegador
+          (localStorage). Solo se conservan los identificadores de los libros seleccionados. Las
+          listas siguen disponibles al cerrar y volver a abrir el sitio en ese navegador; serán
+          distintas en otro dispositivo o navegador. No están vinculadas a tu cuenta de Telegram
+          ni se envían al equipo del proyecto. Puedes eliminar un libro desde la lista
+          correspondiente o borrar todas las listas guardadas eliminando los datos del sitio en la
+          configuración del navegador.
+        </p>
+        <p data-i18n="privacy.lists.p2">
+          Añadir un libro a la cesta o a favoritos no crea una solicitud ni reserva el libro. Al
+          pulsar el botón para solicitar libros mediante Telegram, los números de los libros del
+          pedido seleccionado se transmiten al bot a través del enlace. El bot comprueba su
+          disponibilidad y pide que confirmes el envío. La cesta no se vacía automáticamente al
+          abrir el bot.
+        </p>
+
+        <h2 data-i18n="privacy.external.title">Servicios externos y recursos locales</h2>
+        <p data-i18n="privacy.external.p1">
+          Todas las portadas de los libros se alojan y sirven localmente como recursos estáticos optimizados
+          en formato WebP desde el propio sitio web. No se realizan conexiones automáticas a servidores de librerías
+          ni plataformas externas en terceros países al visualizar las imágenes. Los enlaces a Telegram, Instagram, YouTube
+          y Google Maps solo se abren cuando el usuario los pulsa de forma voluntaria.
+        </p>
+        <p data-i18n="privacy.external.p2">
+          Las páginas del catálogo y de los libros cargan el script oficial de Telegram desde
+          telegram.org para que los botones que abren el bot funcionen dentro de la aplicación de
+          Telegram. La cesta solo se transmite al bot después de pulsar el botón de solicitud.
+        </p>
+
+        <h2 data-i18n="privacy.bot.title">Bot de Telegram</h2>
+        <p data-i18n="privacy.bot.intro">
+          Si utilizas el bot de Telegram, este puede recibir y almacenar los datos necesarios para
+          tramitar la solicitud:
+        </p>
+        <ul>
+          <li data-i18n="privacy.bot.li1">identificador de usuario y de chat de Telegram, nombre de usuario y nombre visible;</li>
+          <li data-i18n="privacy.bot.li2">fotografías de libros, mensajes de texto y resultados de OCR;</li>
+          <li data-i18n="privacy.bot.li3">datos del libro, estado de tramitación y solicitudes de préstamo y devolución.</li>
+        </ul>
+        <p data-i18n="privacy.bot.p">
+          Estos datos son necesarios para procesar las fotografías, preparar la ficha del libro,
+          enviar el resultado al usuario, trasladar la solicitud a los administradores y, cuando
+          sea necesario, poner en contacto a la persona propietaria con quien solicita el libro.
+        </p>
+
+        <h2 data-i18n="privacy.sharing.title">Publicación y comunicación de datos</h2>
+        <p data-i18n="privacy.sharing.p">
+          Un libro solo aparece en el catálogo público después de su revisión. En el caso de los
+          libros particulares, la ficha pública no muestra a la persona propietaria. Su nombre de
+          usuario de Telegram solo se comunica a quien solicita el libro después de que la persona
+          propietaria acepte entregarlo.
+        </p>
+
+        <h2 data-i18n="privacy.retention.title">Plazos de conservación</h2>
+        <p data-i18n="privacy.retention.p">
+          Las fotografías originales, las solicitudes JSON recibidas, los mensajes y los textos
+          obtenidos por OCR se eliminan del archivo de trabajo 90 días después de su tramitación.
+          Las solicitudes de préstamo se conservan hasta que finalizan; se eliminan 90 días después
+          de la devolución del libro o del rechazo por parte de un administrador o de la persona
+          propietaria. Los identificadores de chat de los administradores solo se conservan mientras
+          estos permanezcan en la lista autorizada.
+        </p>
+
+        <h2 data-i18n="privacy.p2p.title">Préstamo entre particulares y exención de responsabilidad</h2>
+        <p data-i18n="privacy.p2p.p">
+          VLC Biblio opera como un catálogo cultural y punto de encuentro comunitario. En el caso de libros
+          pertenecientes a colecciones privadas o bibliotecas colaboradoras (por ejemplo, TOMA), el préstamo
+          temporal se acuerda directamente entre las personas participantes. VLC Biblio no ejerce custodia física
+          ni asume responsabilidad por pérdida, deterioro o falta de devolución de los ejemplares prestados entre particulares.
+        </p>
+
+        <h2 data-i18n="privacy.rights.title">Tus derechos</h2>
+        <p data-i18n="privacy.rights.intro">
+          De conformidad con el Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD),
+          tienes derecho a ejercitar los siguientes derechos respecto a tus datos personales:
+        </p>
+        <ul>
+          <li data-i18n="privacy.rights.access"><strong>Acceso:</strong> consultar qué datos personales tuyos están siendo tratados.</li>
+          <li data-i18n="privacy.rights.rectification"><strong>Rectificación:</strong> solicitar la corrección de datos inexactos o incompletos.</li>
+          <li data-i18n="privacy.rights.erasure"><strong>Supresión:</strong> pedir la eliminación de tus datos cuando ya no sean necesarios.</li>
+          <li data-i18n="privacy.rights.limitation"><strong>Limitación del tratamiento:</strong> solicitar la suspensión temporal del tratamiento en los supuestos previstos por la ley.</li>
+          <li data-i18n="privacy.rights.portability"><strong>Portabilidad:</strong> recibir los datos personales que nos hayas facilitado en formato estructurado y de lectura mecánica.</li>
+          <li data-i18n="privacy.rights.opposition"><strong>Oposición:</strong> oponerte al tratamiento de tus datos personales.</li>
+          <li data-i18n="privacy.rights.withdrawal"><strong>Retirada del consentimiento:</strong> revocar los consentimientos otorgados en cualquier momento, sin efectos retroactivos.</li>
+        </ul>
+        <p data-i18n-html="privacy.rights.exercise">
+          Para ejercer cualquiera de estos derechos, puedes escribir a <a href="mailto:freetemplatespaula@gmail.com">freetemplatespaula@gmail.com</a>,
+          al bot de Telegram <a href="https://t.me/VLS_Biblio_bot" target="_blank" rel="noreferrer">@VLS_Biblio_bot</a>
+          o al chat del proyecto <a href="https://t.me/bibliotecavlc" target="_blank" rel="noreferrer">@bibliotecavlc</a>.
+        </p>
+
+        <h2 data-i18n="privacy.dpa.title">Autoridad de control competente</h2>
+        <p data-i18n-html="privacy.dpa.p">
+          Si consideras que el tratamiento de tus datos no se ajusta a la normativa de protección de datos,
+          tienes derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>
+          a través de su sede electrónica en <a href="https://www.aepd.es" target="_blank" rel="noreferrer">www.aepd.es</a>
+          o por correo postal en C/ Jorge Juan, 6, 28001 Madrid.
+        </p>
+
+        <h2 data-i18n="privacy.contact.title">Contacto</h2>
+        <p data-i18n-html="privacy.contact.p">
+          Para cualquier consulta sobre privacidad y datos, escribe al equipo de VLC Biblio por correo electrónico
+          a <a href="mailto:freetemplatespaula@gmail.com">freetemplatespaula@gmail.com</a> o por Telegram a
+          <a href="https://t.me/bibliotecavlc" target="_blank" rel="noreferrer">@bibliotecavlc</a>.
+        </p>
+
+        <p class="muted" style="margin-top: 24px;">
+          <a href="./barcelona/legal.html" data-i18n="privacy.toLegal">Consultar el Aviso Legal y Condiciones de Uso →</a>
+        </p>
+      </article>
+    </main>
+    <script src="./data/cities/barcelona-content.js?v=shared-city-20261205-1"></script>
+    <script src="./assets/i18n.js?v=shared-city-20261205-1"></script>
+    <script src="./assets/analytics.js?v=analytics-1"></script>
+  </body>
+</html>

@@ -7,6 +7,12 @@
   const valid = value => ["valencia", "barcelona"].includes(value);
   const current = location.pathname.startsWith(new URL("barcelona/", root).pathname) ? "barcelona" : "valencia";
   const query = new URLSearchParams(location.search);
+  // This script runs in <head>, before the browser can paint the static selector.
+  let initialLanguage = query.get("lang");
+  if (!["ru", "es", "en"].includes(initialLanguage)) {
+    try { initialLanguage = localStorage.getItem("vlc-biblio:language"); } catch { /* Default below. */ }
+  }
+  document.documentElement.dataset.cityLocale = ["ru", "es", "en"].includes(initialLanguage) ? initialLanguage : "ru";
   const explicit = query.get("city");
   const isHome = location.pathname === root.pathname || location.pathname === new URL("index.html", root).pathname;
   let saved;
@@ -31,8 +37,9 @@
   if (current === "barcelona" || !isHome || query.has("book")) remember(current);
 
   function init() {
-    const es = window.BiblioI18n?.locale === "es";
-    const en = window.BiblioI18n?.locale === "en";
+    const locale = window.BiblioI18n?.locale || document.documentElement.dataset.cityLocale;
+    const es = locale === "es";
+    const en = locale === "en";
     const text = (ru, spanish, english) => en ? english : es ? spanish : ru;
     const names = { valencia: text("Валенсия", "València", "Valencia"), barcelona: text("Барселона", "Barcelona", "Barcelona") };
     const bar = document.querySelector("[data-city-selector]") || document.createElement("nav");

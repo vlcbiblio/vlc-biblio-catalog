@@ -78,7 +78,7 @@ class CityTests(unittest.TestCase):
     def test_spanish_and_mobile_layout(self):
         self.page.goto(self.base + "/barcelona/")
         self.page.locator("[data-language-select]").select_option("es")
-        expect(self.page.locator("h1")).to_have_text("Libros en ruso en Barcelona")
+        expect(self.page.locator("h1")).to_contain_text("libros en ruso en Barcelona")
         expect(self.page.locator(".city-bar")).to_contain_text("Tu ciudad")
         for width in [390, 1280]:
             self.page.set_viewport_size({"width": width, "height": 900})
@@ -168,10 +168,10 @@ class CityTests(unittest.TestCase):
         self.page.get_by_role("button", name="Detect my city").click()
         expect(self.page.locator(".city-status a")).to_contain_text("Near Barcelona")
         self.page.locator(".city-status a").click()
-        expect(self.page.locator("h1")).to_have_text("Russian books in Barcelona")
+        expect(self.page.locator("h1")).to_contain_text("Russian books in Barcelona")
         expect(self.page.locator("#totalCount")).to_have_text("0")
         self.page.goto(self.base + "/")
-        expect(self.page.locator("h1")).to_have_text("Russian books in Barcelona")
+        expect(self.page.locator("h1")).to_contain_text("Russian books in Barcelona")
         self.page.goto(self.base + "/valencia/?lang=en")
         expect(self.page.locator("#catalog-title")).to_contain_text("Russian books in Valencia")
 
@@ -181,7 +181,7 @@ class CityTests(unittest.TestCase):
                               ("privacy.html", "Privacy"), ("legal.html", "Legal notice"),
                               ("new-year.html", "New Year book selection"), ("barcelona/", "Russian books in Barcelona")]:
             self.page.goto(self.base + "/" + path + "?lang=en")
-            expect(self.page.locator("h1")).to_have_text(heading)
+            expect(self.page.locator("h1")).to_contain_text(heading)
             for value in self.page.locator("[data-i18n], [data-i18n-html], [data-city-copy]").all_text_contents():
                 self.assertIsNone(re.search(r"[А-Яа-яЁё]", value), (path, value))
             for width in [390, 1280]:
@@ -190,6 +190,61 @@ class CityTests(unittest.TestCase):
             if path == "barcelona/":
                 self.page.set_viewport_size({"width": 390, "height": 844})
                 self.page.screenshot(path=str(Path.home() / "biblio-barcelona-en-390.png"), full_page=True)
+
+    def test_barcelona_uses_the_same_layout_and_styles(self):
+        for width in [390, 1280]:
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.page.goto(self.base + "/?city=valencia&lang=ru")
+            styles = self.page.locator("head style").all_text_contents()
+            sections = self.page.locator("main > section").evaluate_all("nodes => nodes.map(node => node.className)")
+            self.page.goto(self.base + "/barcelona/?lang=ru")
+            self.assertEqual(self.page.locator("head style").all_text_contents(), styles)
+            self.assertEqual(self.page.locator("main > section").evaluate_all("nodes => nodes.map(node => node.className)"), sections)
+            expect(self.page.locator(".brand-plaque")).to_be_visible()
+            expect(self.page.locator(".site-menu")).to_be_visible()
+            expect(self.page.locator("#grid .book")).to_have_count(0)
+            expect(self.page.locator("#latestGrid .latest-card")).to_have_count(0)
+            expect(self.page.locator("#latestGrid .empty")).to_be_visible()
+            expect(self.page.locator("#empty")).to_contain_text("пока нет книг")
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            self.page.screenshot(path=str(Path.home() / f"biblio-shared-barcelona-{width}.png"), full_page=True)
+        self.page.goto(self.base + "/barcelona/events-archive.html?lang=en")
+        expect(self.page.locator(".event-card")).to_have_count(0)
+        expect(self.page.locator("main")).to_contain_text("No events have been published yet")
+        self.page.goto(self.base + "/barcelona/new-year.html?lang=en")
+        expect(self.page.locator("#grid .book")).to_have_count(0)
+        self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS"), [])
+
+    def test_city_labels_are_correct_before_localization_and_after_reload(self):
+        def capture(route):
+            prefix = "window.selectorBeforeI18n = document.querySelector('[data-city-selector]').innerText;\n"
+            source = (Path(__file__).parent / "assets/i18n.js").read_text(encoding="utf-8")
+            route.fulfill(content_type="application/javascript", body=prefix + source)
+        self.context.route("**/assets/i18n.js*", capture)
+        for locale, label in [("ru", "Ваш город"), ("es", "Tu ciudad"), ("en", "Your city")]:
+            self.page.goto(self.base + "/barcelona/?lang=" + locale)
+            before = self.page.evaluate("window.selectorBeforeI18n")
+            self.assertIn(label, before)
+            self.assertNotIn("??", before)
+            self.assertEqual(" ".join(before.split()), " ".join(self.page.locator(".city-bar").inner_text().split()))
+            self.page.reload()
+            self.assertIn(label, self.page.evaluate("window.selectorBeforeI18n"))
+        self.page.goto(self.base + "/?city=valencia")
+        self.assertIn("Your city", self.page.evaluate("window.selectorBeforeI18n"))
+
+    def test_city_labels_and_empty_catalog_without_javascript(self):
+        context = self.browser.new_context(java_script_enabled=False)
+        try:
+            page = context.new_page()
+            page.goto(self.base + "/barcelona/")
+            expect(page.locator('[data-city="barcelona"]')).to_have_attribute("aria-current", "location")
+            self.assertIn("Барселона", page.locator(".city-bar").inner_text())
+            self.assertNotIn("??", page.locator(".city-bar").inner_text())
+            expect(page.locator("#totalCount")).to_have_text("0")
+            expect(page.locator("#latestGrid")).to_contain_text("пока нет книг")
+            expect(page.locator("#latestGrid .empty")).to_be_visible()
+        finally:
+            context.close()
 
 
 if __name__ == "__main__":

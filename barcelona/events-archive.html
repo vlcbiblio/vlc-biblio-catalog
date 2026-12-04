@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="../" />
+    <meta name="description" content="Архив прошедших встреч и книжных мероприятий на русском языке в Валенсии от VLC Biblio." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/events-archive.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content="VLC Biblio — Книги в Валенсии" />
+    <meta property="og:title" content="Архив встреч VLC Biblio в Валенсии | Книги в Валенсии" />
+    <meta property="og:description" content="Прошедшие литературные встречи и книжные клубы на русском языке в Валенсии." />
+    <meta property="og:url" content="https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/events-archive.html" />
+    <meta property="og:image" content="https://vlcbiblio.github.io/vlc-biblio-catalog/assets/vlc-biblio-hero.jpg" />
+    <title data-i18n="events.archive.pageTitle">Archivo de encuentros | VLC Biblio</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f4ee;
+        --ink: #26231f;
+        --muted: #716b63;
+        --line: #ddd4c5;
+        --paper: #fffdf8;
+        --green: #2f6f5e;
+        --blue: #315f86;
+        --shadow: 0 14px 36px rgba(38, 35, 31, 0.1);
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      .page { width: min(1040px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 44px; }
+      .page-tools { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+
+      .back { color: var(--blue); font-weight: 700; text-decoration: none; }
+      .back:hover { text-decoration: underline; }
+
+      .language-toggle {
+        min-width: 42px;
+        min-height: 36px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--paper);
+        color: var(--ink);
+        cursor: pointer;
+        font-weight: 800;
+      }
+
+      .back:focus-visible,
+      .language-toggle:focus-visible,
+      .primary-link:focus-visible,
+      .secondary-link:focus-visible,
+      .event-contacts a:focus-visible,
+      .event-support a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+      h1,
+      h2,
+      h3 { font-family: Georgia, "Times New Roman", serif; }
+      h1 { margin: 0 0 10px; font-size: clamp(34px, 6vw, 52px); line-height: 1.05; }
+      h2 { margin: 30px 0 12px; font-size: 24px; }
+      h3 { margin: 0 0 8px; font-size: clamp(21px, 3vw, 27px); line-height: 1.15; }
+      .lead { max-width: 680px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.55; }
+
+      .event-list { margin: 0; padding: 0; list-style: none; }
+      .event-card {
+        display: grid;
+        grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+        gap: 28px;
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        box-shadow: var(--shadow);
+      }
+
+      .event-poster { margin: 0; }
+      .event-poster img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: #f1d9f1;
+      }
+
+      .event-content { min-width: 0; }
+      .event-heading { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 16px; align-items: start; }
+
+      .event-date {
+        display: flex;
+        min-height: 88px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        align-self: start;
+        border: 1px solid rgba(47, 111, 94, 0.25);
+        border-radius: 7px;
+        background: #f3eee4;
+        color: var(--green);
+        text-align: center;
+      }
+
+      .event-date strong { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 400; line-height: 1; }
+      .event-date span { font-size: 11px; font-weight: 800; letter-spacing: 0.1em; }
+      .event-description { margin: 0 0 18px; color: var(--muted); line-height: 1.55; }
+      .event-meta { display: grid; gap: 7px; margin: 18px 0; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .event-meta div { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 10px; }
+      .event-meta dt { color: var(--muted); font-size: 12px; font-weight: 800; }
+      .event-meta dd { margin: 0; font-size: 14px; line-height: 1.4; }
+      .event-note { margin: 0 0 14px; font-size: 13px; font-weight: 700; }
+
+      .event-program { margin: 18px 0; }
+      .event-program h4,
+      .event-contacts h4 { margin: 0 0 9px; font-size: 15px; }
+      .event-program ul { display: grid; gap: 7px; margin: 0; padding-left: 20px; line-height: 1.45; }
+
+      .event-actions { display: flex; flex-wrap: wrap; gap: 9px; margin: 16px 0; }
+      .secondary-link {
+        display: inline-flex;
+        min-height: 40px;
+        align-items: center;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        color: var(--blue);
+        padding: 8px 13px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .secondary-link:hover { border-color: var(--blue); }
+      .event-contacts { padding: 14px 16px; border-radius: 7px; background: #f3eee4; }
+      .event-contacts p { margin: 6px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+      .event-contacts a,
+      .event-support a { color: var(--blue); font-weight: 700; text-decoration: none; }
+      .event-contacts a:hover,
+      .event-support a:hover { text-decoration: underline; }
+      .event-support { margin: 14px 0 0; padding-left: 13px; border-left: 3px solid var(--green); color: var(--muted); font-size: 13px; line-height: 1.5; }
+
+      .primary-link {
+        display: inline-flex;
+        min-height: 40px;
+        align-items: center;
+        border-radius: 6px;
+        background: var(--green);
+        color: #fff;
+        padding: 8px 13px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      @media (max-width: 560px) {
+        .page { width: min(100% - 20px, 1040px); padding-top: 18px; }
+        .event-card { grid-template-columns: 1fr; gap: 16px; padding: 16px; }
+        .event-heading { grid-template-columns: 70px minmax(0, 1fr); gap: 12px; }
+        .event-date { width: 70px; min-height: 76px; }
+        .event-meta div { grid-template-columns: 1fr; gap: 2px; }
+        .event-actions { display: grid; grid-template-columns: 1fr; }
+        .primary-link, .secondary-link { width: 100%; min-height: 44px; justify-content: center; }
+      }
+    </style>
+    <link rel="stylesheet" href="./assets/cities.css?v=shared-city-20261205-1" />
+    <script src="./assets/cities.js?v=shared-city-20261205-1"></script>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="city-bar" data-city-selector aria-label="City"><span><span data-city-locale="ru">&#1042;&#1072;&#1096; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Tu ciudad</span><span data-city-locale="en">Your city</span></span><a href="./?city=valencia" data-city="valencia"><span data-city-locale="ru">&#1042;&#1072;&#1083;&#1077;&#1085;&#1089;&#1080;&#1103;</span><span data-city-locale="es">Val&#232;ncia</span><span data-city-locale="en">Valencia</span></a><a href="./barcelona/" data-city="barcelona" aria-current="location"><span data-city-locale="ru">&#1041;&#1072;&#1088;&#1089;&#1077;&#1083;&#1086;&#1085;&#1072;</span><span data-city-locale="es">Barcelona</span><span data-city-locale="en">Barcelona</span></a><button type="button"><span data-city-locale="ru">&#1054;&#1087;&#1088;&#1077;&#1076;&#1077;&#1083;&#1080;&#1090;&#1100; &#1084;&#1086;&#1081; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Detectar mi ciudad</span><span data-city-locale="en">Detect my city</span></button><span class="city-status" role="status"></span></nav>
+      <div class="page-tools">
+        <a class="back" href="./barcelona/" data-i18n="catalog.back">← Volver al catálogo</a>
+        <button class="language-toggle" type="button" data-language-toggle aria-label="Cambiar el idioma a ruso">RU</button>
+      </div>
+
+      <header>
+        <h1 data-i18n="events.archive.heading">Archivo de encuentros</h1>
+        <p class="lead" data-i18n="events.archive.intro">Прошедшие встречи о книгах, чтении и сообществе в Барселоне.</p>
+      </header>
+
+      <nav class="event-actions" aria-label="Encuentros" data-i18n-aria-label="events.heading">
+        <a class="secondary-link" href="./barcelona/events.html" data-i18n="events.heading">Encuentros</a>
+        <a class="secondary-link" href="./barcelona/events-archive.html" aria-current="page" data-i18n="events.archive.heading">Archivo de encuentros</a>
+      </nav>
+
+      <section aria-labelledby="past-title">
+        <h2 id="past-title" data-i18n="events.archive.past">Encuentros anteriores</h2>
+        <ol class="event-list"></ol><p class="empty" style="display:block" data-i18n="city.noEvents">Пока нет опубликованных встреч.</p>
+      </section>
+      <footer class="site-footer" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; gap: 16px;">
+        <a class="secondary-link" href="./barcelona/legal.html" data-i18n="catalog.nav.legal">Aviso legal</a>
+        <a class="secondary-link" href="./barcelona/privacy.html" data-i18n="catalog.nav.privacy">Privacidad</a>
+      </footer>
+    </main>
+    <script src="./data/cities/barcelona-content.js?v=shared-city-20261205-1"></script>
+    <script src="./assets/i18n.js?v=shared-city-20261205-1"></script>
+    <script src="./assets/analytics.js?v=analytics-1"></script>
+  </body>
+</html>

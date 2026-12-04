@@ -4,7 +4,8 @@
 
   const books = Array.isArray(window.BIBLIO_BOOKS) ? window.BIBLIO_BOOKS : [];
   const byId = new Map(books.map((book) => [String(book.id), book]));
-  const prefix = `vlc-biblio:shelf:v1:${new URL("./", document.baseURI).pathname}:`;
+  const shelfPath = new URL(document.documentElement.dataset.biblioCity === "barcelona" ? "./barcelona/" : "./", document.baseURI).pathname;
+  const prefix = `vlc-biblio:shelf:v1:${shelfPath}:`;
   const limits = { orderBooks: 30, startLength: 64, savedBooks: 2000 };
   const defaultOrderBot = "VLS_Biblio_bot";
   const lists = { cart: [], favorites: [] };

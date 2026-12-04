@@ -15,6 +15,98 @@ from book_categories import apply_categories, load_records, refresh_payload, sta
 SITE_URL = "https://vlcbiblio.github.io/vlc-biblio-catalog/"
 BOOK_ID_PATTERN = re.compile(r"^[A-Za-z0-9_-]{1,128}$")
 GENERATED_BOOK_PATTERN = re.compile(r"^b-[0-9a-f]{12}\.html$")
+CITY_TEMPLATES = ("index.html", "events.html", "events-archive.html", "new-year.html", "privacy.html", "legal.html")
+
+
+def city_navigation(city="valencia"):
+    """Readable static labels, with the selected language visible before first paint."""
+    def labels(ru, es, en):
+        return "".join(
+            f'<span data-city-locale="{locale}">{html.escape(label).encode("ascii", "xmlcharrefreplace").decode("ascii")}</span>'
+            for locale, label in (("ru", ru), ("es", es), ("en", en))
+        )
+    current = lambda name: ' aria-current="location"' if city == name else ""
+    return (
+        '<nav class="city-bar" data-city-selector aria-label="City">'
+        f'<span>{labels("Ваш город", "Tu ciudad", "Your city")}</span>'
+        f'<a href="./?city=valencia" data-city="valencia"{current("valencia")}>{labels("Валенсия", "València", "Valencia")}</a>'
+        f'<a href="./barcelona/" data-city="barcelona"{current("barcelona")}>{labels("Барселона", "Barcelona", "Barcelona")}</a>'
+        f'<button type="button">{labels("Определить мой город", "Detectar mi ciudad", "Detect my city")}</button>'
+        '<span class="city-status" role="status"></span></nav>'
+    )
+
+
+def update_city_navigation(root):
+    for path in root.glob("*.html"):
+        source = path.read_text(encoding="utf-8")
+        updated = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation(), source, flags=re.DOTALL)
+        if updated != source:
+            path.write_text(updated, encoding="utf-8")
+
+
+def write_city_pages(root):
+    """Derive Barcelona from the Valencia templates, never from a separate design."""
+    content_path = root / "data/cities/barcelona-content.json"
+    if not content_path.is_file():
+        return []
+    translations = json.loads(content_path.read_text(encoding="utf-8"))
+    (root / "data/cities/barcelona-content.js").write_text(
+        "window.BIBLIO_CITY_COPY = " + json.dumps(translations, ensure_ascii=True) + ";\n", encoding="utf-8"
+    )
+    city_dir = root / "barcelona"
+    city_dir.mkdir(exist_ok=True)
+    generated = []
+    for filename in CITY_TEMPLATES:
+        template_path = root / filename
+        if not template_path.is_file():
+            continue
+        source = template_path.read_text(encoding="utf-8")
+        source = source.replace('<html lang="ru">', '<html lang="ru" data-biblio-city="barcelona">', 1)
+        source = source.replace('<meta name="viewport" content="width=device-width, initial-scale=1" />',
+                                '<meta name="viewport" content="width=device-width, initial-scale=1" />\n    <base href="../" />', 1)
+        source = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation("barcelona"), source, flags=re.DOTALL)
+        source = re.sub(r'<script type="application/ld\+json">.*?</script>', '', source, flags=re.DOTALL)
+        source = re.sub(r'(?<=src=")\./data/books\.js\?[^"\s]+', './data/cities/barcelona.js?v=shared-city-20261205-1', source)
+        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=shared-city-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
+        # Links and back links stay in the selected city; common assets use <base>.
+        for page in CITY_TEMPLATES:
+            source = source.replace(f'href="./{page}"', f'href="./barcelona/{page}"')
+        source = source.replace('href="./"', 'href="./barcelona/"')
+        source = re.sub(r'href="#([^"]*)"', r'href="./barcelona/#\1"', source)
+        public_url = SITE_URL + "barcelona/" + ("" if filename == "index.html" else filename)
+        source = re.sub(r'(<link rel="canonical" href=")[^"]+', lambda m: m[1] + public_url, source, count=1)
+        source = re.sub(r'(<meta property="og:url" content=")[^"]+', lambda m: m[1] + public_url, source)
+        source = re.sub(r'<!-- LATEST_BOOKS_START -->.*?<!-- LATEST_BOOKS_END -->',
+                        '<!-- LATEST_BOOKS_START --><!-- LATEST_BOOKS_END --><p class="empty" style="display:block" data-i18n="city.noBooks">' + html.escape(translations["ru"]["city.noBooks"]) + '</p>', source, flags=re.DOTALL)
+        source = re.sub(r'(<strong id="(?:totalCount|exchangeCount)">)\d+', r'\g<1>0', source)
+        if filename in ("events.html", "events-archive.html"):
+            source = re.sub(r'(<ol class="event-list"[^>]*>).*?(</ol>)', r'\1\2', source, flags=re.DOTALL)
+            source = source.replace('</ol>', '</ol><p class="empty" style="display:block" data-i18n="city.noEvents">' + html.escape(translations["ru"]["city.noEvents"]) + '</p>')
+        if filename == "index.html":
+            source = re.sub(r'<title>.*?</title>', '<title data-i18n="catalog.pageTitle">' + html.escape(translations["ru"]["catalog.pageTitle"]) + '</title>', source, count=1)
+            source = re.sub(r'(<meta name="description" content=")[^"]+', lambda m: m[1] + html.escape(translations["ru"]["catalog.description"], quote=True), source, count=1)
+            # Keep the same blocks, but do not invent Barcelona contacts or order routes.
+            source = re.sub(r'<div class="instagram-row">.*?</div>', '<div class="instagram-row"><span class="instagram-link" data-i18n="city.contactsPending">' + html.escape(translations["ru"]["city.contactsPending"]) + '</span></div>', source, count=1, flags=re.DOTALL)
+            def pending_link(match):
+                attrs = match[1]
+                class_match = re.search(r'class="([^"]+)"', attrs)
+                classes = class_match[1] if class_match else ""
+                return f'<span class="{classes}" aria-disabled="true" data-i18n="city.comingSoon">{html.escape(translations["ru"]["city.comingSoon"])}</span>'
+            source = re.sub(r'<a\b([^>]*href="https://t\.me/[^>]+)>.*?</a>', pending_link, source, flags=re.DOTALL)
+            source = source.replace('id="empty" data-i18n="catalog.empty"', 'id="empty" data-i18n="city.noBooks"')
+            for attribute in ("og:title", "twitter:title"):
+                source = re.sub(r'(<meta (?:property|name)="' + attribute + r'" content=")[^"]+', lambda m: m[1] + html.escape(translations["ru"]["catalog.pageTitle"], quote=True), source)
+            for attribute in ("og:description", "twitter:description"):
+                source = re.sub(r'(<meta (?:property|name)="' + attribute + r'" content=")[^"]+', lambda m: m[1] + html.escape(translations["ru"]["catalog.description"], quote=True), source)
+            source = re.sub(r'(<meta property="og:site_name" content=")[^"]+', r'\1VLC Biblio', source)
+        # Local text is correct even with JavaScript disabled or delayed.
+        for key, value in translations["ru"].items():
+            pattern = r'(<([\w-]+)\b[^>]*\bdata-i18n="' + re.escape(key) + r'"[^>]*>).*?(</\2>)'
+            source = re.sub(pattern, lambda m: m[1] + html.escape(value) + m[3], source, flags=re.DOTALL)
+        source = "\n".join(line.rstrip() for line in source.splitlines()) + "\n"
+        (city_dir / filename).write_text(source, encoding="utf-8")
+        generated.append(public_url)
+    return generated
 
 def compact(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
@@ -302,6 +394,7 @@ def update_homepage_snapshot(root: Path, books):
 
 def write_site(root: Path, books):
     root = Path(root)
+    update_city_navigation(root)
     records = load_records(root)
     refresh_payload(root, books, records)
     books = apply_categories(books, records)
@@ -318,6 +411,7 @@ def write_site(root: Path, books):
             existing.unlink()
 
     update_homepage_snapshot(root, books)
+    city_urls = write_city_pages(root)
 
     latest_dates = [
         compact(book.get("updatedAt") or book.get("addedAt"))[:10]
@@ -326,8 +420,7 @@ def write_site(root: Path, books):
     ]
     home_lastmod = max(latest_dates) if latest_dates else ""
     urls = [(SITE_URL, home_lastmod), (SITE_URL + "new-year.html", home_lastmod), (SITE_URL + "events.html", ""), (SITE_URL + "events-archive.html", ""), (SITE_URL + "privacy.html", ""), (SITE_URL + "legal.html", "")]
-    if (root / "barcelona" / "index.html").is_file():
-        urls.append((SITE_URL + "barcelona/", ""))
+    urls.extend((url, "") for url in city_urls)
     urls.extend((book_url(book), compact(book.get("updatedAt") or book.get("addedAt"))[:10]) for book in books)
     sitemap_items = []
     for url, lastmod in urls:
