@@ -1044,8 +1044,8 @@
     </style>
     <link rel="stylesheet" href="./assets/shelf.css?v=checkout-1" />
     <link rel="stylesheet" href="./assets/categories.css?v=categories-public-20261115-1" />
-    <link rel="stylesheet" href="./assets/cities.css?v=cities-1" />
-    <script src="./assets/cities.js?v=cities-1"></script>
+    <link rel="stylesheet" href="./assets/cities.css?v=english-20261205-1" />
+    <script src="./assets/cities.js?v=english-20261205-1"></script>
   </head>
   <body>
     <main class="page">
@@ -1256,10 +1256,10 @@
     <script src="./data/books.js?v=20261128163323"></script>
     <script src="./data/book-categories.js?v=f3417273b856"></script>
     <script src="./assets/category-overlay.js?v=categories-public-20261115-1"></script>
-    <script src="./assets/i18n.js?v=new-year-2026-11-27"></script>
+    <script src="./assets/i18n.js?v=english-20261205-1"></script>
     <script src="./assets/analytics.js?v=analytics-1"></script>
     <script src="./assets/category-logic.js?v=categories-public-20261115-1"></script>
-    <script src="./assets/local-categories.js?v=categories-public-20261115-1"></script>
+    <script src="./assets/local-categories.js?v=english-20261205-1"></script>
     <script src="./assets/shelf.js?v=toma-terms-2026-11-19"></script>
     <script>
       const books = Array.isArray(window.BIBLIO_BOOKS) ? window.BIBLIO_BOOKS : [];
@@ -1379,7 +1379,7 @@
           ["ISBN", book.isbn],
           [t("book.year", "Año de publicación"), book.year],
           [t("book.publisher", "Editorial"), book.publisher],
-          [t("book.updated", "Actualizado"), book.updatedAt ? new Date(book.updatedAt).toLocaleDateString(window.BiblioI18n?.locale === "ru" ? "ru" : "es-ES") : ""],
+          [t("book.updated", "Actualizado"), book.updatedAt ? new Date(book.updatedAt).toLocaleDateString(window.BiblioI18n?.locale || "ru") : ""],
         ].filter((detail) => detail && detail[1]);
 
         return details
@@ -1462,7 +1462,8 @@
       }
 
       function bookPageUrl(book) {
-        return `./books/${encodeURIComponent(book.id)}.html`;
+        const path = `./books/${encodeURIComponent(book.id)}.html`;
+        return window.BiblioI18n?.url?.(path) ?? path;
       }
 
       function currentBookFromUrl() {

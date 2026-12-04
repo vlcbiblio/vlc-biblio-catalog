@@ -5,4 +5,5 @@
 .city-bar :is(a,button):focus-visible { outline:3px solid #3869a4; outline-offset:3px; }
 .city-status { flex-basis:100%; overflow-wrap:anywhere; }
 .city-status:empty { display:none; }
+select.language-toggle { width:auto; min-width:66px; flex-shrink:0; padding:7px; }
 @media(max-width:560px) { .city-bar { gap:6px; padding:10px; } .city-bar > span:first-child { flex-basis:100%; } }

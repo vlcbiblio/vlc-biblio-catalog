@@ -2,6 +2,18 @@
 
 Static catalog prototype for VLC Biblio.
 
+## Interface languages
+
+Choose RU, ES or EN in the language selector. The choice is saved in this browser;
+`?lang=en` opens an explicit English version and also works without local storage.
+City switching and internal navigation preserve the language independently of city.
+English covers navigation, book actions, basket/favourites, categories, events,
+privacy and legal information. Book titles, authors and descriptions retain their
+original data. Translation keys are in `assets/i18n.js`; category labels are in
+`assets/local-categories.js`. No external translation service is used.
+
+Checks: `python -X utf8 -m unittest test_cities test_english_dictionary test_generate_catalog_site -v`.
+
 ## Cities
 
 - Valencia keeps the existing catalog and all existing book URLs. `/valencia/`
@@ -16,7 +28,7 @@ Static catalog prototype for VLC Biblio.
 - Geolocation runs only after clicking the detection button. It suggests the
   nearest supported city within 80 km; the reader follows the suggestion manually.
   Coordinates are neither stored nor sent to an external geolocation service.
-- City selection and RU/ES language selection are independent. Barcelona's lists
+- City selection and RU/ES/EN language selection are independent. Barcelona's lists
   use a separate path-scoped shelf key; existing Valencia lists are preserved.
 - Browser checks: `python -X utf8 -m unittest test_cities -v`.
 

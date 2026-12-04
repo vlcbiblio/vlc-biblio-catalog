@@ -77,7 +77,7 @@ class CityTests(unittest.TestCase):
 
     def test_spanish_and_mobile_layout(self):
         self.page.goto(self.base + "/barcelona/")
-        self.page.locator("[data-language-toggle]").click()
+        self.page.locator("[data-language-select]").select_option("es")
         expect(self.page.locator("h1")).to_have_text("Libros en ruso en Barcelona")
         expect(self.page.locator(".city-bar")).to_contain_text("Tu ciudad")
         for width in [390, 1280]:
@@ -131,6 +131,65 @@ class CityTests(unittest.TestCase):
         self.page.evaluate("() => { navigator.geolocation.getCurrentPosition = success => success({coords:{latitude:48.8566,longitude:2.3522}}); }")
         self.page.get_by_role("button", name="Определить мой город").click()
         expect(self.page.locator(".city-status")).to_have_text("Выберите город вручную.")
+
+    def test_english_catalog_and_book_navigation_without_storage(self):
+        self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
+        self.page.goto(self.base + "/?city=valencia&lang=en")
+        expect(self.page.locator("html")).to_have_attribute("lang", "en")
+        expect(self.page.locator("#catalog-title")).to_have_text("VLC Biblio — Russian books in Valencia")
+        expect(self.page.locator("#ageFilter option").first).to_have_text("Any age")
+        expect(self.page.locator("#genreFilter option").first).to_have_text("All genres and subjects")
+        for width in [390, 1280]:
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            self.page.screenshot(path=str(Path.home() / f"biblio-valencia-en-{width}.png"))
+        self.page.locator("#search").fill("Shelf volume 024")
+        expect(self.page.locator("#grid .book-link")).to_have_count(1)
+        self.page.locator("#grid .book-link").click()
+        expect(self.page.locator("html")).to_have_attribute("lang", "en")
+        expect(self.page.locator("#content h1")).to_have_text("Shelf volume 024")
+        expect(self.page.locator("#content")).to_contain_text("Private library")
+        self.page.locator('#content [data-shelf-toggle="cart"][data-shelf-id="test-24"]').click()
+        self.page.locator('[data-shelf-toolbar] [data-shelf-open="cart"]').click()
+        expect(self.page.locator(".shelf-dialog")).to_contain_text("Request book")
+        expect(self.page.locator(".shelf-dialog")).to_contain_text("Your browser does not allow saving")
+        self.page.locator("[data-shelf-close]").click()
+        self.page.locator("a.back").click()
+        expect(self.page.locator("html")).to_have_attribute("lang", "en")
+        self.page.locator("[data-language-select]").select_option("es")
+        expect(self.page.locator("html")).to_have_attribute("lang", "es")
+        self.page.locator("[data-language-select]").select_option("ru")
+        expect(self.page.locator("html")).to_have_attribute("lang", "ru")
+
+    def test_english_city_switch_and_geolocation(self):
+        self.context.grant_permissions(["geolocation"])
+        self.context.set_geolocation({"latitude": 41.3874, "longitude": 2.1686})
+        self.page.goto(self.base + "/?city=valencia&lang=en")
+        self.page.get_by_role("button", name="Detect my city").click()
+        expect(self.page.locator(".city-status a")).to_contain_text("Near Barcelona")
+        self.page.locator(".city-status a").click()
+        expect(self.page.locator("h1")).to_have_text("Russian books in Barcelona")
+        expect(self.page.locator("#totalCount")).to_have_text("0")
+        self.page.goto(self.base + "/")
+        expect(self.page.locator("h1")).to_have_text("Russian books in Barcelona")
+        self.page.goto(self.base + "/valencia/?lang=en")
+        expect(self.page.locator("#catalog-title")).to_contain_text("Russian books in Valencia")
+
+    def test_english_information_pages_and_mobile_layout(self):
+        import re
+        for path, heading in [("events.html", "Events"), ("events-archive.html", "Past events"),
+                              ("privacy.html", "Privacy"), ("legal.html", "Legal notice"),
+                              ("new-year.html", "New Year book selection"), ("barcelona/", "Russian books in Barcelona")]:
+            self.page.goto(self.base + "/" + path + "?lang=en")
+            expect(self.page.locator("h1")).to_have_text(heading)
+            for value in self.page.locator("[data-i18n], [data-i18n-html], [data-city-copy]").all_text_contents():
+                self.assertIsNone(re.search(r"[А-Яа-яЁё]", value), (path, value))
+            for width in [390, 1280]:
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"), path)
+            if path == "barcelona/":
+                self.page.set_viewport_size({"width": 390, "height": 844})
+                self.page.screenshot(path=str(Path.home() / "biblio-barcelona-en-390.png"), full_page=True)
 
 
 if __name__ == "__main__":

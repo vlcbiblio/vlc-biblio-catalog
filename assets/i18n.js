@@ -3,13 +3,18 @@
   "use strict";
 
   const storageKey = "vlc-biblio:language";
-  const supported = new Set(["es", "ru"]);
+  const supported = new Set(["ru", "es", "en"]);
   let locale = "ru";
   try {
     const saved = localStorage.getItem(storageKey);
     if (supported.has(saved)) locale = saved;
   } catch {
     // Russian remains the default when browser storage is unavailable.
+  }
+  const requestedLocale = new URLSearchParams(location.search).get("lang");
+  if (supported.has(requestedLocale)) {
+    locale = requestedLocale;
+    try { localStorage.setItem(storageKey, locale); } catch { /* URL remains explicit. */ }
   }
 
   const ru = {
@@ -442,7 +447,350 @@
     "newYear.empty": "Todavía no hay libros de la selección de Año Nuevo en este grupo de edad.",
   };
 
+  const en = {
+    "language.switch": "Choose language",
+    "catalog.pageTitle": "Russian books in Valencia | VLC Biblio",
+    "catalog.description": "Russian books in Valencia: browse private collections, borrow books and discover local literary events with VLC Biblio.",
+    "anya.preview.label": "About the journalism and blogging event",
+    "anya.preview.kicker": "Meetup",
+    "anya.preview.meta": "28 November · 12:00 · La Cotorra Galería",
+    "anya.month": "NOV",
+    "anya.title": "Inside the professions: journalism and blogging",
+    "anya.cancelled": "Event cancelled",
+    "anya.alt": "Poster for the journalism and blogging event with Anya Bushueva",
+    "anya.intro": "A new series! Teenagers and parents are invited to explore the media world with Anya Bushueva.",
+    "anya.q1": "Can you become a popular blogger just by turning on a camera?",
+    "anya.q2": "Why do millions trust some people and ignore others?",
+    "anya.q3": "How does a journalist differ from a blogger, and who is responsible for the truth?",
+    "anya.q4": "What skills help you be heard and trusted, rather than just watched?",
+    "anya.invitation": "Come together: teenagers can try a new role, while parents discover the skills behind an interest in blogging and journalism.",
+    "anya.date": "28 November 2026",
+    "anya.duration": "60–75 minutes",
+    "anya.audience": "In Russian · Adults and teenagers aged 10–12+",
+    "anya.free": "Free admission. Registration required. Capacity: 45 people.",
+    "anya.organizers": "Organised by VLC Biblio and Odnazhdy, with support from La Cotorra.",
+    "anya.durationLabel": "Duration",
+    "catalog.h1": "VLC Biblio — Russian books in Valencia",
+    "catalog.subtitle": "Books in Valencia: connecting private libraries and sharing books",
+    "catalog.menu.open": "Open menu",
+    "catalog.nav.main": "Main navigation",
+    "catalog.nav.catalog": "Catalogue",
+    "catalog.nav.newYear": "New Year selection",
+    "catalog.nav.donate": "Donate a book",
+    "catalog.nav.how": "How it works",
+    "catalog.nav.events": "Events",
+    "catalog.nav.business": "For businesses",
+    "catalog.nav.legal": "Legal notice",
+    "catalog.nav.privacy": "Privacy",
+    "catalog.nav.about": "About",
+    "catalog.telegram.add": "Add your book",
+    "catalog.telegram.news": "Project news",
+    "catalog.telegram.chat": "Discussion",
+    "catalog.external": "Open in an external browser",
+    "catalog.stats.label": "Catalogue statistics",
+    "catalog.stats.total": "total",
+    "catalog.stats.library": "at Pilar Faus library",
+    "catalog.stats.private": "private",
+    "catalog.how.title": "How it works",
+    "catalog.how.1": "Find a book on this website, which features books from private collections.",
+    "catalog.how.2": "Request it from your basket and arrange collection. The owner sets the handover terms.",
+    "catalog.how.3": "Add books from your own shelves to share with others.",
+    "catalog.how.4": "Adding and exchanging books is handled through the Telegram bot.",
+    "catalog.order.title": "How to request a book",
+    "catalog.order.1": "Find a book on this website and add it to your basket.",
+    "catalog.order.2": "Review your basket. Books from different owners are requested separately.",
+    "catalog.order.3": "Click ‘Request via Telegram’ and confirm the request in the bot.",
+    "catalog.order.4": "The bot checks availability and helps arrange collection and return.",
+    "catalog.add.label": "Add a book",
+    "catalog.private.title": "Add books from your private library",
+    "catalog.private.text": "The book stays with you, while other readers can find it and ask to borrow it.",
+    "catalog.private.link": "Add your book →",
+    "catalog.donate.title": "You can also donate a book to Pilar Faus public library",
+    "catalog.donate.text": "The book will be donated to Pilar Faus public library and made available to readers.",
+    "catalog.donate.link": "Donate a book →",
+    "events.teaser": "VLC Biblio events — see what is on",
+    "events.teaser.label": "View VLC Biblio events",
+    "events.preview.label": "About the education in Valencia event",
+    "events.october.preview.label": "View the children's literary event on 28 October",
+    "events.preview.kicker": "Next event",
+    "events.october.preview.meta": "28 October · 18:00 · Children's room, Pilar Faus",
+    "events.preview.month": "NOV",
+    "events.preview.title": "Education in Valencia: what parents need to know",
+    "events.preview.meta": "17 November · 18:30 · La Cotorra Galería",
+    "education.month": "NOV",
+    "education.poster.alt": "Poster for Education in Valencia: what parents need to know",
+    "education.title": "Education in Valencia: what parents need to know",
+    "education.intro": "How does education work in Valencia? How do you choose a school, what matters when applying, and what role does Valencian play in learning?",
+    "education.invitation": "Families with children are invited to a free meetup. Two talks will explain the key questions and help you navigate the local education system.",
+    "education.speaker1": "Speaker 1 — Lilie Stern, an expert you may know from the Valencia: Children and Parents chat.",
+    "education.topic1": "Topic: From nursery to university: how education works in Valencia.",
+    "education.programLabel": "Programme:",
+    "education.program1.1": "The main stages of education.",
+    "education.program1.2": "Enrolling a child in school.",
+    "education.program1.3": "The system of linked schools.",
+    "education.program1.4": "State and state-subsidised private schools.",
+    "education.program1.5": "Further education options.",
+    "education.speaker2": "Speaker 2 — Mirka Ponz Demyankova, a Spanish language teacher.",
+    "education.topic2": "Topic: Why do foreigners need Valencian?",
+    "education.program2.1": "The importance of Spain's regional languages.",
+    "education.program2.2": "My education in Valencian.",
+    "education.program2.3": "How I maintained Russian at home.",
+    "education.program2.4": "Advice for my parents: what could have been done differently?",
+    "education.questions": "The talks will be followed by questions, shared experiences and conversation.",
+    "education.audienceLabel": "Who it is for",
+    "education.audience": "Families with children and parents who live in Valencia or plan to enrol a child in local educational institutions.",
+    "education.date": "17 November 2026",
+    "education.free": "Free admission. Registration required.",
+    "education.instagram": "Venue Instagram: @lacotorra.arthub",
+    "education.speakerInstagram": "Speaker's Instagram",
+    "education.vlcInstagram": "VLC Biblio Instagram: @vlc.biblio",
+    "education.clubInstagram": "Odnazhdy club Instagram: @odnazhdy_vlc",
+    "events.pageTitle": "Events | VLC Biblio",
+    "events.heading": "Events",
+    "events.intro": "Events about books, reading and community in Valencia.",
+    "events.archive.heading": "Past events",
+    "events.archive.pageTitle": "Past events | VLC Biblio",
+    "events.archive.intro": "Past events about books, reading and community in Valencia.",
+    "events.archive.past": "Past events",
+    "events.archive.completed": "This event has ended",
+    "events.upcoming": "Upcoming events",
+    "events.current": "Current events",
+    "events.month": "OCT",
+    "events.event.title": "Book and craft club for children aged 5–8",
+    "events.event.description": "A literary and creative meetup in Russian: a story with theatrical elements, a conversation about emotions, a game and a craft activity.",
+    "events.event.fullDescription": "On 28 October at 18:00, children are invited to a cosy literary and creative meetup in Russian in the children's room at Pilar Faus library in Valencia.",
+    "events.poster.alt": "Poster for the children's book and craft club",
+    "events.program.title": "What to expect",
+    "events.program.story": "A story with theatrical elements.",
+    "events.program.emotions": "Discuss the characters' emotions and play a short themed game.",
+    "events.program.craft": "Each child will make a colourful craft to take home.",
+    "events.club.instagram": "Club Instagram →",
+    "events.contacts.title": "Organiser and contact",
+    "events.contacts.channel": "Odnazhdy book club channel:",
+    "events.support": "Help expand Pilar Faus library's collection of Russian books by sharing your books through",
+    "events.meta.date": "Date",
+    "events.date": "Wednesday, 28 October 2026",
+    "events.meta.time": "Time",
+    "events.time": "18:00–18:40",
+    "events.meta.place": "Venue",
+    "events.place": "Children's room · Pilar Faus public library, Valencia · C/ de l’Hospital, 13",
+    "events.meta.audience": "Language and age",
+    "events.audience": "In Russian · Children aged 5–8",
+    "events.note": "Free · 8 places · registration required",
+    "events.cta": "Register →",
+    "catalog.latest": "Recently added books",
+    "catalog.title": "Russian book catalogue in Valencia",
+    "catalog.filters": "Filters",
+    "catalog.search.label": "Search the catalogue",
+    "catalog.search": "Search by title, author, ISBN or publisher",
+    "catalog.sections.all": "All sections",
+    "catalog.sections.library": "Pilar Faus library",
+    "catalog.sections.private": "Private library",
+    "catalog.books": "Books",
+    "catalog.empty": "No books found. Try removing some filters.",
+    "catalog.more": "Show more",
+    "catalog.progress": "Showing {shown} of {total}",
+    "catalog.about.title": "About: Russian books in Valencia",
+    "catalog.about.text": "Reading matters. VLC Biblio makes Russian books more accessible in Valencia by connecting private libraries for book sharing and expanding the Russian collection at Pilar Faus public library. The catalogue includes fiction, children's books, classics, contemporary literature and non-fiction. Find an available book online and request to borrow it in Valencia through the Telegram bot.",
+    "catalog.business.title": "For businesses",
+    "catalog.business.heading": "Become a book collection point",
+    "catalog.business.lead": "A café, shop, studio or another local space can help by providing a convenient book collection point. Set aside a small shelf, box or part of a bookcase where participants can leave and collect prepared bundles during opening hours.",
+    "catalog.business.text": "Each bundle will be labelled with its order number. Staff do not need to register books or organise handovers.",
+    "catalog.business.needs": "What we need from a partner:",
+    "catalog.business.1": "a small space for a few bundles of books;",
+    "catalog.business.2": "access to leave and collect books during opening hours;",
+    "catalog.business.3": "no additional processes for staff.",
+    "catalog.business.link": "Become a partner →",
+    "catalog.faq.q0": "Where can I borrow Russian books in Valencia?",
+    "catalog.faq.a0": "VLC Biblio brings together over 1,100 Russian books in Valencia from private libraries and partner collections, along with books donated to Pilar Faus public library. Choose a book, add it to your basket and send a request through @VLS_Biblio_bot on Telegram.",
+    "catalog.faq.q1": "What books can I offer?",
+    "catalog.faq.a1": "Offer books in good condition. Send the details or photographs through the Telegram bot. The team will review them and explain the next steps.",
+    "catalog.faq.q2": "Where should I bring the books?",
+    "catalog.faq.a2": "Once agreed, the bot will tell you the current handover method and location. Do not bring books to Pilar Faus without confirmation from the project.",
+    "catalog.faq.q3": "How can I borrow from a private owner?",
+    "catalog.faq.a3": "Open an available book, add it to your basket and send a request through Telegram. The bot will help arrange the handover with the owner.",
+    "catalog.faq.q4": "Do I have to give my book away permanently?",
+    "catalog.faq.a4": "No. Select the private library option when adding it. The book stays yours and other participants can ask to borrow it.",
+    "catalog.faq.q5": "What languages are the books in?",
+    "catalog.faq.a5": "Most books are in Russian: fiction, children's books, non-fiction and classics. There are also books in other languages. Search by title, author or description.",
+    "catalog.faq.q6": "How will my book reach Pilar Faus?",
+    "catalog.faq.a6": "Submit it through the bot. The team reviews the book and organises delivery. Its catalogue status shows the current stage.",
+    "catalog.back": "← Back to catalogue",
+    "book.year": "Publication year",
+    "book.publisher": "Publisher",
+    "book.updated": "Updated",
+    "book.fallback": "Book",
+    "book.cover": "Cover",
+    "book.waitlist": "Join the waiting list",
+    "book.checkAvailabilityBot": "Check availability in the bot",
+    "book.request": "Request book",
+    "book.telegram": "via Telegram",
+    "book.library": "Pilar Faus library",
+    "book.private": "Private library",
+    "book.note.reserved": "This book is reserved. Join the waiting list to be notified when it is your turn.",
+    "book.note.unavailable": "This book is currently unavailable to request.",
+    "book.note.private": "This book belongs to a private collection. You can ask to borrow it.",
+    "book.note.toma.before": "This book belongs to the private library ",
+    "book.note.toma.name": "TOMA",
+    "book.note.toma.after": ". Books are lent through a subscription.",
+    "book.deposit.label": "Deposit terms",
+    "book.deposit.title": "Refundable deposit — €20",
+    "book.deposit.detail": "for each book from this library",
+    "book.deposit.toma.title": "Refundable deposit — €10",
+    "book.deposit.toma.detail": "Subscription: 1 book at a time — €5/month; 3 books — €10/month",
+    "book.note.planned": "This book is being collected for donation to Pilar Faus library.",
+    "book.note.transferred": "This book has been delivered to Pilar Faus library.",
+    "book.note.accepted": "This book has been added to the Pilar Faus library collection.",
+    "book.note.library": "This book belongs to Pilar Faus library.",
+    "book.status.private": "🏠 Private library",
+    "book.status.planned": "🎁 Being collected for Pilar Faus",
+    "book.status.transferred": "📦 Delivered to Pilar Faus",
+    "book.status.accepted": "📚 In the Pilar Faus collection",
+    "book.status.unavailable": "⏸ Currently unavailable",
+    "book.open": "View book",
+    "book.untitled": "Untitled",
+    "book.noAuthor": "Author not specified",
+    "book.related": "Related books",
+    "book.relatedFilter": "Filter related books",
+    "book.sameAuthor": "By the same author",
+    "book.sameLibrary": "From the same library",
+    "book.noDescription": "No description has been added yet.",
+    "book.reportError": "Report an error",
+    "book.googleSearch": "Search for this book on Google",
+    "book.notFoundTitle": "Book not found",
+    "book.notFound": "Book not found. Return to the catalogue and choose another book.",
+    "privacy.title": "Privacy",
+    "privacy.pageTitle": "Privacy | VLC Biblio",
+    "privacy.updated": "Last updated: 15 November 2026",
+    "privacy.intro": "VLC Biblio runs a public book catalogue and a Telegram bot for donating books to Pilar Faus library and arranging temporary book exchanges between participants.",
+    "privacy.controller.title": "Data controller",
+    "privacy.controller.p": "VLC Biblio is a non-profit civic and cultural community initiative in Valencia, Spain. For questions or to exercise your data rights, email <a href=\"mailto:freetemplatespaula@gmail.com\">freetemplatespaula@gmail.com</a> or contact <a href=\"https://t.me/bibliotecavlc\" target=\"_blank\" rel=\"noreferrer\">@bibliotecavlc</a> on Telegram.",
+    "privacy.public.title": "Public website",
+    "privacy.public.p1": "This website is a static catalogue. It uses no advertising pixels or registration forms. Web analytics is enabled only with your explicit consent.",
+    "privacy.public.p2": "The catalogue publishes book titles, authors, ISBNs, publishers, years, descriptions, statuses, update dates and Telegram request links. Names, Telegram IDs, chat IDs, users' original photographs and internal notes are not exported to the public catalogue.",
+    "privacy.analytics.title": "Web analytics (Google Analytics 4)",
+    "privacy.analytics.p1": "With your consent only (Google Consent Mode v2), the website uses Google Analytics 4 to count daily visits and analyse the book request process: viewing a book, adding it to the basket, opening the basket and following a link to the Telegram bot.",
+    "privacy.analytics.p2": "Advertising personalisation is disabled. Analytics cookies are not loaded before consent or if you decline. You can change or withdraw consent at any time:",
+    "privacy.analytics.manage": "Change analytics preferences",
+    "analytics.banner.aria": "Web analytics preferences",
+    "analytics.banner.text": "We use Google Analytics to count daily visits and improve book requests. You can accept or decline analytics cookies. ",
+    "analytics.banner.accept": "Accept",
+    "analytics.banner.reject": "Decline",
+    "analytics.banner.privacy": "Privacy policy",
+    "privacy.lists.title": "Basket and favourites",
+    "privacy.lists.p1": "Your basket and favourites are saved in your browser's local storage (localStorage). Only selected book IDs are saved. Lists remain available when you reopen the website in this browser; other devices and browsers have separate lists. They are not linked to your Telegram account or sent to the project team. Remove books from each list, or clear website data in your browser settings to remove all saved lists.",
+    "privacy.lists.p2": "Adding a book to your basket or favourites does not submit a request or reserve it. Clicking a Telegram request button sends the selected book numbers to the bot through a link. The bot checks availability and asks you to confirm. Your basket is not automatically cleared after opening the bot.",
+    "privacy.external.title": "External services and local resources",
+    "privacy.external.p1": "Book covers are stored and served locally in optimised WebP format directly from this website. Viewing them does not contact bookshop servers or external image hosts in third countries. Telegram, Instagram, YouTube and Google Maps links open only when you choose to click them.",
+    "privacy.external.p2": "Catalogue and book pages load the official script from telegram.org so bot links work inside Telegram. Basket contents are sent to the bot only after you click a book request button.",
+    "privacy.bot.title": "Telegram bot",
+    "privacy.bot.intro": "If you use the Telegram bot, it may receive and store information needed to process your request:",
+    "privacy.bot.li1": "Telegram user ID, chat ID, username and display name;",
+    "privacy.bot.li2": "book photographs, text messages and OCR results;",
+    "privacy.bot.li3": "book details, processing status, borrowing and return requests.",
+    "privacy.bot.p": "This information is needed to process photographs, prepare book records, send results to users, forward requests to administrators and, where needed, connect a book owner with the person requesting it.",
+    "privacy.sharing.title": "Publishing and sharing data",
+    "privacy.sharing.p": "Books appear in the public catalogue only after review. Private book records do not identify their owner. An owner's Telegram username is shared with a requester only after the owner agrees to lend the book.",
+    "privacy.retention.title": "Retention periods",
+    "privacy.retention.p": "Original photographs, incoming JSON submissions, messages and OCR text are deleted from the working archive 90 days after processing. Book exchange requests are retained until completion, then deleted 90 days after return or rejection by the administrator or owner. Administrator chat IDs are stored only while the administrator remains on the authorised list.",
+    "privacy.p2p.title": "Book exchanges and limitation of liability",
+    "privacy.p2p.p": "VLC Biblio is a cultural catalogue and community information platform. Loans from private collections or partner libraries such as TOMA are agreed directly between participants. VLC Biblio does not physically store private books and accepts no responsibility for damage, loss or failure to return books by private individuals.",
+    "privacy.rights.title": "Your rights",
+    "privacy.rights.intro": "Under the General Data Protection Regulation (GDPR) and Spain's LOPDGDD, you may exercise the following rights regarding your personal data:",
+    "privacy.rights.access": "Access: request information about the personal data being processed.",
+    "privacy.rights.rectification": "Rectification: request correction of inaccurate or incomplete data.",
+    "privacy.rights.erasure": "Erasure (the right to be forgotten): request deletion when data is no longer needed for its original purposes.",
+    "privacy.rights.limitation": "Restriction: request temporary suspension of processing in circumstances provided by law.",
+    "privacy.rights.portability": "Portability: receive data you provided in a structured, machine-readable format.",
+    "privacy.rights.opposition": "Objection: object to processing on grounds relating to your circumstances.",
+    "privacy.rights.withdrawal": "Withdrawal of consent: withdraw consent at any time, without retroactive effect.",
+    "privacy.rights.exercise": "To exercise these rights, email <a href=\"mailto:freetemplatespaula@gmail.com\">freetemplatespaula@gmail.com</a>, use <a href=\"https://t.me/VLS_Biblio_bot\" target=\"_blank\" rel=\"noreferrer\">@VLS_Biblio_bot</a>, or contact the project chat at <a href=\"https://t.me/bibliotecavlc\" target=\"_blank\" rel=\"noreferrer\">@bibliotecavlc</a>.",
+    "privacy.dpa.title": "Supervisory authority",
+    "privacy.dpa.p": "If you believe your personal data is being processed unlawfully, you may complain to the <strong>Spanish Data Protection Agency (AEPD)</strong> via <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noreferrer\">www.aepd.es</a> or by post to C/ Jorge Juan, 6, 28001 Madrid.",
+    "privacy.contact.title": "Contact",
+    "privacy.contact.p": "For questions about privacy and personal data, email the VLC Biblio team at <a href=\"mailto:freetemplatespaula@gmail.com\">freetemplatespaula@gmail.com</a> or contact <a href=\"https://t.me/bibliotecavlc\" target=\"_blank\" rel=\"noreferrer\">@bibliotecavlc</a> on Telegram.",
+    "privacy.toLegal": "Legal notice and terms of use →",
+    "legal.pageTitle": "Legal notice | VLC Biblio",
+    "legal.title": "Legal notice",
+    "legal.updated": "Last updated: 15 November 2026",
+    "legal.id.title": "1. Identification (Article 10 LSSI-CE)",
+    "legal.id.p1": "Under Article 10 of Spain's Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSI-CE), the following website owner information is provided:",
+    "legal.id.li1": "Project name: VLC Biblio, a non-profit civic and cultural community initiative.",
+    "legal.id.li2": "Location: Valencia, Valencian Community, Spain.",
+    "legal.id.li3": "Contact email: <a href=\"mailto:freetemplatespaula@gmail.com\">freetemplatespaula@gmail.com</a>",
+    "legal.id.li4": "Official contacts: Telegram bot <a href=\"https://t.me/VLS_Biblio_bot\" target=\"_blank\" rel=\"noreferrer\">@VLS_Biblio_bot</a>, group <a href=\"https://t.me/bibliotecavlc\" target=\"_blank\" rel=\"noreferrer\">@bibliotecavlc</a>, Instagram <a href=\"https://www.instagram.com/vlc.biblio/\" target=\"_blank\" rel=\"noreferrer\">@vlc.biblio</a> and YouTube <a href=\"https://www.youtube.com/@Cultura_vlc\" target=\"_blank\" rel=\"noreferrer\">@Cultura_vlc</a>.",
+    "legal.independent.title": "2. Independent status and no institutional affiliation",
+    "legal.independent.p1": "VLC Biblio is an independent, volunteer-run and self-managed initiative by Valencia residents and its cultural community to promote reading and access to books.",
+    "legal.independent.p2": "<strong>Independent status:</strong> VLC Biblio is <strong>NOT</strong> an official website or channel of <em>Pilar Faus public library in Valencia</em>, the <em>Generalitat Valenciana</em> or the <em>Spanish Ministry of Culture</em>. Pilar Faus is mentioned solely as a recipient of donated Russian-language books from the community.",
+    "legal.terms.title": "3. Terms of use",
+    "legal.terms.p": "Access to the static catalogue and use of the Telegram bot are free of charge. Users agree to act lawfully and in good faith, and to avoid actions that could damage, disable or overload the website or infringe third-party rights.",
+    "legal.p2p.title": "4. Private book exchanges and disclaimer",
+    "legal.p2p.p1": "The catalogue includes books donated for delivery to the public library and books from private collections or partner libraries, such as TOMA, available for temporary loans between participants.",
+    "legal.p2p.p2": "Loans of private books are arranged directly, voluntarily and solely between participants. VLC Biblio acts as an information and communication platform, does not store private books or collect deposits in its own name, and disclaims civil or financial liability for damage, loss, delay or failure to return books by private individuals.",
+    "legal.ip.title": "5. Intellectual property and cover images",
+    "legal.ip.p1": "Titles, authors' names, cover images and bibliographic information are shown solely for informational, bibliographic and educational purposes under quotation rights and library exceptions in Articles 32 and 37 of Spain's Intellectual Property Law, RDL 1/1996.",
+    "legal.ip.p2": "The website design, source code, structure and original texts belong to VLC Biblio or are distributed under free open-source licences. Unauthorised commercial copying is prohibited.",
+    "legal.links.title": "6. External links",
+    "legal.links.p": "The website links to third-party services including Telegram, Instagram, YouTube, Google Forms and Google Maps. VLC Biblio does not control these resources and is not responsible for their content or data processing policies.",
+    "legal.law.title": "7. Applicable law and jurisdiction",
+    "legal.law.p": "This legal notice is governed by Spanish and European Union law. In the event of a dispute, the parties submit to the jurisdiction of the courts of Valencia, Spain.",
+    "legal.toPrivacy": "Read the privacy policy →",
+    "shelf.inCart": "In basket ✓",
+    "shelf.addCart": "Add to basket",
+    "shelf.removeFavorite": "Remove from favourites",
+    "shelf.addFavorite": "Add to favourites",
+    "shelf.lists": "My lists",
+    "shelf.cart": "Basket",
+    "shelf.favorites": "Favourites",
+    "shelf.openCart": "Open basket",
+    "shelf.close": "Close",
+    "shelf.full": "This list is full. Remove books you no longer need.",
+    "shelf.removedCart": "Book removed from basket",
+    "shelf.addedCart": "Book added to basket",
+    "shelf.removedFavorite": "Book removed from favourites",
+    "shelf.addedFavorite": "Book added to favourites",
+    "shelf.storageBlockedSuffix": ". Your browser does not allow saving: this list is available only on this page.",
+    "shelf.unpublished": "This book is no longer listed in the catalogue",
+    "shelf.available": "Available to request",
+    "shelf.reserved": "Reserved — waiting list available",
+    "shelf.unavailable": "Currently unavailable to request",
+    "shelf.waitlistBot": "Join the waiting list in the bot",
+    "shelf.remove": "Remove",
+    "shelf.linkError": "Unable to prepare a link for this book.",
+    "shelf.order": "Request",
+    "shelf.booksRange": "books",
+    "shelf.requestSelected": "Request selected",
+    "shelf.location": "Book collection point",
+    "shelf.terms": "Borrowing terms",
+    "shelf.deposit20": "A €20 deposit is required for each book from this library.",
+    "shelf.tomaSubscription": "Subscription: 1 book at a time — €5/month; 3 books — €10/month.",
+    "shelf.tomaDeposit": "Refundable deposit — €10.",
+    "shelf.cartEmpty": "Your basket is empty. Add books from the catalogue, then review the list before sending it to the bot.",
+    "shelf.favoritesEmpty": "Save books for later by clicking the heart on a book card.",
+    "shelf.favoritesNote": "Books saved for later. Available books can be added to your basket.",
+    "shelf.cartNote": "Review the list and remove anything you do not need. Books from different owners are requested separately. Adding a book does not reserve it; the bot checks availability and asks you to confirm.",
+    "shelf.library": "Library",
+    "shelf.libraryToma": "TOMA library",
+    "shelf.unavailableHeading": "Currently unavailable",
+    "shelf.unavailableNote": "These books are not included in the request. Keep them in favourites or remove them from your basket.",
+    "shelf.afterBot": "Your basket stays saved after opening the bot. Remove books once your request is confirmed.",
+    "shelf.storageOk": "Lists are stored in this browser. Other devices and browsers have separate lists.",
+    "shelf.storageBlocked": "Your browser does not allow saving. Lists are available only on this page.",
+    "newYear.pageTitle": "New Year book selection | VLC Biblio",
+    "newYear.kicker": "Festive selection",
+    "newYear.cta": "New Year book selection",
+    "newYear.ctaMeta": "Winter tales and stories, with an age filter",
+    "newYear.heading": "New Year book selection",
+    "newYear.intro": "New Year, Christmas and winter stories from the VLC Biblio catalogue in Valencia. Choose a reader's age to find suitable books and add them to your basket.",
+    "newYear.ageFilterLabel": "Filter by age",
+    "newYear.booksLabel": "New Year books",
+    "newYear.allAges": "All ages",
+    "newYear.count": "Books in this selection: {count}",
+    "newYear.empty": "There are no books in this selection for this age group yet.",
+  };
+
   function t(key, fallback) {
+    if (locale === "en" && Object.hasOwn(en, key)) return en[key];
     if (locale === "ru" && Object.hasOwn(ru, key)) return ru[key];
     if (locale === "es" && Object.hasOwn(es, key)) return es[key];
     return fallback;
@@ -466,20 +814,53 @@
     document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
       element.setAttribute("alt", t(element.dataset.i18nAlt, element.getAttribute("alt") || ""));
     });
+    if (locale === "en") {
+      if (document.querySelector("#catalog-title")) {
+        document.title = t("catalog.pageTitle");
+        const description = document.querySelector('meta[name="description"]');
+        if (description) description.content = t("catalog.description");
+      } else if (document.querySelector("#content h1")) {
+        document.title = `${document.querySelector("#content h1").textContent} | VLC Biblio`;
+      }
+    }
     const toggle = document.querySelector("[data-language-toggle]");
     if (toggle) {
-      toggle.textContent = locale === "es" ? "RU" : "ES";
-      toggle.setAttribute("aria-label", t("language.switch", "Cambiar el idioma a ruso"));
-      toggle.setAttribute("title", toggle.getAttribute("aria-label"));
-      toggle.addEventListener("click", () => {
-        const next = locale === "es" ? "ru" : "es";
-        try { localStorage.setItem(storageKey, next); } catch { /* Reload still uses Russian. */ }
-        location.reload();
+      const select = document.createElement("select");
+      select.className = toggle.className;
+      select.dataset.languageSelect = "";
+      select.setAttribute("aria-label", locale === "ru" ? "Язык интерфейса" : locale === "es" ? "Idioma de la interfaz" : "Interface language");
+      for (const [value, label] of [["ru", "RU"], ["es", "ES"], ["en", "EN"]]) {
+        const option = document.createElement("option");
+        option.value = value; option.textContent = label; select.append(option);
+      }
+      select.value = locale;
+      select.addEventListener("change", () => {
+        try { localStorage.setItem(storageKey, select.value); } catch { /* URL remains explicit. */ }
+        const url = new URL(location.href);
+        url.searchParams.set("lang", select.value);
+        location.assign(url.href);
       });
+      toggle.replaceWith(select);
     }
   }
 
-  window.BiblioI18n = Object.freeze({ locale, t, translateDocument });
+  function withLanguage(href) {
+    if (locale !== "en" && !supported.has(requestedLocale)) return href;
+    const url = new URL(href, document.baseURI);
+    if (url.origin === location.origin) url.searchParams.set("lang", locale);
+    return url.href;
+  }
+
+  // Keep the chosen language on dynamic book links, including when storage is blocked.
+  document.addEventListener("click", event => {
+    const anchor = event.target.closest?.("a[href]");
+    if (!anchor || anchor.getAttribute("href").startsWith("#")) return;
+    const url = new URL(anchor.href);
+    if (url.origin !== location.origin || !/\/(?:[^/.]+\.html)?$/.test(url.pathname)) return;
+    anchor.href = withLanguage(url.href);
+  }, true);
+
+  window.BiblioI18n = Object.freeze({ locale, t, translateDocument, url: withLanguage });
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", translateDocument, { once: true });
   } else {

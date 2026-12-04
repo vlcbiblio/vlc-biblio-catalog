@@ -7,9 +7,9 @@
     <meta name="description" content="Каталог книг на русском в Барселоне. Пока в каталоге нет книг. Книги и встречи Барселоны появятся здесь." />
     <link rel="canonical" href="https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/" />
     <link rel="icon" href="../assets/favicon.png" />
-    <link rel="stylesheet" href="../assets/cities.css?v=cities-1" />
+    <link rel="stylesheet" href="../assets/cities.css?v=english-20261205-1" />
     <link rel="stylesheet" href="../assets/shelf.css?v=checkout-1" />
-    <script src="../assets/cities.js?v=cities-1"></script>
+    <script src="../assets/cities.js?v=english-20261205-1"></script>
     <style>
       * { box-sizing:border-box; } body { margin:0; background:#f7f6f1; color:#26352b; font:16px/1.6 system-ui,sans-serif; }
       .page { width:min(100% - 32px,1180px); margin:auto; padding:28px 0 50px; }
@@ -45,15 +45,16 @@
       <footer data-city-copy="footer">Biblio · Барселона</footer>
     </main>
     <script src="../data/cities/barcelona.js?v=cities-1"></script>
-    <script src="../assets/i18n.js?v=20261127"></script>
+    <script src="../assets/i18n.js?v=english-20261205-1"></script>
     <script src="../assets/shelf.js?v=checkout-1"></script>
     <script>
-      if (window.BiblioI18n.locale === "es") {
-        const copy = { title:"Libros en ruso en Barcelona", subtitle:"Catálogo local de libros y encuentros.", catalog:"Catálogo", events:"Encuentros", about:"Sobre el proyecto", count:"libros en Barcelona", empty:"Todavía no hay libros en el catálogo", emptyText:"El catálogo de Barcelona acaba de empezar. Aquí aparecerán libros que podrás tomar prestados en la ciudad.", noEvents:"Todavía no hay encuentros publicados en Barcelona.", aboutText:"Esta es la versión de Biblio para Barcelona, con su propio catálogo de libros y encuentros locales. Puedes cambiar de ciudad en la parte superior de la página.", footer:"Biblio · Barcelona" };
+      if (["es", "en"].includes(window.BiblioI18n.locale)) {
+        const english = window.BiblioI18n.locale === "en";
+        const copy = english ? { title:"Russian books in Barcelona", subtitle:"Local books and community events.", catalog:"Catalogue", events:"Events", about:"About", count:"books in Barcelona", empty:"No books in the catalogue yet", emptyText:"The Barcelona catalogue is just getting started. Books you can borrow in the city will appear here.", noEvents:"No events have been published in Barcelona yet.", aboutText:"This is Biblio for Barcelona, with its own local books and events. You can change your city at the top of the page.", footer:"Biblio · Barcelona" } : { title:"Libros en ruso en Barcelona", subtitle:"Catálogo local de libros y encuentros.", catalog:"Catálogo", events:"Encuentros", about:"Sobre el proyecto", count:"libros en Barcelona", empty:"Todavía no hay libros en el catálogo", emptyText:"El catálogo de Barcelona acaba de empezar. Aquí aparecerán libros que podrás tomar prestados en la ciudad.", noEvents:"Todavía no hay encuentros publicados en Barcelona.", aboutText:"Esta es la versión de Biblio para Barcelona, con su propio catálogo de libros y encuentros locales. Puedes cambiar de ciudad en la parte superior de la página.", footer:"Biblio · Barcelona" };
         document.querySelectorAll("[data-city-copy]").forEach(element => { element.textContent = copy[element.dataset.cityCopy]; });
-        document.title = "Libros en ruso en Barcelona | Biblio";
-        document.querySelector('meta[name="description"]').content = "Catálogo de libros en ruso en Barcelona. Todavía no hay libros en el catálogo.";
-        document.querySelector(".local-nav").setAttribute("aria-label", "Navegación");
+        document.title = english ? "Russian books in Barcelona | Biblio" : "Libros en ruso en Barcelona | Biblio";
+        document.querySelector('meta[name="description"]').content = english ? "Russian book catalogue in Barcelona. No books have been added yet." : "Catálogo de libros en ruso en Barcelona. Todavía no hay libros en el catálogo.";
+        document.querySelector(".local-nav").setAttribute("aria-label", english ? "Navigation" : "Navegación");
       }
     </script>
   </body>

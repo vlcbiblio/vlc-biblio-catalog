@@ -76,6 +76,13 @@ class CatalogHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_args):
         pass
 
+    def copyfile(self, source, outputfile):
+        try:
+            super().copyfile(source, outputfile)
+        except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+            # Browsers cancel images when navigating between test pages.
+            pass
+
 
 @unittest.skipUnless(sync_playwright, "Install Playwright to run browser checks")
 class CatalogNavigationTests(unittest.TestCase):

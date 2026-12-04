@@ -15,7 +15,9 @@
     try { localStorage.setItem(storageKey, city); } catch { /* Keep explicit city links usable. */ }
   }
   function cityUrl(city) {
-    return new URL(city === "barcelona" ? "barcelona/" : "?city=valencia", root);
+    const url = new URL(city === "barcelona" ? "barcelona/" : "?city=valencia", root);
+    if (["ru", "es", "en"].includes(query.get("lang"))) url.searchParams.set("lang", query.get("lang"));
+    return url;
   }
   if (isHome && !query.has("book")) {
     const target = valid(explicit) ? explicit : saved;
@@ -30,14 +32,15 @@
 
   function init() {
     const es = window.BiblioI18n?.locale === "es";
-    const text = (ru, spanish) => es ? spanish : ru;
-    const names = { valencia: text("Валенсия", "València"), barcelona: text("Барселона", "Barcelona") };
+    const en = window.BiblioI18n?.locale === "en";
+    const text = (ru, spanish, english) => en ? english : es ? spanish : ru;
+    const names = { valencia: text("Валенсия", "València", "Valencia"), barcelona: text("Барселона", "Barcelona", "Barcelona") };
     const bar = document.querySelector("[data-city-selector]") || document.createElement("nav");
     bar.replaceChildren();
     bar.className = "city-bar";
-    bar.setAttribute("aria-label", text("Выбор города", "Elegir ciudad"));
+    bar.setAttribute("aria-label", text("Выбор города", "Elegir ciudad", "Choose city"));
     const label = document.createElement("span");
-    label.textContent = text("Ваш город", "Tu ciudad");
+    label.textContent = text("Ваш город", "Tu ciudad", "Your city");
     bar.append(label);
     for (const city of ["valencia", "barcelona"]) {
       const link = document.createElement("a");
@@ -50,18 +53,18 @@
     }
     const locate = document.createElement("button");
     locate.type = "button";
-    locate.textContent = text("Определить мой город", "Detectar mi ciudad");
+    locate.textContent = text("Определить мой город", "Detectar mi ciudad", "Detect my city");
     const status = document.createElement("span");
     status.className = "city-status";
     status.setAttribute("role", "status");
     bar.append(locate, status);
     const host = document.querySelector("main") || document.body;
     host.prepend(bar);
-    const manual = text("Выберите город вручную.", "Elige la ciudad manualmente.");
+    const manual = text("Выберите город вручную.", "Elige la ciudad manualmente.", "Choose a city manually.");
     locate.addEventListener("click", () => {
       if (!navigator.geolocation) { status.textContent = manual; return; }
       locate.disabled = true;
-      status.replaceChildren(document.createTextNode(text("Определяем местоположение…", "Detectando ubicación…")));
+      status.replaceChildren(document.createTextNode(text("Определяем местоположение…", "Detectando ubicación…", "Detecting your location…")));
       navigator.geolocation.getCurrentPosition(position => {
         locate.disabled = false;
         const { latitude, longitude } = position.coords;
@@ -75,12 +78,12 @@
         if (km > 80) { status.textContent = manual; return; }
         const suggestion = document.createElement("a");
         suggestion.href = cityUrl(city).href;
-        suggestion.textContent = text(`Рядом ${names[city]} — открыть каталог →`, `Cerca de ${names[city]} — abrir catálogo →`);
+        suggestion.textContent = text(`Рядом ${names[city]} — открыть каталог →`, `Cerca de ${names[city]} — abrir catálogo →`, `Near ${names[city]} — open catalogue →`);
         suggestion.addEventListener("click", () => remember(city));
         status.replaceChildren(suggestion);
       }, () => {
         locate.disabled = false;
-        status.textContent = text("Местоположение недоступно. ", "Ubicación no disponible. ") + manual;
+        status.textContent = text("Местоположение недоступно. ", "Ubicación no disponible. ", "Location is unavailable. ") + manual;
       }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
     });
   }
