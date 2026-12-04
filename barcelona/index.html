@@ -938,12 +938,11 @@
     </style>
     <link rel="stylesheet" href="./assets/shelf.css?v=checkout-1" />
     <link rel="stylesheet" href="./assets/categories.css?v=categories-public-20261115-1" />
-    <link rel="stylesheet" href="./assets/cities.css?v=shared-city-20261205-1" />
-    <script src="./assets/cities.js?v=shared-city-20261205-1"></script>
+    <link rel="stylesheet" href="./assets/cities.css?v=compact-city-20261205-2" />
+    <script src="./assets/cities.js?v=compact-city-20261205-2"></script>
   </head>
   <body>
     <main class="page">
-      <nav class="city-bar" data-city-selector aria-label="City"><span><span data-city-locale="ru">&#1042;&#1072;&#1096; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Tu ciudad</span><span data-city-locale="en">Your city</span></span><a href="./?city=valencia" data-city="valencia"><span data-city-locale="ru">&#1042;&#1072;&#1083;&#1077;&#1085;&#1089;&#1080;&#1103;</span><span data-city-locale="es">Val&#232;ncia</span><span data-city-locale="en">Valencia</span></a><a href="./barcelona/" data-city="barcelona" aria-current="location"><span data-city-locale="ru">&#1041;&#1072;&#1088;&#1089;&#1077;&#1083;&#1086;&#1085;&#1072;</span><span data-city-locale="es">Barcelona</span><span data-city-locale="en">Barcelona</span></a><button type="button"><span data-city-locale="ru">&#1054;&#1087;&#1088;&#1077;&#1076;&#1077;&#1083;&#1080;&#1090;&#1100; &#1084;&#1086;&#1081; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Detectar mi ciudad</span><span data-city-locale="en">Detect my city</span></button><span class="city-status" role="status"></span></nav>
       <section class="topbar" aria-labelledby="catalog-title">
         <div class="brand-plaque">
           <div class="brand-heading">
@@ -952,13 +951,13 @@
               <p class="subtitle" data-i18n="catalog.subtitle">Каталог книг в Барселоне: объединение частных библиотек и обмен книгами</p>
             </div>
             <div class="brand-tools">
+              <nav class="city-bar" data-city-selector aria-label="City"><details class="city-picker"><summary><span aria-hidden="true">📍</span><span data-city-locale="ru">&#1041;&#1072;&#1088;&#1089;&#1077;&#1083;&#1086;&#1085;&#1072;</span><span data-city-locale="es">Barcelona</span><span data-city-locale="en">Barcelona</span><span class="city-chevron" aria-hidden="true">▾</span></summary><div class="city-options"><span><span data-city-locale="ru">&#1042;&#1072;&#1096; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Tu ciudad</span><span data-city-locale="en">Your city</span></span><a href="./?city=valencia" data-city="valencia"><span data-city-locale="ru">&#1042;&#1072;&#1083;&#1077;&#1085;&#1089;&#1080;&#1103;</span><span data-city-locale="es">Val&#232;ncia</span><span data-city-locale="en">Valencia</span></a><a href="./barcelona/" data-city="barcelona" aria-current="location"><span data-city-locale="ru">&#1041;&#1072;&#1088;&#1089;&#1077;&#1083;&#1086;&#1085;&#1072;</span><span data-city-locale="es">Barcelona</span><span data-city-locale="en">Barcelona</span></a><button type="button"><span data-city-locale="ru">&#1054;&#1087;&#1088;&#1077;&#1076;&#1077;&#1083;&#1080;&#1090;&#1100; &#1084;&#1086;&#1081; &#1075;&#1086;&#1088;&#1086;&#1076;</span><span data-city-locale="es">Detectar mi ciudad</span><span data-city-locale="en">Detect my city</span></button><span class="city-status" role="status"></span></div></details></nav>
               <button class="language-toggle" type="button" data-language-toggle aria-label="Переключить язык на испанский">ES</button>
               <details class="site-menu">
                 <summary aria-label="Открыть меню" data-i18n-aria-label="catalog.menu.open">☰</summary>
                 <nav aria-label="Основная навигация" data-i18n-aria-label="catalog.nav.main">
                   <a href="./barcelona/#catalog" data-i18n="catalog.nav.catalog">Каталог</a>
                   <a href="./barcelona/new-year.html" data-i18n="catalog.nav.newYear">Подборка к Новому году</a>
-                  <a href="./barcelona/#add-book" data-i18n="catalog.nav.donate">Подарить книгу</a>
                   <a href="./barcelona/#how-it-works" data-i18n="catalog.nav.how">Как это работает</a>
                   <a href="./barcelona/events.html" data-i18n="catalog.nav.events">Встречи</a>
                   <a href="./barcelona/events-archive.html" data-i18n="events.archive.heading">Архив мероприятий</a>
@@ -1038,21 +1037,6 @@
           <li><span class="step-icon" aria-hidden="true">3</span><span data-i18n="catalog.order.3">Ссылка для запроса появится вместе с доступными книгами.</span></li>
           <li><span class="step-icon" aria-hidden="true">4</span><span data-i18n="catalog.order.4">Условия передачи и возврата будут указаны для соответствующей библиотеки.</span></li>
         </ol>
-      </section>
-
-      <section class="content-section action-cards" id="add-book" aria-label="Добавить книгу" data-i18n-aria-label="catalog.add.label">
-        <article class="action-card private">
-          <span class="action-icon" aria-hidden="true">🏠</span>
-          <h3 data-i18n="catalog.private.title">Добавить сюда книги из своей частной библиотеки</h3>
-          <p data-i18n="catalog.private.text">Здесь можно будет предложить книги из своей частной библиотеки. Приём заявок пока не открыт.</p>
-          <span class="primary-link" aria-disabled="true" data-i18n="city.comingSoon">Скоро</span>
-        </article>
-        <article class="action-card">
-          <span class="action-icon" aria-hidden="true">🎁</span>
-          <h3 data-i18n="catalog.donate.title">Подарить книгу городской библиотеке</h3>
-          <p data-i18n="catalog.donate.text">Информация о библиотеках-партнёрах Барселоны и порядке передачи книг появится позже.</p>
-          <span class="primary-link" aria-disabled="true" data-i18n="city.comingSoon">Скоро</span>
-        </article>
       </section>
 
       <section class="content-section" id="latest" aria-labelledby="latest-title">

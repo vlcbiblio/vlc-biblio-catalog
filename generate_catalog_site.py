@@ -26,13 +26,17 @@ def city_navigation(city="valencia"):
             for locale, label in (("ru", ru), ("es", es), ("en", en))
         )
     current = lambda name: ' aria-current="location"' if city == name else ""
+    selected = labels("Барселона", "Barcelona", "Barcelona") if city == "barcelona" else labels("Валенсия", "València", "Valencia")
     return (
         '<nav class="city-bar" data-city-selector aria-label="City">'
+        '<details class="city-picker"><summary><span aria-hidden="true">📍</span>'
+        f'{selected}<span class="city-chevron" aria-hidden="true">▾</span></summary>'
+        '<div class="city-options">'
         f'<span>{labels("Ваш город", "Tu ciudad", "Your city")}</span>'
         f'<a href="./?city=valencia" data-city="valencia"{current("valencia")}>{labels("Валенсия", "València", "Valencia")}</a>'
         f'<a href="./barcelona/" data-city="barcelona"{current("barcelona")}>{labels("Барселона", "Barcelona", "Barcelona")}</a>'
         f'<button type="button">{labels("Определить мой город", "Detectar mi ciudad", "Detect my city")}</button>'
-        '<span class="city-status" role="status"></span></nav>'
+        '<span class="city-status" role="status"></span></div></details></nav>'
     )
 
 
@@ -40,6 +44,9 @@ def update_city_navigation(root):
     for path in root.glob("*.html"):
         source = path.read_text(encoding="utf-8")
         updated = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation(), source, flags=re.DOTALL)
+        if path.name == "index.html":
+            updated = re.sub(r'\s*<nav class="city-bar" data-city-selector.*?</nav>', '', updated, count=1, flags=re.DOTALL)
+            updated = updated.replace('<div class="brand-tools">', '<div class="brand-tools">\n              ' + city_navigation(), 1)
         if updated != source:
             path.write_text(updated, encoding="utf-8")
 
@@ -83,6 +90,9 @@ def write_city_pages(root):
             source = re.sub(r'(<ol class="event-list"[^>]*>).*?(</ol>)', r'\1\2', source, flags=re.DOTALL)
             source = source.replace('</ol>', '</ol><p class="empty" style="display:block" data-i18n="city.noEvents">' + html.escape(translations["ru"]["city.noEvents"]) + '</p>')
         if filename == "index.html":
+            # Barcelona does not accept private-library submissions or donations yet.
+            source = re.sub(r'<section\b[^>]*\bid="add-book"[^>]*>.*?</section>\s*', '', source, count=1, flags=re.DOTALL)
+            source = re.sub(r'^[ \t]*<a\b[^>]*\bdata-i18n="catalog.nav.donate"[^>]*>.*?</a>\s*\n', '', source, flags=re.MULTILINE)
             source = re.sub(r'<title>.*?</title>', '<title data-i18n="catalog.pageTitle">' + html.escape(translations["ru"]["catalog.pageTitle"]) + '</title>', source, count=1)
             source = re.sub(r'(<meta name="description" content=")[^"]+', lambda m: m[1] + html.escape(translations["ru"]["catalog.description"], quote=True), source, count=1)
             # Keep the same blocks, but do not invent Barcelona contacts or order routes.

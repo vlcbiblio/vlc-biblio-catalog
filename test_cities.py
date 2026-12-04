@@ -38,10 +38,19 @@ class CityTests(unittest.TestCase):
         self.context.close()
         self.assertEqual(self.errors, [])
 
+    def open_city_picker(self):
+        picker = self.page.locator(".city-picker")
+        if not picker.evaluate("node => node.open"):
+            picker.locator("summary").click()
+
+    def select_city(self, city):
+        self.open_city_picker()
+        self.page.locator(f'[data-city="{city}"]').click()
+
     def test_select_remember_and_explicit_valencia(self):
         self.page.goto(self.base + "/")
         expect(self.page.locator("#totalCount")).to_have_text("96")
-        self.page.locator('[data-city="barcelona"]').click()
+        self.select_city("barcelona")
         expect(self.page.locator("h1")).to_contain_text("Барселоне")
         expect(self.page.locator("#totalCount")).to_have_text("0")
         self.page.goto(self.base + "/")
@@ -51,6 +60,31 @@ class CityTests(unittest.TestCase):
         expect(self.page.locator('[data-city="valencia"]')).to_have_attribute("aria-current", "location")
         self.page.goto(self.base + "/")
         expect(self.page.locator("#totalCount")).to_have_text("96")
+
+    def test_compact_picker_remembers_and_closes(self):
+        self.page.goto(self.base + "/")
+        expect(self.page.locator(".city-picker")).to_have_attribute("open", "")
+        self.select_city("barcelona")
+        picker = self.page.locator(".city-picker")
+        self.assertFalse(picker.evaluate("node => node.open"))
+        expect(self.page.locator(".brand-tools .city-picker summary")).to_contain_text("Барселона")
+        self.page.goto(self.base + "/")
+        expect(self.page).to_have_url(self.base + "/barcelona/")
+        self.assertFalse(picker.evaluate("node => node.open"))
+        for width in [390, 1280]:
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.open_city_picker()
+            expect(self.page.locator('[data-city="valencia"]')).to_be_visible()
+            panel = self.page.locator(".city-options").bounding_box()
+            self.assertGreaterEqual(panel["x"], 0)
+            self.assertLessEqual(panel["x"] + panel["width"], width)
+            self.page.keyboard.press("Escape")
+            self.assertFalse(picker.evaluate("node => node.open"))
+            self.open_city_picker()
+            self.page.locator("h1").click()
+            self.assertFalse(picker.evaluate("node => node.open"))
+        self.page.reload()
+        self.assertFalse(picker.evaluate("node => node.open"))
 
     def test_barcelona_does_not_load_valencia_data_or_lists(self):
         requested = []
@@ -63,7 +97,7 @@ class CityTests(unittest.TestCase):
         self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS"), [])
         expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("0")
         self.assertEqual(self.page.locator('a[href*="t.me"]').count(), 0)
-        self.page.locator('[data-city="valencia"]').click()
+        self.select_city("valencia")
         expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("1")
 
     def test_explicit_query_and_book_links(self):
@@ -71,7 +105,7 @@ class CityTests(unittest.TestCase):
         expect(self.page).to_have_url(self.base + "/barcelona/")
         self.page.goto(self.base + "/book.html?book=test-24")
         expect(self.page).to_have_url(self.base + "/book.html?book=test-24")
-        expect(self.page.locator('[data-city="valencia"]')).to_be_visible()
+        expect(self.page.locator('.city-picker summary')).to_contain_text("Валенсия")
         self.page.goto(self.base + "/")
         expect(self.page.locator("#totalCount")).to_have_text("96")
 
@@ -79,7 +113,7 @@ class CityTests(unittest.TestCase):
         self.page.goto(self.base + "/barcelona/")
         self.page.locator("[data-language-select]").select_option("es")
         expect(self.page.locator("h1")).to_contain_text("libros en ruso en Barcelona")
-        expect(self.page.locator(".city-bar")).to_contain_text("Tu ciudad")
+        expect(self.page.locator(".city-picker summary")).to_contain_text("Barcelona")
         for width in [390, 1280]:
             self.page.set_viewport_size({"width": width, "height": 900})
             self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
@@ -88,15 +122,15 @@ class CityTests(unittest.TestCase):
     def test_storage_unavailable(self):
         self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
         self.page.goto(self.base + "/barcelona/")
-        self.page.locator('[data-city="valencia"]').click()
+        self.select_city("valencia")
         expect(self.page.locator("#totalCount")).to_have_text("96")
-        self.page.locator('[data-city="barcelona"]').click()
+        self.select_city("barcelona")
         expect(self.page.locator("#totalCount")).to_have_text("0")
 
     def test_valencia_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
         self.page.goto(self.base + "/")
-        expect(self.page.locator('[data-city="barcelona"]')).to_be_visible()
+        expect(self.page.locator('.city-picker summary')).to_contain_text("Валенсия")
         self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
         self.page.screenshot(path=str(Path.home() / "biblio-valencia-390.png"), full_page=True)
 
@@ -116,6 +150,7 @@ class CityTests(unittest.TestCase):
         self.context.grant_permissions(["geolocation"])
         self.context.set_geolocation({"latitude": 41.3874, "longitude": 2.1686})
         self.page.goto(self.base + "/?city=valencia")
+        self.open_city_picker()
         self.page.get_by_role("button", name="Определить мой город").click()
         suggestion = self.page.locator(".city-status a")
         expect(suggestion).to_contain_text("Барселона")
@@ -126,6 +161,7 @@ class CityTests(unittest.TestCase):
     def test_geolocation_denied_and_outside_supported_cities(self):
         self.page.goto(self.base + "/")
         self.page.evaluate("() => { navigator.geolocation.getCurrentPosition = (success, failure) => failure({code: 1}); }")
+        self.open_city_picker()
         self.page.get_by_role("button", name="Определить мой город").click()
         expect(self.page.locator(".city-status")).to_contain_text("Выберите город вручную")
         self.page.evaluate("() => { navigator.geolocation.getCurrentPosition = success => success({coords:{latitude:48.8566,longitude:2.3522}}); }")
@@ -165,6 +201,7 @@ class CityTests(unittest.TestCase):
         self.context.grant_permissions(["geolocation"])
         self.context.set_geolocation({"latitude": 41.3874, "longitude": 2.1686})
         self.page.goto(self.base + "/?city=valencia&lang=en")
+        self.open_city_picker()
         self.page.get_by_role("button", name="Detect my city").click()
         expect(self.page.locator(".city-status a")).to_contain_text("Near Barcelona")
         self.page.locator(".city-status a").click()
@@ -196,10 +233,10 @@ class CityTests(unittest.TestCase):
             self.page.set_viewport_size({"width": width, "height": 900})
             self.page.goto(self.base + "/?city=valencia&lang=ru")
             styles = self.page.locator("head style").all_text_contents()
-            sections = self.page.locator("main > section").evaluate_all("nodes => nodes.map(node => node.className)")
+            sections = self.page.locator("main > section:not(#add-book)").evaluate_all("nodes => nodes.map(node => node.className)")
             self.page.goto(self.base + "/barcelona/?lang=ru")
             self.assertEqual(self.page.locator("head style").all_text_contents(), styles)
-            self.assertEqual(self.page.locator("main > section").evaluate_all("nodes => nodes.map(node => node.className)"), sections)
+            self.assertEqual(self.page.locator("main > section:not(#add-book)").evaluate_all("nodes => nodes.map(node => node.className)"), sections)
             expect(self.page.locator(".brand-plaque")).to_be_visible()
             expect(self.page.locator(".site-menu")).to_be_visible()
             expect(self.page.locator("#grid .book")).to_have_count(0)
@@ -221,16 +258,16 @@ class CityTests(unittest.TestCase):
             source = (Path(__file__).parent / "assets/i18n.js").read_text(encoding="utf-8")
             route.fulfill(content_type="application/javascript", body=prefix + source)
         self.context.route("**/assets/i18n.js*", capture)
-        for locale, label in [("ru", "Ваш город"), ("es", "Tu ciudad"), ("en", "Your city")]:
+        for locale, label in [("ru", "Барселона"), ("es", "Barcelona"), ("en", "Barcelona")]:
             self.page.goto(self.base + "/barcelona/?lang=" + locale)
             before = self.page.evaluate("window.selectorBeforeI18n")
             self.assertIn(label, before)
             self.assertNotIn("??", before)
-            self.assertEqual(" ".join(before.split()), " ".join(self.page.locator(".city-bar").inner_text().split()))
+            expect(self.page.locator(".city-picker summary")).to_contain_text(label)
             self.page.reload()
             self.assertIn(label, self.page.evaluate("window.selectorBeforeI18n"))
         self.page.goto(self.base + "/?city=valencia")
-        self.assertIn("Your city", self.page.evaluate("window.selectorBeforeI18n"))
+        self.assertIn("Valencia", self.page.evaluate("window.selectorBeforeI18n"))
 
     def test_city_labels_and_empty_catalog_without_javascript(self):
         context = self.browser.new_context(java_script_enabled=False)
@@ -239,6 +276,8 @@ class CityTests(unittest.TestCase):
             page.goto(self.base + "/barcelona/")
             expect(page.locator('[data-city="barcelona"]')).to_have_attribute("aria-current", "location")
             self.assertIn("Барселона", page.locator(".city-bar").inner_text())
+            page.locator(".city-picker summary").click()
+            expect(page.locator('[data-city="valencia"]')).to_be_visible()
             self.assertNotIn("??", page.locator(".city-bar").inner_text())
             expect(page.locator("#totalCount")).to_have_text("0")
             expect(page.locator("#latestGrid")).to_contain_text("пока нет книг")

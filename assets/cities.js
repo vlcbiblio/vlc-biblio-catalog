@@ -46,9 +46,26 @@
     bar.replaceChildren();
     bar.className = "city-bar";
     bar.setAttribute("aria-label", text("Выбор города", "Elegir ciudad", "Choose city"));
+    const picker = document.createElement("details");
+    picker.className = "city-picker";
+    picker.open = isHome && !valid(saved) && !valid(explicit) && !query.has("book");
+    const summary = document.createElement("summary");
+    summary.setAttribute("aria-label", text(`Город: ${names[current]}. Изменить город`, `Ciudad: ${names[current]}. Cambiar ciudad`, `City: ${names[current]}. Change city`));
+    const pin = document.createElement("span");
+    pin.textContent = "📍";
+    pin.setAttribute("aria-hidden", "true");
+    const chevron = document.createElement("span");
+    chevron.className = "city-chevron";
+    chevron.textContent = "▾";
+    chevron.setAttribute("aria-hidden", "true");
+    summary.append(pin, document.createTextNode(names[current]), chevron);
+    const options = document.createElement("div");
+    options.className = "city-options";
+    picker.append(summary, options);
+    bar.append(picker);
     const label = document.createElement("span");
     label.textContent = text("Ваш город", "Tu ciudad", "Your city");
-    bar.append(label);
+    options.append(label);
     for (const city of ["valencia", "barcelona"]) {
       const link = document.createElement("a");
       link.href = cityUrl(city).href;
@@ -56,7 +73,7 @@
       link.dataset.city = city;
       if (city === current) link.setAttribute("aria-current", "location");
       link.addEventListener("click", () => remember(city));
-      bar.append(link);
+      options.append(link);
     }
     const locate = document.createElement("button");
     locate.type = "button";
@@ -64,9 +81,18 @@
     const status = document.createElement("span");
     status.className = "city-status";
     status.setAttribute("role", "status");
-    bar.append(locate, status);
-    const host = document.querySelector("main") || document.body;
+    options.append(locate, status);
+    const host = document.querySelector(".brand-tools") || document.querySelector("main") || document.body;
     host.prepend(bar);
+    document.addEventListener("click", event => {
+      if (!bar.contains(event.target)) picker.open = false;
+    });
+    picker.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        picker.open = false;
+        summary.focus();
+      }
+    });
     const manual = text("Выберите город вручную.", "Elige la ciudad manualmente.", "Choose a city manually.");
     locate.addEventListener("click", () => {
       if (!navigator.geolocation) { status.textContent = manual; return; }
