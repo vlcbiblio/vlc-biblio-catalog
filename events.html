@@ -168,9 +168,12 @@
         .primary-link, .secondary-link { width: 100%; min-height: 44px; justify-content: center; }
       }
     </style>
+    <link rel="stylesheet" href="./assets/cities.css?v=cities-1" />
+    <script src="./assets/cities.js?v=cities-1"></script>
   </head>
   <body>
     <main class="page">
+      <nav class="city-bar" data-city-selector aria-label="????? ??????"><span>??? ?????</span><a href="./?city=valencia" data-city="valencia" aria-current="location">????????</a><a href="./barcelona/" data-city="barcelona">?????????</a><button type="button">?????????? ??? ?????</button><span class="city-status" role="status"></span></nav>
       <div class="page-tools">
         <a class="back" href="./" data-i18n="catalog.back">← Volver al catálogo</a>
         <button class="language-toggle" type="button" data-language-toggle aria-label="Cambiar el idioma a ruso">RU</button>

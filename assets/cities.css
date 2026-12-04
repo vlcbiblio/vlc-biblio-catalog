@@ -1,0 +1,8 @@
+.city-bar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 18px; padding:12px 14px; border:1px solid #dfe4dc; border-radius:12px; background:#fff; font:14px/1.5 system-ui,sans-serif; color:#4b5548; }
+.city-bar a,.city-bar button { padding:7px 12px; border:1px solid #dfe4dc; border-radius:8px; background:#fff; color:#32583d; text-decoration:none; font:inherit; cursor:pointer; }
+.city-bar a[aria-current] { background:#edf3e9; border-color:#879e7c; font-weight:650; }
+.city-bar button:disabled { opacity:.6; cursor:wait; }
+.city-bar :is(a,button):focus-visible { outline:3px solid #3869a4; outline-offset:3px; }
+.city-status { flex-basis:100%; overflow-wrap:anywhere; }
+.city-status:empty { display:none; }
+@media(max-width:560px) { .city-bar { gap:6px; padding:10px; } .city-bar > span:first-child { flex-basis:100%; } }

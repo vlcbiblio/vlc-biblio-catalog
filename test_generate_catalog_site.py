@@ -127,7 +127,8 @@ class StaticSiteGenerationTests(unittest.TestCase):
         sitemap = ElementTree.parse(root / "sitemap.xml")
         locations = {item.text for item in sitemap.findall("{*}url/{*}loc")}
         self.assertTrue(canonicals <= locations)
-        self.assertEqual(len(locations), len(books) + 6)
+        self.assertIn(generate.SITE_URL + "barcelona/", locations)
+        self.assertEqual(len(locations), len(books) + 7)
 
 
 if __name__ == "__main__":

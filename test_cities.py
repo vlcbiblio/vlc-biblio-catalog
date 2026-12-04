@@ -1,0 +1,137 @@
+"""City routing and catalog separation in a real browser, without external services."""
+import threading
+import unittest
+from functools import partial
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright, expect
+from test_catalog_navigation import CatalogHandler
+
+
+class CityTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), partial(CatalogHandler, directory=str(Path(__file__).parent)))
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+        cls.base = f"http://127.0.0.1:{cls.server.server_port}"
+        cls.playwright = sync_playwright().start()
+        cls.browser = cls.playwright.chromium.launch()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.playwright.stop()
+        cls.server.shutdown()
+        cls.server.server_close()
+        cls.thread.join()
+
+    def setUp(self):
+        self.context = self.browser.new_context()
+        self.context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(self.base) else route.abort())
+        self.page = self.context.new_page()
+        self.errors = []
+        self.page.on("pageerror", lambda error: self.errors.append(str(error)))
+
+    def tearDown(self):
+        self.context.close()
+        self.assertEqual(self.errors, [])
+
+    def test_select_remember_and_explicit_valencia(self):
+        self.page.goto(self.base + "/")
+        expect(self.page.locator("#totalCount")).to_have_text("96")
+        self.page.locator('[data-city="barcelona"]').click()
+        expect(self.page.locator("h1")).to_contain_text("Барселоне")
+        expect(self.page.locator("#totalCount")).to_have_text("0")
+        self.page.goto(self.base + "/")
+        expect(self.page).to_have_url(self.base + "/barcelona/")
+        self.page.goto(self.base + "/valencia/")
+        expect(self.page.locator("#totalCount")).to_have_text("96")
+        expect(self.page.locator('[data-city="valencia"]')).to_have_attribute("aria-current", "location")
+        self.page.goto(self.base + "/")
+        expect(self.page.locator("#totalCount")).to_have_text("96")
+
+    def test_barcelona_does_not_load_valencia_data_or_lists(self):
+        requested = []
+        self.page.on("request", lambda request: requested.append(request.url))
+        self.page.goto(self.base + "/?city=valencia")
+        self.page.evaluate("localStorage.setItem('vlc-biblio:shelf:v1:/:cart', JSON.stringify(['test-24']))")
+        requested.clear()
+        self.page.goto(self.base + "/barcelona/")
+        self.assertFalse(any("/data/books.js" in url for url in requested))
+        self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS"), [])
+        expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("0")
+        self.assertEqual(self.page.locator('a[href*="t.me"]').count(), 0)
+        self.page.locator('[data-city="valencia"]').click()
+        expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("1")
+
+    def test_explicit_query_and_book_links(self):
+        self.page.goto(self.base + "/?city=barcelona")
+        expect(self.page).to_have_url(self.base + "/barcelona/")
+        self.page.goto(self.base + "/book.html?book=test-24")
+        expect(self.page).to_have_url(self.base + "/book.html?book=test-24")
+        expect(self.page.locator('[data-city="valencia"]')).to_be_visible()
+        self.page.goto(self.base + "/")
+        expect(self.page.locator("#totalCount")).to_have_text("96")
+
+    def test_spanish_and_mobile_layout(self):
+        self.page.goto(self.base + "/barcelona/")
+        self.page.locator("[data-language-toggle]").click()
+        expect(self.page.locator("h1")).to_have_text("Libros en ruso en Barcelona")
+        expect(self.page.locator(".city-bar")).to_contain_text("Tu ciudad")
+        for width in [390, 1280]:
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            self.page.screenshot(path=str(Path.home() / f"biblio-barcelona-{width}.png"), full_page=True)
+
+    def test_storage_unavailable(self):
+        self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
+        self.page.goto(self.base + "/barcelona/")
+        self.page.locator('[data-city="valencia"]').click()
+        expect(self.page.locator("#totalCount")).to_have_text("96")
+        self.page.locator('[data-city="barcelona"]').click()
+        expect(self.page.locator("#totalCount")).to_have_text("0")
+
+    def test_valencia_mobile_layout(self):
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        self.page.goto(self.base + "/")
+        expect(self.page.locator('[data-city="barcelona"]')).to_be_visible()
+        self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        self.page.screenshot(path=str(Path.home() / "biblio-valencia-390.png"), full_page=True)
+
+    def test_valencia_search_book_and_return(self):
+        for width in [390, 1280]:
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.page.goto(self.base + "/?city=valencia")
+            self.page.locator("#search").fill("Shelf volume 024")
+            expect(self.page.locator("#grid .book")).to_have_count(1)
+            self.page.locator("#grid .book-link").click()
+            expect(self.page.locator("#content h1")).to_have_text("Shelf volume 024")
+            self.page.go_back()
+            expect(self.page.locator("#search")).to_have_value("Shelf volume 024")
+            expect(self.page.locator("#grid .book")).to_have_count(1)
+
+    def test_geolocation_suggestion_requires_click(self):
+        self.context.grant_permissions(["geolocation"])
+        self.context.set_geolocation({"latitude": 41.3874, "longitude": 2.1686})
+        self.page.goto(self.base + "/?city=valencia")
+        self.page.get_by_role("button", name="Определить мой город").click()
+        suggestion = self.page.locator(".city-status a")
+        expect(suggestion).to_contain_text("Барселона")
+        self.assertIn("city=valencia", self.page.url)
+        suggestion.click()
+        expect(self.page.locator("#totalCount")).to_have_text("0")
+
+    def test_geolocation_denied_and_outside_supported_cities(self):
+        self.page.goto(self.base + "/")
+        self.page.evaluate("() => { navigator.geolocation.getCurrentPosition = (success, failure) => failure({code: 1}); }")
+        self.page.get_by_role("button", name="Определить мой город").click()
+        expect(self.page.locator(".city-status")).to_contain_text("Выберите город вручную")
+        self.page.evaluate("() => { navigator.geolocation.getCurrentPosition = success => success({coords:{latitude:48.8566,longitude:2.3522}}); }")
+        self.page.get_by_role("button", name="Определить мой город").click()
+        expect(self.page.locator(".city-status")).to_have_text("Выберите город вручную.")
+
+
+if __name__ == "__main__":
+    unittest.main()

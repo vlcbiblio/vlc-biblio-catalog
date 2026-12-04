@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Книги на русском в Барселоне | Biblio</title>
+    <meta name="description" content="Каталог книг на русском в Барселоне. Пока в каталоге нет книг. Книги и встречи Барселоны появятся здесь." />
+    <link rel="canonical" href="https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/" />
+    <link rel="icon" href="../assets/favicon.png" />
+    <link rel="stylesheet" href="../assets/cities.css?v=cities-1" />
+    <link rel="stylesheet" href="../assets/shelf.css?v=checkout-1" />
+    <script src="../assets/cities.js?v=cities-1"></script>
+    <style>
+      * { box-sizing:border-box; } body { margin:0; background:#f7f6f1; color:#26352b; font:16px/1.6 system-ui,sans-serif; }
+      .page { width:min(100% - 32px,1180px); margin:auto; padding:28px 0 50px; }
+      .panel { padding:30px; border:1px solid #dfe4dc; border-radius:16px; background:#fff; margin-bottom:22px; }
+      .heading { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+      h1 { font-size:clamp(25px,4vw,38px); line-height:1.2; margin:8px 0 12px; } h2 { font-size:23px; margin:0 0 10px; }
+      p { max-width:720px; margin:10px 0; } .muted { color:#647164; } .eyebrow { color:#58734e; text-transform:uppercase; font-size:12px; letter-spacing:.14em; }
+      .language-toggle { border:1px solid #dfe4dc; border-radius:8px; padding:8px 12px; background:#fff; cursor:pointer; }
+      .local-nav { display:flex; flex-wrap:wrap; gap:18px; margin-top:22px; } a { color:#325f8b; } .local-nav a { text-decoration:none; }
+      .summary { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; margin:22px 0; }
+      .count { font-size:32px; font-weight:650; margin-right:6px; } .empty { text-align:center; padding:60px 24px; } .empty p { margin:12px auto; }
+      .empty-icon { font-size:42px; } footer { color:#647164; font-size:14px; }
+      @media(max-width:560px) { .page { width:calc(100% - 20px); padding-top:18px; } .panel { padding:20px; } .empty { padding:40px 18px; } }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="city-bar" data-city-selector aria-label="????? ??????"><span>??? ?????</span><a href="../?city=valencia" data-city="valencia">????????</a><a href="./" data-city="barcelona" aria-current="location">?????????</a><button type="button">?????????? ??? ?????</button><span class="city-status" role="status"></span></nav>
+      <header class="panel">
+        <div class="heading"><div><span class="eyebrow">Biblio · Barcelona</span>
+          <h1 data-city-copy="title">Книги на русском в Барселоне</h1>
+          <p class="muted" data-city-copy="subtitle">Городской каталог книг и встреч.</p>
+        </div><button class="language-toggle" type="button" data-language-toggle aria-label="Переключить язык на испанский">ES</button></div>
+        <nav class="local-nav" aria-label="Навигация"><a href="#catalog" data-city-copy="catalog">Каталог</a><a href="#events" data-city-copy="events">Встречи</a><a href="#about" data-city-copy="about">О проекте</a></nav>
+      </header>
+      <div class="summary"><div><span class="count" id="totalCount">0</span><span data-city-copy="count">книг в Барселоне</span></div><div data-shelf-toolbar></div></div>
+      <section class="panel empty" id="catalog" aria-labelledby="empty-title">
+        <div class="empty-icon" aria-hidden="true">📚</div><h2 id="empty-title" data-city-copy="empty">В каталоге пока нет книг</h2>
+        <p class="muted" data-city-copy="emptyText">Каталог Барселоны только начинается. Здесь появятся книги, которые можно взять почитать в городе.</p>
+      </section>
+      <section class="panel" id="events"><h2 data-city-copy="events">Встречи</h2><p class="muted" data-city-copy="noEvents">В Барселоне пока нет опубликованных встреч.</p></section>
+      <section class="panel" id="about"><h2 data-city-copy="about">О проекте</h2><p data-city-copy="aboutText">Это барселонская версия Biblio: отдельный каталог местных книг и встреч. Вы можете сменить город в верхней части страницы.</p></section>
+      <footer data-city-copy="footer">Biblio · Барселона</footer>
+    </main>
+    <script src="../data/cities/barcelona.js?v=cities-1"></script>
+    <script src="../assets/i18n.js?v=20261127"></script>
+    <script src="../assets/shelf.js?v=checkout-1"></script>
+    <script>
+      if (window.BiblioI18n.locale === "es") {
+        const copy = { title:"Libros en ruso en Barcelona", subtitle:"Catálogo local de libros y encuentros.", catalog:"Catálogo", events:"Encuentros", about:"Sobre el proyecto", count:"libros en Barcelona", empty:"Todavía no hay libros en el catálogo", emptyText:"El catálogo de Barcelona acaba de empezar. Aquí aparecerán libros que podrás tomar prestados en la ciudad.", noEvents:"Todavía no hay encuentros publicados en Barcelona.", aboutText:"Esta es la versión de Biblio para Barcelona, con su propio catálogo de libros y encuentros locales. Puedes cambiar de ciudad en la parte superior de la página.", footer:"Biblio · Barcelona" };
+        document.querySelectorAll("[data-city-copy]").forEach(element => { element.textContent = copy[element.dataset.cityCopy]; });
+        document.title = "Libros en ruso en Barcelona | Biblio";
+        document.querySelector('meta[name="description"]').content = "Catálogo de libros en ruso en Barcelona. Todavía no hay libros en el catálogo.";
+        document.querySelector(".local-nav").setAttribute("aria-label", "Navegación");
+      }
+    </script>
+  </body>
+</html>

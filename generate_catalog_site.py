@@ -326,6 +326,8 @@ def write_site(root: Path, books):
     ]
     home_lastmod = max(latest_dates) if latest_dates else ""
     urls = [(SITE_URL, home_lastmod), (SITE_URL + "new-year.html", home_lastmod), (SITE_URL + "events.html", ""), (SITE_URL + "events-archive.html", ""), (SITE_URL + "privacy.html", ""), (SITE_URL + "legal.html", "")]
+    if (root / "barcelona" / "index.html").is_file():
+        urls.append((SITE_URL + "barcelona/", ""))
     urls.extend((book_url(book), compact(book.get("updatedAt") or book.get("addedAt"))[:10]) for book in books)
     sitemap_items = []
     for url, lastmod in urls:

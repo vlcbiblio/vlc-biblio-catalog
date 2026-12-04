@@ -2,6 +2,24 @@
 
 Static catalog prototype for VLC Biblio.
 
+## Cities
+
+- Valencia keeps the existing catalog and all existing book URLs. `/valencia/`
+  opens it explicitly, even after Barcelona was selected.
+- `/barcelona/` has its own empty catalog and event section. It never loads
+  `data/books.js` or Valencia contacts. `data/cities/barcelona.js` is the separate
+  public payload; adding books later also requires a Barcelona catalog renderer,
+  reviewed categories and explicit local ordering routes before publication.
+- The city selector remembers the choice in this browser. The common home URL
+  follows that preference; direct Valencia book/event links remain direct links.
+  `?city=valencia` and `?city=barcelona` explicitly select a city on the home URL.
+- Geolocation runs only after clicking the detection button. It suggests the
+  nearest supported city within 80 km; the reader follows the suggestion manually.
+  Coordinates are neither stored nor sent to an external geolocation service.
+- City selection and RU/ES language selection are independent. Barcelona's lists
+  use a separate path-scoped shelf key; existing Valencia lists are preserved.
+- Browser checks: `python -X utf8 -m unittest test_cities -v`.
+
 ## Reader age and genre categories
 
 The existing search and fund selector combine with compact reader-age and genre
