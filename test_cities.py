@@ -28,7 +28,7 @@ class CityTests(unittest.TestCase):
         cls.thread.join()
 
     def setUp(self):
-        self.context = self.browser.new_context()
+        self.context = self.browser.new_context(locale="ru-RU")
         self.context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(self.base) else route.abort())
         self.page = self.context.new_page()
         self.errors = []
@@ -46,6 +46,70 @@ class CityTests(unittest.TestCase):
     def select_city(self, city):
         self.open_city_picker()
         self.page.locator(f'[data-city="{city}"]').click()
+
+    def test_browser_language_and_saved_manual_override(self):
+        self.context.add_init_script("Object.defineProperty(navigator, 'languages', {value: ['es-ES', 'en-US']})")
+        self.page.goto(self.base + "/?city=valencia")
+        expect(self.page.locator("html")).to_have_attribute("lang", "es")
+        expect(self.page.locator(".city-picker summary")).to_contain_text("València")
+        self.page.locator("[data-language-select]").select_option("ru")
+        self.page.goto(self.base + "/")
+        expect(self.page.locator("html")).to_have_attribute("lang", "ru")
+        self.page.goto(self.base + "/?lang=en")
+        expect(self.page.locator("html")).to_have_attribute("lang", "en")
+
+    def test_browser_language_fallback_and_blocked_storage(self):
+        self.context.add_init_script("""
+            Object.defineProperty(navigator, 'languages', {value: ['fr-FR', 'es-MX']});
+            Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}});
+        """)
+        self.page.goto(self.base + "/?city=valencia")
+        expect(self.page.locator("html")).to_have_attribute("lang", "es")
+
+    def test_unsupported_browser_language_uses_english(self):
+        self.context.add_init_script("Object.defineProperty(navigator, 'languages', {value: ['fr-FR']})")
+        self.page.goto(self.base + "/?city=valencia")
+        expect(self.page.locator("html")).to_have_attribute("lang", "en")
+
+    def test_first_visit_detects_then_remembers_confirmed_city(self):
+        self.context.grant_permissions(["geolocation"])
+        self.context.set_geolocation({"latitude": 41.3874, "longitude": 2.1686})
+        self.page.goto(self.base + "/")
+        expect(self.page.locator(".city-status a")).to_contain_text("Барселона")
+        self.assertEqual(self.page.evaluate("localStorage.getItem('biblio:city:v1:/')"), None)
+        self.assertEqual(self.page.url, self.base + "/")
+        self.page.locator(".city-status a").click()
+        expect(self.page.locator("#totalCount")).to_have_text("0")
+        self.context.set_geolocation({"latitude": 39.4699, "longitude": -0.3763})
+        self.page.goto(self.base + "/")
+        expect(self.page).to_have_url(self.base + "/barcelona/")
+        expect(self.page.locator(".city-status")).to_be_empty()
+
+    def test_failed_first_detection_does_not_save_or_repeat(self):
+        self.context.add_init_script("""
+            window.locationRequests = 0;
+            navigator.geolocation.getCurrentPosition = (success, failure) => {
+                window.locationRequests++;
+                failure({code: 1});
+            };
+        """)
+        self.page.goto(self.base + "/")
+        expect(self.page.locator(".city-status")).to_contain_text("Выберите город вручную")
+        self.assertEqual(self.page.evaluate("window.locationRequests"), 1)
+        self.assertIsNone(self.page.evaluate("localStorage.getItem('biblio:city:v1:/')"))
+        self.page.reload()
+        self.assertEqual(self.page.evaluate("window.locationRequests"), 0)
+        self.select_city("valencia")
+        self.page.goto(self.base + "/")
+        self.assertEqual(self.page.evaluate("localStorage.getItem('biblio:city:v1:/')"), "valencia")
+        self.assertEqual(self.page.evaluate("window.locationRequests"), 0)
+
+    def test_explicit_city_does_not_request_location(self):
+        self.context.add_init_script("navigator.geolocation.getCurrentPosition = () => { throw new Error('Unexpected geolocation'); }")
+        self.page.goto(self.base + "/?city=valencia")
+        self.page.goto(self.base + "/barcelona/")
+        self.page.goto(self.base + "/")
+        expect(self.page).to_have_url(self.base + "/barcelona/")
 
     def test_select_remember_and_explicit_valencia(self):
         self.page.goto(self.base + "/")
