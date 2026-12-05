@@ -1,5 +1,78 @@
 window.BIBLIO_BOOKS = [
   {
+    "city": "barcelona",
+    "id": "b-6ccddd40efe6",
+    "requestId": "1151",
+    "title": "Испанская грамматика за один месяц. Базовый курс",
+    "author": "С. А. Матвеев",
+    "section": "exchange",
+    "catalogStatus": "Частная библиотека",
+    "libraryKey": "user:c9d73fecd538",
+    "sourceKind": "user",
+    "availability": "available",
+    "audience": "adult",
+    "cover": "https://imo10.labirint.ru/books/445938/cover.jpg/484-0",
+    "isbn": "978-5-17-085714-2",
+    "year": "",
+    "publisher": "АСТ",
+    "annotation": "Справочник по основам испанской грамматики для самостоятельного изучения. Включает основные грамматические правила, формы неправильных глаголов и полезные приложения; материал представлен в таблицах.",
+    "sourceUrl": "https://www.labirint.ru/books/445938/",
+    "livelibUrl": "",
+    "wildberriesUrl": "",
+    "addedAt": "2026-12-05T08:57:04",
+    "updatedAt": "2026-12-05T10:19:16",
+    "authorKey": "с. а. матвеев"
+  },
+  {
+    "city": "barcelona",
+    "id": "b-c23a3f64f5f8",
+    "requestId": "1150",
+    "title": "Смерть в Венеции",
+    "author": "Томас Манн",
+    "section": "exchange",
+    "catalogStatus": "Частная библиотека",
+    "libraryKey": "user:c9d73fecd538",
+    "sourceKind": "user",
+    "availability": "available",
+    "audience": "adult",
+    "cover": "https://cdn.ast.ru/v2/ASE000000000832225/COVER/cover1__w410.jpg",
+    "isbn": "978-5-17-105428-1",
+    "year": "",
+    "publisher": "АСТ",
+    "annotation": "Сборник малой прозы Томаса Манна разных периодов творчества, включая повесть «Смерть в Венеции». Любовь, разочарование, ожидание чуда и утрата иллюзий раскрываются через тонкие психологические наблюдения и выразительный язык.",
+    "sourceUrl": "https://ast.ru/book/smert-v-venetsii-832225/",
+    "livelibUrl": "",
+    "wildberriesUrl": "",
+    "addedAt": "2026-12-05T08:49:57",
+    "updatedAt": "2026-12-05T10:19:16",
+    "authorKey": "томас манн"
+  },
+  {
+    "city": "barcelona",
+    "id": "b-dca9b2cc73fb",
+    "requestId": "1149",
+    "title": "Трест, который лопнул",
+    "author": "О. Генри",
+    "section": "exchange",
+    "catalogStatus": "Частная библиотека",
+    "libraryKey": "user:c9d73fecd538",
+    "sourceKind": "user",
+    "availability": "available",
+    "audience": "adult",
+    "cover": "https://cdn.azbooka.ru/cv/w1100/4518a6d1-5c57-4680-8d36-25762530f5cc.jpg",
+    "isbn": "978-5-389-20167-5",
+    "year": "",
+    "publisher": "Иностранка; Азбука-Аттикус",
+    "annotation": "Сборник юмористической прозы О. Генри: истории о Джеффе Питерсе и Энди Таккере и пять авторских сборников — «Четыре миллиона», «Сердце Запада», «Голос Большого Города», «Деловые люди» и «Коловращение». В книгу включены иллюстрации Григория Филипповского.",
+    "sourceUrl": "https://azbooka.ru/books/trest-kotoryy-lopnul",
+    "livelibUrl": "",
+    "wildberriesUrl": "",
+    "addedAt": "2026-12-05T08:37:41",
+    "updatedAt": "2026-12-05T10:19:16",
+    "authorKey": "о. генри"
+  },
+  {
+    "city": "valencia",
     "id": "b-50a91e3779aa",
     "requestId": "1148",
     "title": "Я воспитываю папу",
@@ -20,12 +93,12 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-11-27T16:20:02",
     "updatedAt": "2026-11-28T16:20:51",
-    "authorKey": "барановский, михаил",
-    "locationNote": "",
     "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    "originalCatalogStatus": "Pilar Faus",
+    "authorKey": "барановский, михаил"
   },
   {
+    "city": "valencia",
     "id": "b-298d7d3569d7",
     "requestId": "1145",
     "title": "Дневник Стива. Книга 2. Конёк-квадратноног",
@@ -54,6 +127,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-18be3a440062",
     "requestId": "1144",
     "title": "Робототехника на Raspberry Pi для юных конструкторов и программистов",
@@ -83,6 +157,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-578e90d36f7b",
     "requestId": "1140",
     "title": "Дневник Стива. Книга 9. Куда приводит портал",
@@ -111,6 +186,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-65d8df08e0d9",
     "requestId": "1136",
     "title": "Дневник Стива. Книга 11. Дом в темном лесу",
@@ -139,6 +215,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-68c1e4bed12b",
     "requestId": "1142",
     "title": "Пальмы на Северном полюсе. Большой рассказ об изменении климата",
@@ -168,6 +245,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6a27d3496c2c",
     "requestId": "1137",
     "title": "Дневник Стива. Книга 5. Ушастая угроза",
@@ -196,6 +274,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-723d6e575a73",
     "requestId": "1143",
     "title": "Насекомые. Детская энциклопедия",
@@ -225,6 +304,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9ee2f86b4c25",
     "requestId": "1135",
     "title": "Дневник Стива. Книга 6. Секретные МУ-Утериалы",
@@ -253,6 +333,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b1153ef0de4a",
     "requestId": "1133",
     "title": "Дневник Стива. Книга 4. Оцелот на оцелоте",
@@ -281,6 +362,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cf89e8af8b3e",
     "requestId": "1141",
     "title": "Мусор. Всё о самой неприятной вещи на свете",
@@ -310,6 +392,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d3a60501a77d",
     "requestId": "1139",
     "title": "Дневник Стива. Книга 3. Собачья жизнь",
@@ -338,6 +421,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e40ef201fb01",
     "requestId": "1138",
     "title": "Дневник Стива. Книга 8. Холодные игры",
@@ -366,6 +450,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f2cd904a7e58",
     "requestId": "1131",
     "title": "Он не слон, не лев, не птица",
@@ -395,6 +480,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fcdefd65344e",
     "requestId": "1134",
     "title": "Дневник Стива. Книга 10. На суше и на море",
@@ -423,6 +509,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ff4560a8609e",
     "requestId": "1132",
     "title": "Котик-коток",
@@ -452,6 +539,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-02e41e1a900b",
     "requestId": "1121",
     "title": "Откуда берутся деньги? Книжка с окошками",
@@ -480,6 +568,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-03df30caa38f",
     "requestId": "1122",
     "title": "100 стихов для детского сада",
@@ -509,6 +598,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-11299ba66e44",
     "requestId": "1120",
     "title": "Азбука красоты",
@@ -538,6 +628,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-12843c9f2aad",
     "requestId": "1130",
     "title": "Хвост с узорами, сапоги со шпорами",
@@ -567,6 +658,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2ce668a8756f",
     "requestId": "1126",
     "title": "Приключения капитана Врунгеля",
@@ -596,6 +688,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-37907b4abe3e",
     "requestId": "1127",
     "title": "Рассказы о природе",
@@ -625,6 +718,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42541a01690a",
     "requestId": "1119",
     "title": "Чудесное путешествие Нильса с дикими гусями",
@@ -654,6 +748,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5a9ad21a3df0",
     "requestId": "1128",
     "title": "Остров сокровищ",
@@ -683,6 +778,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-72d707eefd67",
     "requestId": "1129",
     "title": "Цвета",
@@ -712,6 +808,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7547eefadfef",
     "requestId": "1124",
     "title": "Сказки перед сном",
@@ -741,6 +838,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8e92a3cfd86d",
     "requestId": "1123",
     "title": "Доисторическая жизнь",
@@ -770,6 +868,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b3a5c529362c",
     "requestId": "1125",
     "title": "Эта книга не мусор: 50 способов избавиться от пластика, сократить количество мусора и спасти мир!",
@@ -799,6 +898,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-02a08b6effcf",
     "requestId": "1147",
     "title": "Спасём воду вместе. Учебник юного эколога",
@@ -828,6 +928,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-03c2b084f5cb",
     "requestId": "1113",
     "title": "Вселенная. Самая космическая энциклопедия",
@@ -857,6 +958,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-09aaf80db789",
     "requestId": "1146",
     "title": "Русские сказки о природе",
@@ -886,6 +988,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5272ac3642bb",
     "requestId": "1116",
     "title": "Как маленькому человеку помочь большой планете",
@@ -915,6 +1018,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-61bd431890cb",
     "requestId": "1115",
     "title": "Чешские сказки",
@@ -944,6 +1048,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a6632dcb66e7",
     "requestId": "1110",
     "title": "Лес",
@@ -973,6 +1078,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bb341fda4bfb",
     "requestId": "1111",
     "title": "Приключения барона Мюнхаузена",
@@ -1002,6 +1108,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d32f460c52b1",
     "requestId": "1112",
     "title": "Корейские народные сказки",
@@ -1031,6 +1138,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-df47a0aaec69",
     "requestId": "1117",
     "title": "Сказания Руси",
@@ -1060,6 +1168,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e66053a7d554",
     "requestId": "1114",
     "title": "Стихи и сказки",
@@ -1089,6 +1198,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e77b2970b8fc",
     "requestId": "1118",
     "title": "Могут ли коровы повлиять на глобальное потепление? И ещё 122 вопроса о климате и окружающей среде",
@@ -1118,6 +1228,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-081ab460b847",
     "requestId": "1109",
     "title": "Понятно и наглядно. Животные",
@@ -1147,6 +1258,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-71c1b62edec9",
     "requestId": "1108",
     "title": "Самые любимые сказки",
@@ -1176,6 +1288,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5c6d9a6f13c4",
     "requestId": "1104",
     "title": "Живая шляпа и другие любимые рассказы",
@@ -1205,6 +1318,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-860e11e5c893",
     "requestId": "1106",
     "title": "Спорт. Энциклопедия с развивающими заданиями",
@@ -1234,6 +1348,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c2abfb8a14a2",
     "requestId": "1107",
     "title": "Маленький Мук. Карлик Нос. Сказки",
@@ -1263,6 +1378,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f64d21306275",
     "requestId": "1105",
     "title": "Добро пожаловать на стройку! Виммельбух с окошками",
@@ -1292,6 +1408,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f8da32d7442b",
     "requestId": "1103",
     "title": "Приключения новогодних игрушек",
@@ -1321,6 +1438,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-02d74fe482c0",
     "requestId": "1101",
     "title": "Жизнь привычных вещей",
@@ -1350,6 +1468,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b5b519574870",
     "requestId": "1100",
     "title": "Веселые Основы Безопасности Жизни для малышей",
@@ -1379,6 +1498,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ef9928497b58",
     "requestId": "1102",
     "title": "Мусорная революция. Свалка о двух концах",
@@ -1408,6 +1528,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-79631bd6f86d",
     "requestId": "1099",
     "title": "Проект Барнабус",
@@ -1437,6 +1558,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a58ba2dec9f9",
     "requestId": "1098",
     "title": "Таня Гроттер и посох волхвов",
@@ -1466,6 +1588,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-23c8c0ff94f4",
     "requestId": "1094",
     "title": "Что делать, если...",
@@ -1495,6 +1618,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5ea642d5d828",
     "requestId": "1095",
     "title": "Лесные истории",
@@ -1524,6 +1648,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7ae0e40fac23",
     "requestId": "1097",
     "title": "Секрет еловых писем",
@@ -1553,6 +1678,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e72be6b90d81",
     "requestId": "1093",
     "title": "Большая книга сказок",
@@ -1582,6 +1708,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f25a826a7db2",
     "requestId": "1092",
     "title": "Сказки",
@@ -1611,6 +1738,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f8679a255c74",
     "requestId": "1096",
     "title": "Незнайка в Солнечном городе",
@@ -1640,6 +1768,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ceff7139901d",
     "requestId": "1091",
     "title": "Мир вокруг меня",
@@ -1669,6 +1798,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e14182991b20",
     "requestId": "1090",
     "title": "Мышонок Тим. Меня обижают в детском саду!",
@@ -1698,6 +1828,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c5995a07b728",
     "requestId": "1089",
     "title": "Очень может быть: 20 правдивых (или не очень) историй",
@@ -1731,6 +1862,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c9cb56dcddee",
     "requestId": "1088",
     "title": "Дон Кихот",
@@ -1764,6 +1896,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a11ff92b1fc3",
     "requestId": "1087",
     "title": "Сказки Чароводья",
@@ -1795,6 +1928,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-284dbd776171",
     "requestId": "1086",
     "title": "Тайны Чароводья. Книга шестая. Между мирами",
@@ -1826,6 +1960,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1a04917e07d7",
     "requestId": "1085",
     "title": "Тайны Чароводья. Книга пятая. Выбор сильнейшего",
@@ -1857,6 +1992,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f82e5194da8f",
     "requestId": "1084",
     "title": "Тайны Чароводья. Книга четвёртая. Невидимый остров",
@@ -1888,6 +2024,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ed2899c184a9",
     "requestId": "1083",
     "title": "Тайны Чароводья. Книга третья. Логово изгнанных",
@@ -1919,6 +2056,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-19f74451d9e3",
     "requestId": "1082",
     "title": "Тайны Чароводья. Книга вторая. Друг или враг",
@@ -1950,6 +2088,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9670c214c5ac",
     "requestId": "1081",
     "title": "Тайны Чароводья. Книга первая",
@@ -1981,6 +2120,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ae01fdc065ac",
     "requestId": "1080",
     "title": "Два «Котобоя», или Школа юных моряков",
@@ -2012,6 +2152,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-335fc1feb0ae",
     "requestId": "1079",
     "title": "Конфетная мама",
@@ -2043,6 +2184,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-edef337ea6f8",
     "requestId": "1078",
     "title": "Финиста. Сонная роза",
@@ -2074,6 +2216,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0176395abe9a",
     "requestId": "852",
     "title": "Роуз и магия маски",
@@ -2107,6 +2250,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0199833e7b65",
     "requestId": "1009",
     "title": "Мифология советского космоса",
@@ -2140,6 +2284,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-03e9558cea8b",
     "requestId": "970",
     "title": "Это же подросток! Как жить и общаться с детьми, когда они взрослеют",
@@ -2173,6 +2318,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-043e56ee3344",
     "requestId": "893",
     "title": "Дом, в котором...",
@@ -2206,6 +2352,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-051c78a815df",
     "requestId": "1020",
     "title": "Рассказы о животных",
@@ -2239,6 +2386,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-06d726edfa0f",
     "requestId": "967",
     "title": "Унесенные ветром. Том 2",
@@ -2272,6 +2420,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-07e3219e6d32",
     "requestId": "984",
     "title": "Граф Монте-Кристо. Том 1",
@@ -2305,6 +2454,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-08fc136df7a0",
     "requestId": "860",
     "title": "Дом с характером",
@@ -2338,6 +2488,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0962de9ec230",
     "requestId": "992",
     "title": "Трое в одной лодке, не считая собаки",
@@ -2371,6 +2522,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0a49f63d6acb",
     "requestId": "907",
     "title": "Не отпускай меня",
@@ -2404,6 +2556,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0ae056b9c773",
     "requestId": "930",
     "title": "Алиса в Зазеркалье",
@@ -2437,6 +2590,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0b120ad24b70",
     "requestId": "936",
     "title": "Великий Гэтсби",
@@ -2470,6 +2624,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0b1c65b6e956",
     "requestId": "941",
     "title": "Песнь Сюзанны",
@@ -2503,6 +2658,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0d581e16276b",
     "requestId": "963",
     "title": "Пеппи Длинныйчулок",
@@ -2536,6 +2692,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0dcf931c6b78",
     "requestId": "960",
     "title": "Искусство для пацанчиков по полочкам",
@@ -2569,6 +2726,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0e355d33b0c2",
     "requestId": "1006",
     "title": "Без семьи",
@@ -2602,6 +2760,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-105081a2a880",
     "requestId": "877",
     "title": "Не открывать! Малипусечки",
@@ -2635,6 +2794,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-125aabaff69c",
     "requestId": "921",
     "title": "Тысяча сияющих солнц",
@@ -2668,6 +2828,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1297f69f3a2c",
     "requestId": "974",
     "title": "Сто лет одиночества",
@@ -2701,6 +2862,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-15952057e68b",
     "requestId": "890",
     "title": "Убийство в «Восточном экспрессе»",
@@ -2734,6 +2896,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-169eda3546cb",
     "requestId": "944",
     "title": "Над пропастью во ржи",
@@ -2767,6 +2930,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1747a4f96777",
     "requestId": "868",
     "title": "Мирабель. Бал с дракончиком",
@@ -2800,6 +2964,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-184d8c623fdb",
     "requestId": "966",
     "title": "Повелитель мух",
@@ -2833,6 +2998,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-188a0eed6cf3",
     "requestId": "861",
     "title": "Воздушный замок",
@@ -2866,6 +3032,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1c81e1fba0f5",
     "requestId": "886",
     "title": "Вторая жизнь Уве",
@@ -2899,6 +3066,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1c8f1601c305",
     "requestId": "847",
     "title": "Мэри Поппинс",
@@ -2932,6 +3100,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1e91e6304686",
     "requestId": "876",
     "title": "Не открывать! Очень мягкое",
@@ -2965,6 +3134,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1ed07783a737",
     "requestId": "882",
     "title": "Точка обмана",
@@ -2998,6 +3168,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-20d92b079a83",
     "requestId": "1044",
     "title": "Маркус и Диана",
@@ -3031,6 +3202,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-21091cf398fe",
     "requestId": "870",
     "title": "Виктория-Стич. Две королевы",
@@ -3064,6 +3236,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-210b9beb83fd",
     "requestId": "1018",
     "title": "Проклятие могилы викинга: Повести",
@@ -3097,6 +3270,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2169773adca4",
     "requestId": "1046",
     "title": "Альфред Хичкок и Три Сыщика. Тайна Замка Ужасов",
@@ -3130,6 +3304,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-218d9c936a0e",
     "requestId": "916",
     "title": "Прислуга",
@@ -3163,6 +3338,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-232074b3f7b4",
     "requestId": "865",
     "title": "Мирабель. Необычная подружка",
@@ -3196,6 +3372,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2578b37cbc92",
     "requestId": "994",
     "title": "Дракула",
@@ -3229,6 +3406,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-29dc1b176044",
     "requestId": "909",
     "title": "Вечная жизнь Смерти",
@@ -3262,6 +3440,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2a00412717b2",
     "requestId": "985",
     "title": "Три мушкетёра",
@@ -3295,6 +3474,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2ad179d80d49",
     "requestId": "871",
     "title": "Виктория-Стич. Близнецы из кристалла",
@@ -3328,6 +3508,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2b14838c219c",
     "requestId": "1034",
     "title": "По ту сторону сказки. Как найти врага?",
@@ -3361,6 +3542,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2cc1630d2b8b",
     "requestId": "962",
     "title": "Эмиль из Лённеберги",
@@ -3394,6 +3576,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2dfee7167ed8",
     "requestId": "849",
     "title": "Приключения барона Мюнхаузена",
@@ -3427,6 +3610,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2ef9e4243991",
     "requestId": "977",
     "title": "Понедельник начинается в субботу. Трудно быть богом. Пикник на обочине",
@@ -3460,6 +3644,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2fa8247d0e05",
     "requestId": "923",
     "title": "Укрытие. Книга 1. Иллюзия",
@@ -3493,6 +3678,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2ffb72885953",
     "requestId": "835",
     "title": "Гравити Фолз. Дневник 3",
@@ -3525,6 +3711,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-32fe87aafc21",
     "requestId": "1030",
     "title": "Профессия — иллюстратор. Учимся мыслить творчески",
@@ -3558,6 +3745,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-332486ab4981",
     "requestId": "1065",
     "title": "Гарри Поттер и Принц-полукровка",
@@ -3591,6 +3779,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3366754da1ad",
     "requestId": "1040",
     "title": "Покой",
@@ -3624,6 +3813,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-337fff8969bd",
     "requestId": "898",
     "title": "Испания изнутри. Как на самом деле живут в стране фламенко и сиесты?",
@@ -3657,6 +3847,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-36343e42a185",
     "requestId": "885",
     "title": "Тревожные люди",
@@ -3690,6 +3881,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-36947f0d6067",
     "requestId": "1066",
     "title": "Гарри Поттер и Орден Феникса",
@@ -3723,6 +3915,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3703446515f4",
     "requestId": "914",
     "title": "Задача трёх тел",
@@ -3756,6 +3949,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-37276f8ea408",
     "requestId": "932",
     "title": "Чарли и большой стеклянный лифт",
@@ -3789,6 +3983,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-384b5e4aab8e",
     "requestId": "919",
     "title": "Служба доставки книг",
@@ -3822,6 +4017,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-38b78e0cdc0e",
     "requestId": "927",
     "title": "Руководство к действию на ближайшие дни",
@@ -3855,6 +4051,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-38cff353e762",
     "requestId": "1002",
     "title": "Прогулка по Анталье сквозь века",
@@ -3888,6 +4085,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3b2b5e99d8a9",
     "requestId": "956",
     "title": "Пятнадцатилетний капитан",
@@ -3921,6 +4119,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3cfd31b134bc",
     "requestId": "1031",
     "title": "Разреши себе творить. Артбуки, эскизные блокноты и путевые дневники",
@@ -3954,6 +4153,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3dc878c2709e",
     "requestId": "969",
     "title": "Цветы для Элджернона",
@@ -3987,6 +4187,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-430b1ae38133",
     "requestId": "884",
     "title": "Ангелы и демоны",
@@ -4020,6 +4221,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-437044994655",
     "requestId": "976",
     "title": "Затерянный мир",
@@ -4053,6 +4255,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-43d135b5a068",
     "requestId": "901",
     "title": "Как читать платье. Путеводитель по изменчивой моде от Елизаветы Тюдор до эпохи унисекс",
@@ -4086,6 +4289,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-43e9c6f74c7d",
     "requestId": "1047",
     "title": "Маска Красной Смерти",
@@ -4119,6 +4323,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-44825b285b1e",
     "requestId": "952",
     "title": "451° по Фаренгейту",
@@ -4152,6 +4357,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4496691baa0b",
     "requestId": "920",
     "title": "Счастье с книжкой. История одной книгоголички",
@@ -4185,6 +4391,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-457d6358f368",
     "requestId": "968",
     "title": "Унесенные ветром. Том 1",
@@ -4218,6 +4425,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4609e33d6778",
     "requestId": "934",
     "title": "Чарли и шоколадная фабрика",
@@ -4251,6 +4459,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-46ac950c36b4",
     "requestId": "953",
     "title": "Асино лето",
@@ -4284,6 +4493,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-46ee91dd798c",
     "requestId": "844",
     "title": "Маленькая злая книга",
@@ -4317,6 +4527,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-473792e5af9d",
     "requestId": "891",
     "title": "Десять негритят",
@@ -4350,6 +4561,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4825194a3543",
     "requestId": "1010",
     "title": "Жизнь и необыкновенные приключения Робинзона Крузо на необитаемом острове",
@@ -4383,6 +4595,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4903fbec1a98",
     "requestId": "948",
     "title": "Про котов, чаек, улиток и людей",
@@ -4416,6 +4629,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4997e62e69c5",
     "requestId": "845",
     "title": "Королевство кривых зеркал",
@@ -4449,6 +4663,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4ae868c6c51b",
     "requestId": "1007",
     "title": "Кот на Рождество",
@@ -4482,6 +4697,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4d2ecb1b00dd",
     "requestId": "1001",
     "title": "История рыжего демона",
@@ -4515,6 +4731,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4e019f51e91f",
     "requestId": "832",
     "title": "Слово о полку Игореве",
@@ -4547,6 +4764,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4eae0a7446ad",
     "requestId": "961",
     "title": "Маленькие женщины",
@@ -4580,6 +4798,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4fc859458a9a",
     "requestId": "950",
     "title": "Хоббит, или Туда и Обратно",
@@ -4613,6 +4832,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4fd84bde3683",
     "requestId": "872",
     "title": "Дневник кота-убийцы. Все истории",
@@ -4646,6 +4866,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-509b1eb9229e",
     "requestId": "1053",
     "title": "Дом с привидением",
@@ -4679,6 +4900,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52627de845b7",
     "requestId": "995",
     "title": "Волшебный квартет",
@@ -4712,6 +4934,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52862c4a767c",
     "requestId": "874",
     "title": "Не открывать! С другой планеты",
@@ -4745,6 +4968,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52c065ca4073",
     "requestId": "1000",
     "title": "Хроники Амбера",
@@ -4778,6 +5002,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52d84a94c2e6",
     "requestId": "894",
     "title": "Жареные зелёные помидоры в кафе «Полустанок»",
@@ -4811,6 +5036,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5349d777b417",
     "requestId": "1025",
     "title": "Волшебство на один денёк",
@@ -4844,6 +5070,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-536210b34d76",
     "requestId": "957",
     "title": "Двадцать тысяч лье под водой. Таинственный остров",
@@ -4877,6 +5104,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5522684acdaa",
     "requestId": "910",
     "title": "Темный лес",
@@ -4910,6 +5138,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-56e4475af8ed",
     "requestId": "858",
     "title": "Тайна заброшенного замка",
@@ -4943,6 +5172,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5a8fa8eae6f5",
     "requestId": "840",
     "title": "Дикий робот",
@@ -4976,6 +5206,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5bfbd014798d",
     "requestId": "1058",
     "title": "Шах и мат среди звёзд",
@@ -5009,6 +5240,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5c4c6073bfb6",
     "requestId": "902",
     "title": "Каштановый человечек",
@@ -5042,6 +5274,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5cd10db88a6e",
     "requestId": "1015",
     "title": "Том Сойер — сыщик",
@@ -5075,6 +5308,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5db4f298ca42",
     "requestId": "895",
     "title": "Три товарища",
@@ -5108,6 +5342,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5e006c5c23b8",
     "requestId": "843",
     "title": "Жизнь замечательных людей или приключения Петрова и Васечкина",
@@ -5141,6 +5376,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5e67f70b6a9e",
     "requestId": "1003",
     "title": "Маленький лорд Фаунтлерой и другие повести",
@@ -5174,6 +5410,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5e761742007f",
     "requestId": "1045",
     "title": "Кондуит и Швамбрания",
@@ -5207,6 +5444,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5fd802d8e846",
     "requestId": "866",
     "title": "Мирабель. Капризный денёк",
@@ -5240,6 +5478,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5fe57a2392a0",
     "requestId": "942",
     "title": "Колдун и кристалл",
@@ -5273,6 +5512,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-60aa24f568d2",
     "requestId": "848",
     "title": "Над кукушкиным гнездом",
@@ -5306,6 +5546,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-61ed5dbef4c6",
     "requestId": "1056",
     "title": "Новенький",
@@ -5339,6 +5580,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-626ce66d6c30",
     "requestId": "911",
     "title": "Эпоха сверхновой",
@@ -5372,6 +5614,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-63ae5d23569a",
     "requestId": "1048",
     "title": "Миссис Крэддок",
@@ -5405,6 +5648,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-64498933fccb",
     "requestId": "1032",
     "title": "Дюймовочка",
@@ -5438,6 +5682,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-674a30d9576d",
     "requestId": "983",
     "title": "Королева Марго",
@@ -5471,6 +5716,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6842e06a93b5",
     "requestId": "833",
     "title": "Путеводитель по Прадо",
@@ -5503,6 +5749,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-68e01532d421",
     "requestId": "972",
     "title": "Собачье сердце. Записки юного врача и другие",
@@ -5536,6 +5783,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6eb619cecc1d",
     "requestId": "933",
     "title": "Большой и Добрый Великан",
@@ -5569,6 +5817,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6eb7ba030400",
     "requestId": "859",
     "title": "Удивительный волшебник из Страны Оз",
@@ -5602,6 +5851,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6f915eb4507e",
     "requestId": "965",
     "title": "Питер Пэн и Венди",
@@ -5635,6 +5885,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7007a9ea3795",
     "requestId": "1061",
     "title": "Детство в режиме онлайн",
@@ -5668,6 +5919,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-709bd21bbb09",
     "requestId": "946",
     "title": "Небредсказуемая Вероника",
@@ -5701,6 +5953,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-71064c216c68",
     "requestId": "863",
     "title": "Бассейн, или Всё лето под открытым небом",
@@ -5734,6 +5987,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75caa6512b20",
     "requestId": "1029",
     "title": "Фантазёры",
@@ -5767,6 +6021,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75ebc6342993",
     "requestId": "1059",
     "title": "Умираю как хочу спросить! 38 жизненно важных вопросов про смерть",
@@ -5800,6 +6055,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-774ab7a5966c",
     "requestId": "904",
     "title": "Код цвета. Небесный голубой, газетный желтый, королевский фиолетовый и другие оттенки в культурной истории цвета",
@@ -5833,6 +6089,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-77e33ddac483",
     "requestId": "991",
     "title": "Тяжёлые времена",
@@ -5866,6 +6123,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-79bd891d6f91",
     "requestId": "971",
     "title": "Преступление и наказание",
@@ -5899,6 +6157,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7a1b8e85de64",
     "requestId": "1036",
     "title": "Маленькая принцесса",
@@ -5932,6 +6191,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7ae3c7430ae6",
     "requestId": "892",
     "title": "Горе невинным",
@@ -5965,6 +6225,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7c3ff9e5c082",
     "requestId": "1011",
     "title": "Золотой ключик, или Приключения Буратино",
@@ -5998,6 +6259,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7ca56de446d4",
     "requestId": "1017",
     "title": "Приключения Чиполлино",
@@ -6031,6 +6293,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7ce973dff36b",
     "requestId": "1005",
     "title": "Маленький оборвыш",
@@ -6064,6 +6327,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7d85d673ce5f",
     "requestId": "1019",
     "title": "Медвежонок Джонни. Лесные истории",
@@ -6097,6 +6361,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7e370fc6c457",
     "requestId": "955",
     "title": "В конце они оба умрут",
@@ -6130,6 +6395,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7e74241cbe9d",
     "requestId": "981",
     "title": "Война и мир. Тома 3 и 4",
@@ -6163,6 +6429,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7f1778972b62",
     "requestId": "1055",
     "title": "Лучше лети!",
@@ -6196,6 +6463,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7fe05856f7a5",
     "requestId": "879",
     "title": "Не открывать! Липко",
@@ -6229,6 +6497,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8060ba872845",
     "requestId": "880",
     "title": "Не открывать! Кусается",
@@ -6262,6 +6531,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-80e8a3facbf8",
     "requestId": "937",
     "title": "Винни-Пух и все-все-все и многое другое",
@@ -6295,6 +6565,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-818910dd8de6",
     "requestId": "896",
     "title": "Ночь в Лиссабоне; Тени в раю",
@@ -6328,6 +6599,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-81a76600fc6b",
     "requestId": "958",
     "title": "Вокруг света за 80 дней",
@@ -6361,6 +6633,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-83f2fd768e81",
     "requestId": "853",
     "title": "Роуз и тайна магии",
@@ -6394,6 +6667,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-84f82a21c379",
     "requestId": "838",
     "title": "Вид сверху. Таймлапс. Как человек меняет землю.",
@@ -6427,6 +6701,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8568eede900f",
     "requestId": "905",
     "title": "Любимчик Эпохи",
@@ -6460,6 +6735,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-85ca697670f9",
     "requestId": "1026",
     "title": "Всё о Дедморозовке",
@@ -6493,6 +6769,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8703f0c47bf2",
     "requestId": "940",
     "title": "Волки Кальи",
@@ -6526,6 +6803,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-879a20eed85b",
     "requestId": "928",
     "title": "Я всегда остаюсь собой",
@@ -6559,6 +6837,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-87aca8c873fc",
     "requestId": "988",
     "title": "Книга джунглей: Рассказы, легенды, сказки",
@@ -6592,6 +6871,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-89bab427637b",
     "requestId": "889",
     "title": "Загадка Эндхауза. Восточный экспресс. Десять негритят. Убийство Роджера Экройда",
@@ -6625,6 +6905,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8a1cf3c9e879",
     "requestId": "857",
     "title": "Полное собрание сочинений («Волшебник Изумрудного города» и другие)",
@@ -6658,6 +6939,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8b55973b42e4",
     "requestId": "989",
     "title": "Призрак Оперы",
@@ -6691,6 +6973,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8cb0cb954f3a",
     "requestId": "903",
     "title": "Книжный вор",
@@ -6724,6 +7007,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8cccf2d18d8d",
     "requestId": "987",
     "title": "Сказки",
@@ -6757,6 +7041,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8d7c3a19b346",
     "requestId": "951",
     "title": "Марсианские хроники",
@@ -6790,6 +7075,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8ec09c0aff61",
     "requestId": "993",
     "title": "Лунный камень",
@@ -6823,6 +7109,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8fc8a79557d9",
     "requestId": "1043",
     "title": "Маркус и девочки",
@@ -6856,6 +7143,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-909bff44713b",
     "requestId": "959",
     "title": "Детективное агентство ХРУМ. Гусли-самогуды",
@@ -6889,6 +7177,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-92486792c722",
     "requestId": "954",
     "title": "Бабушка сказала сидеть тихо",
@@ -6922,6 +7211,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-933516ddd847",
     "requestId": "839",
     "title": "Давай поговорим про это. О девочках, мальчиках, младенцах, семье и теле",
@@ -6955,6 +7245,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-95061d65a910",
     "requestId": "1068",
     "title": "Гарри Поттер и Дары Смерти",
@@ -6988,6 +7279,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-959880fa6c97",
     "requestId": "1057",
     "title": "Пакс",
@@ -7021,6 +7313,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-986ea546d303",
     "requestId": "1062",
     "title": "Гарри Поттер и философский камень",
@@ -7054,6 +7347,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9de50ae1d7f7",
     "requestId": "846",
     "title": "Мифы Древней Греции для детей",
@@ -7087,6 +7381,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9f5d3699bf03",
     "requestId": "1008",
     "title": "Sapiens. Краткая история человечества",
@@ -7120,6 +7415,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9f6d9b18d17a",
     "requestId": "1042",
     "title": "Остров Погибших Кораблей: Романы",
@@ -7153,6 +7449,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a036dfd51acc",
     "requestId": "867",
     "title": "Мирабель. Как трудно быть послушным!",
@@ -7186,6 +7483,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a2b3550c5d92",
     "requestId": "964",
     "title": "Пёс по имени Мани",
@@ -7219,6 +7517,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a3659c7044fa",
     "requestId": "982",
     "title": "Война и мир. Тома 1 и 2",
@@ -7252,6 +7551,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a3b8dcbd6cdd",
     "requestId": "1067",
     "title": "Гарри Поттер и Кубок огня",
@@ -7285,6 +7585,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a40df3614bf4",
     "requestId": "975",
     "title": "Записки о Шерлоке Холмсе",
@@ -7318,6 +7619,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a46e3b0ad719",
     "requestId": "926",
     "title": "Творцы совпадений",
@@ -7351,6 +7653,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a6febff05c2d",
     "requestId": "837",
     "title": "Астрономия с Владимиром Сурдиным",
@@ -7384,6 +7687,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a879114d3eed",
     "requestId": "918",
     "title": "Родительский парадокс. Море радости в океане проблем",
@@ -7417,6 +7721,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a87ed9c89fb5",
     "requestId": "1037",
     "title": "Как правильно тратить и копить деньги",
@@ -7450,6 +7755,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a9b95d927806",
     "requestId": "922",
     "title": "Укрытие. Книга 2. Смена",
@@ -7483,6 +7789,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-aa794c5955c5",
     "requestId": "1064",
     "title": "Гарри Поттер и Тайная комната",
@@ -7516,6 +7823,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b3b9dc307d85",
     "requestId": "1051",
     "title": "2/3 успеха",
@@ -7549,6 +7857,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b40c655c949f",
     "requestId": "881",
     "title": "Не открывать! Голодная",
@@ -7582,6 +7891,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b45a4fdd3a45",
     "requestId": "906",
     "title": "Мартин Иден",
@@ -7615,6 +7925,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b46365b036ac",
     "requestId": "986",
     "title": "Граф Монте-Кристо. Том 2",
@@ -7648,6 +7959,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b46ed35c7f4a",
     "requestId": "1050",
     "title": "На всякий случай",
@@ -7681,6 +7993,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b520600fb047",
     "requestId": "938",
     "title": "Кот прямо с неба",
@@ -7714,6 +8027,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b53d0be58f87",
     "requestId": "908",
     "title": "Непобедимое солнце",
@@ -7747,6 +8061,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b64359f03b09",
     "requestId": "1021",
     "title": "Судьба барабанщика: Повести",
@@ -7780,6 +8095,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b69a3281b334",
     "requestId": "864",
     "title": "Мирабель. Урок с котятами",
@@ -7813,6 +8129,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b789b856242c",
     "requestId": "841",
     "title": "Миссия дикого робота",
@@ -7846,6 +8163,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b7a2601a69ad",
     "requestId": "855",
     "title": "Серебряное копытце",
@@ -7879,6 +8197,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b80fb260bfeb",
     "requestId": "873",
     "title": "Не открывать! Царапается!",
@@ -7912,6 +8231,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b8754857b4d8",
     "requestId": "887",
     "title": "Глаза Моны",
@@ -7945,6 +8265,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b8798ee6df64",
     "requestId": "999",
     "title": "Похождения бравого солдата Швейка",
@@ -7978,6 +8299,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b94f61c5d1d3",
     "requestId": "1063",
     "title": "Гарри Поттер и узник Азкабана",
@@ -8011,6 +8333,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bbb26ecf1af4",
     "requestId": "973",
     "title": "Собор Парижской Богоматери",
@@ -8044,6 +8367,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bd4b84403af1",
     "requestId": "912",
     "title": "Шаровая молния",
@@ -8077,6 +8401,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bd61a5991b95",
     "requestId": "1033",
     "title": "Конёк-горбунок",
@@ -8110,6 +8435,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-be091f39d007",
     "requestId": "925",
     "title": "Хроники странствующего кота",
@@ -8143,6 +8469,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-be0be14a51bd",
     "requestId": "899",
     "title": "История искусств. Все, что вам нужно знать, — в одной книге",
@@ -8176,6 +8503,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bee5d37782d9",
     "requestId": "850",
     "title": "Профессия - Палеонтолог. От камня до динозавра",
@@ -8209,6 +8537,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bff3d7be1cb1",
     "requestId": "949",
     "title": "Властелин Колец",
@@ -8242,6 +8571,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c01f0638611b",
     "requestId": "897",
     "title": "Жизнь взаймы",
@@ -8275,6 +8605,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c24f1f209ad3",
     "requestId": "1060",
     "title": "Открывая Вселенную",
@@ -8308,6 +8639,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c2bd969ff6b2",
     "requestId": "1022",
     "title": "Тим Талер, или Проданный смех. Мой прадедушка, герои и я",
@@ -8341,6 +8673,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c559381f8b48",
     "requestId": "1028",
     "title": "Нелли, няня для монстров. Скакалочка-сгоралочка",
@@ -8374,6 +8707,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c6ac7a457a13",
     "requestId": "862",
     "title": "Ходячий замок",
@@ -8407,6 +8741,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c7b90c51c08c",
     "requestId": "1027",
     "title": "Мама для мамонтёнка и другие сказки",
@@ -8440,6 +8775,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c8b3241702de",
     "requestId": "915",
     "title": "Отель",
@@ -8473,6 +8809,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c8bcd69f60fb",
     "requestId": "996",
     "title": "Мы живые",
@@ -8506,6 +8843,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c9027d23a759",
     "requestId": "869",
     "title": "Мирабель. Бабушка-фея",
@@ -8539,6 +8877,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c928714854f1",
     "requestId": "980",
     "title": "Последний из могикан. Красный корсар",
@@ -8572,6 +8911,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c94ceaf93314",
     "requestId": "935",
     "title": "Ваш покорный слуга кот",
@@ -8605,6 +8945,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c9a3000e6fb1",
     "requestId": "947",
     "title": "Приключения жёлтого чемоданчика",
@@ -8638,6 +8979,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cc496bd28937",
     "requestId": "836",
     "title": "Первоклассные сказки разных народов",
@@ -8670,6 +9012,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cc84121328c0",
     "requestId": "888",
     "title": "Избранное: Роман, повесть, рассказы. Т. 2",
@@ -8703,6 +9046,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ccd85ad78ab2",
     "requestId": "998",
     "title": "Четыре жизни Хелен Ламберт",
@@ -8736,6 +9080,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cde0d6b0d3d5",
     "requestId": "945",
     "title": "Настоящая девчонка. Книга о тебе",
@@ -8769,6 +9114,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ce6a1ccb40e4",
     "requestId": "1035",
     "title": "Таинственный сад",
@@ -8802,6 +9148,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d01541ed0d40",
     "requestId": "990",
     "title": "Приключения Оливера Твиста",
@@ -8835,6 +9182,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d1aebb34ee17",
     "requestId": "851",
     "title": "Роуз и магия зеркала",
@@ -8868,6 +9216,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d269d37b7a03",
     "requestId": "931",
     "title": "Изумительный мистер Лис",
@@ -8901,6 +9250,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d303a2453f15",
     "requestId": "979",
     "title": "Шпион",
@@ -8934,6 +9284,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d34edaa006f6",
     "requestId": "913",
     "title": "О муравьях и динозаврах",
@@ -8967,6 +9318,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d75e6624046b",
     "requestId": "939",
     "title": "У кота была собака",
@@ -9000,6 +9352,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d861c920d201",
     "requestId": "875",
     "title": "Не открывать! Плюётся огнём!",
@@ -9033,6 +9386,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d89f81b5c73b",
     "requestId": "1039",
     "title": "О дивный новый мир",
@@ -9066,6 +9420,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d920c2066e09",
     "requestId": "1012",
     "title": "Капитан Сорвиголова",
@@ -9099,6 +9454,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ddaaa6d75c61",
     "requestId": "997",
     "title": "Ночной Дозор. Дневной Дозор. Сумеречный Дозор",
@@ -9132,6 +9488,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-decc2c67f97e",
     "requestId": "978",
     "title": "Всадник без головы",
@@ -9165,6 +9522,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e12c0341fc86",
     "requestId": "1041",
     "title": "Трудно быть человеком",
@@ -9198,6 +9556,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e17bd7cde953",
     "requestId": "1023",
     "title": "Чудесное путешествие Нильса с дикими гусями",
@@ -9231,6 +9590,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e85e72ffa5d8",
     "requestId": "1014",
     "title": "Приключения капитана Врунгеля",
@@ -9264,6 +9624,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e8e9148d9e4f",
     "requestId": "834",
     "title": "Ёлки зелёные! Весёлые новогодние истории",
@@ -9296,6 +9657,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ea0c7e877921",
     "requestId": "854",
     "title": "Роуз и магия холода",
@@ -9329,6 +9691,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eb3620a9d748",
     "requestId": "1038",
     "title": "Али и Нино",
@@ -9362,6 +9725,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ec7e2c005ea4",
     "requestId": "1016",
     "title": "Приключения Тома Сойера. Приключения Гекльберри Финна: Повести",
@@ -9395,6 +9759,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ed54c4fbff89",
     "requestId": "1054",
     "title": "Мой дедушка был вишней",
@@ -9428,6 +9793,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ef002eee7b43",
     "requestId": "1024",
     "title": "Аленький цветочек",
@@ -9461,6 +9827,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f0189b6b924a",
     "requestId": "924",
     "title": "Укрытие. Книга 3. Пыль",
@@ -9494,6 +9861,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f1bc5eea1171",
     "requestId": "1013",
     "title": "Муми-тролль и другие",
@@ -9527,6 +9895,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f290ed64cc7c",
     "requestId": "1069",
     "title": "Хроники Нарнии. Книга 2",
@@ -9560,6 +9929,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f4cde455bb30",
     "requestId": "900",
     "title": "История искусств. Просто о важном. Стили, направления и течения",
@@ -9593,6 +9963,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f4d3e9795bf8",
     "requestId": "878",
     "title": "Не открывать! Магия",
@@ -9626,6 +9997,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f82f495879dc",
     "requestId": "842",
     "title": "Спасение дикого робота",
@@ -9659,6 +10031,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f87fddfad4e6",
     "requestId": "943",
     "title": "Ловец снов",
@@ -9692,6 +10065,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fa274256f206",
     "requestId": "1049",
     "title": "Слепой убийца",
@@ -9720,6 +10094,7 @@ window.BIBLIO_BOOKS = [
     "coverMissingReason": "notion-source-missing"
   },
   {
+    "city": "valencia",
     "id": "b-faa593ed66a3",
     "requestId": "929",
     "title": "Алиса в Стране чудес",
@@ -9753,6 +10128,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fba6a7912c94",
     "requestId": "1052",
     "title": "Сокровища",
@@ -9786,6 +10162,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fbeebed5d945",
     "requestId": "1004",
     "title": "Хижина дяди Тома",
@@ -9819,6 +10196,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fe24025f163d",
     "requestId": "883",
     "title": "Код да Винчи",
@@ -9852,6 +10230,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fe348db3c3ed",
     "requestId": "856",
     "title": "Старик Хоттабыч",
@@ -9885,6 +10264,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fffc4ef1fba1",
     "requestId": "917",
     "title": "Разводы",
@@ -9918,6 +10298,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e8100927b5e1",
     "requestId": "831",
     "title": "1984. Скотный двор",
@@ -9947,6 +10328,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-be1918b0e3ae",
     "requestId": "830",
     "title": "Библия",
@@ -9975,6 +10357,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7c2fb09cda6d",
     "requestId": "829",
     "title": "Как выбраться из лабиринта аутизма",
@@ -9999,6 +10382,7 @@ window.BIBLIO_BOOKS = [
     "coverMissingReason": "user-approved-no-cover"
   },
   {
+    "city": "valencia",
     "id": "b-068ced1f8012",
     "requestId": "828",
     "title": "Лошади созданы, чтобы быть лошадьми",
@@ -10028,6 +10412,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b3ffcb17511c",
     "requestId": "826",
     "title": "Разреши любить. Позволь мне быть рядом",
@@ -10059,6 +10444,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-73dae1c27c86",
     "requestId": "825",
     "title": "Финиста. Сонный дом",
@@ -10090,6 +10476,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5da6db187a21",
     "requestId": "827",
     "title": "Inferno",
@@ -10119,6 +10506,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-14eee954a1db",
     "requestId": "824",
     "title": "Рассказы для детей",
@@ -10139,18 +10527,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "https://www.wildberries.ru/catalog/0/search.aspx?search=978-5-08-006959-8",
     "addedAt": "2026-09-30T21:53:39",
     "updatedAt": "2026-09-30T23:32:32",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "михаил зощенко",
     "coverImage": {
       "src": "./assets/covers/optimized/2d95eca074b1b8f01aee-720.webp",
       "srcset": "./assets/covers/optimized/9b18c3ffb1aff68d021b-360.webp 360w, ./assets/covers/optimized/2d95eca074b1b8f01aee-720.webp 720w",
       "width": 720,
       "height": 720
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-5157562c6893",
     "requestId": "823",
     "title": "Femenino plural. Doce artistas valencianas",
@@ -10180,6 +10568,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0a4b65c0f9cc",
     "requestId": "822",
     "title": "Crónica de la guerra civil española",
@@ -10209,6 +10598,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2675702a0aab",
     "requestId": "821",
     "title": "Arte y monarquía en Navarra (1328–1425)",
@@ -10238,6 +10628,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bc8a1f89cdb1",
     "requestId": "820",
     "title": "Miquel Barceló 1984–1994",
@@ -10267,6 +10658,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-951cb8a82490",
     "requestId": "819",
     "title": "Porcelain",
@@ -10296,6 +10688,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c4cd3bb16507",
     "requestId": "818",
     "title": "La luz en la pintura",
@@ -10325,6 +10718,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0c09753a6fea",
     "requestId": "817",
     "title": "Sorolla en Andalucía",
@@ -10354,6 +10748,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b155c7abb114",
     "requestId": "816",
     "title": "Iconografía moderna 1980–1985. Fotomontajes",
@@ -10383,6 +10778,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-53c810df59b9",
     "requestId": "815",
     "title": "Моя жизнь в дороге. Мемуары великой феминистки",
@@ -10412,6 +10808,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1ed1fe233b38",
     "requestId": "814",
     "title": "Психология семьи. Хрестоматия",
@@ -10432,18 +10829,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-18T11:33:54",
     "updatedAt": "2026-09-26T10:09:25",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "д. я. райгородский (редактор-составитель)",
     "coverImage": {
       "src": "./assets/covers/optimized/814f87b449347ab07549-481.webp",
       "srcset": "./assets/covers/optimized/cfbcc3ca9b5507223fcf-360.webp 360w, ./assets/covers/optimized/814f87b449347ab07549-481.webp 481w",
       "width": 481,
       "height": 734
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-4f7aeb5f2db7",
     "requestId": "813",
     "title": "Бобёр Боря-следопыт! Спасаем планету. Книжка подготовишки",
@@ -10464,18 +10861,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-18T11:30:23",
     "updatedAt": "2026-09-26T10:09:25",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "инга мари рамке, кристин куглер",
     "coverImage": {
       "src": "./assets/covers/optimized/5b9ed6d8f2c1d89d18ed-248.webp",
       "srcset": "./assets/covers/optimized/5b9ed6d8f2c1d89d18ed-248.webp 248w",
       "width": 248,
       "height": 329
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-e1d87adf06a4",
     "requestId": "812",
     "title": "Как папа был маленьким",
@@ -10496,18 +10893,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-18T11:26:24",
     "updatedAt": "2026-09-26T10:09:25",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "александр раскин",
     "coverImage": {
       "src": "./assets/covers/optimized/a53fcafe5a71c42dd58e-458.webp",
       "srcset": "./assets/covers/optimized/09d7a9f8406187958e70-360.webp 360w, ./assets/covers/optimized/a53fcafe5a71c42dd58e-458.webp 458w",
       "width": 458,
       "height": 700
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-7f1db451216a",
     "requestId": "811",
     "title": "Стихи и сказки для самых маленьких",
@@ -10528,18 +10925,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-18T11:24:10",
     "updatedAt": "2026-09-26T10:09:25",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "самуил маршак",
     "coverImage": {
       "src": "./assets/covers/optimized/1d2ff751c546f7bfcd95-600.webp",
       "srcset": "./assets/covers/optimized/46362cea546b8664d0d5-360.webp 360w, ./assets/covers/optimized/1d2ff751c546f7bfcd95-600.webp 600w",
       "width": 600,
       "height": 873
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-dcad54f55017",
     "requestId": "810",
     "title": "Волшебник Изумрудного города",
@@ -10569,6 +10966,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-40411abb0fb4",
     "requestId": "809",
     "title": "Стихи детям",
@@ -10598,6 +10996,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-057ee0dce706",
     "requestId": "797",
     "title": "Фамильяры. Книга 1. Трое против ведьмы",
@@ -10629,6 +11028,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1ef030ec5879",
     "requestId": "789",
     "title": "Колобок",
@@ -10659,6 +11059,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-23c28b8164fc",
     "requestId": "799",
     "title": "Фамильяры. Книга 3. Круг героев",
@@ -10690,6 +11091,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-33feb18bb658",
     "requestId": "807",
     "title": "Волшебная сова и К°. Секрет шкатулки",
@@ -10721,6 +11123,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3a90adc2569b",
     "requestId": "787",
     "title": "Жихарка",
@@ -10751,6 +11154,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42abe93df9c1",
     "requestId": "793",
     "title": "Булли и Лина — друзья-детективы. Дело о похищенных картах",
@@ -10782,6 +11186,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4cd864951198",
     "requestId": "798",
     "title": "Фамильяры. Книга 2. Загадки короны",
@@ -10813,6 +11218,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4f52d094c033",
     "requestId": "800",
     "title": "Фамильяры. Книга 4. Дворец грез",
@@ -10844,6 +11250,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5991cdc526f4",
     "requestId": "808",
     "title": "Волшебная сова и К°. Паутина чудес",
@@ -10875,6 +11282,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5e1380759465",
     "requestId": "802",
     "title": "Страна единорогов. Мечты единорогов",
@@ -10906,6 +11314,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-61afac09f787",
     "requestId": "796",
     "title": "Булли и Лина — друзья-детективы. Расследование ведут чемпионы",
@@ -10937,6 +11346,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-90a23ace20fe",
     "requestId": "790",
     "title": "Тараканья банда. Возвращение домой",
@@ -10968,6 +11378,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-91a33e8e3ca3",
     "requestId": "806",
     "title": "Волшебная сова и К°. Тайна единорога",
@@ -10999,6 +11410,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-aca66849677e",
     "requestId": "788",
     "title": "Про барана и козла",
@@ -11029,6 +11441,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b3337f2ca42c",
     "requestId": "805",
     "title": "Волшебная сова и К°. Опасная книга",
@@ -11060,6 +11473,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b446705e43fc",
     "requestId": "792",
     "title": "Тараканья банда. Ограбление века",
@@ -11091,6 +11505,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-be65b604e5ff",
     "requestId": "804",
     "title": "Страна единорогов. Не грусти, единорожка!",
@@ -11122,6 +11537,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c1651033c982",
     "requestId": "794",
     "title": "Булли и Лина — друзья-детективы. Секрет пропавшей вредины",
@@ -11153,6 +11569,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d05f6abd79f4",
     "requestId": "786",
     "title": "Крошечка-Хаврошечка",
@@ -11183,6 +11600,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-db8f328a873e",
     "requestId": "803",
     "title": "Страна единорогов. Колыбельная для Розочки",
@@ -11214,6 +11632,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e5277106b7d5",
     "requestId": "801",
     "title": "Страна единорогов. Волшебство, проснись!",
@@ -11245,6 +11664,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f7ab4739ac72",
     "requestId": "791",
     "title": "Тараканья банда. Сокровище для пиратов",
@@ -11276,6 +11696,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fda560a5c10d",
     "requestId": "795",
     "title": "Булли и Лина — друзья-детективы. Мохнатая миссия",
@@ -11307,6 +11728,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0286253699b6",
     "requestId": "680",
     "title": "Гарри Поттер и узник Азкабана",
@@ -11328,6 +11750,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -11338,6 +11762,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-02ff20179669",
     "requestId": "703",
     "title": "Энциклопедия для мальчиков",
@@ -11359,6 +11784,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "конн иггульден",
     "depositEur": 20,
     "coverImage": {
@@ -11369,6 +11796,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-034fbabeab3d",
     "requestId": "762",
     "title": "Моана",
@@ -11390,6 +11818,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -11400,6 +11830,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-04edea59e6ef",
     "requestId": "687",
     "title": "Каникулы у Бабы Яги",
@@ -11421,6 +11852,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга камышева",
     "depositEur": 20,
     "coverImage": {
@@ -11431,6 +11864,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0991ae081419",
     "requestId": "685",
     "title": "Книга джунглей 2",
@@ -11452,6 +11886,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -11462,6 +11898,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0a8b11d38045",
     "requestId": "721",
     "title": "Щелкунчик",
@@ -11483,6 +11920,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "эрист теодор гофман",
     "depositEur": 20,
     "coverImage": {
@@ -11493,6 +11932,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0c097196d558",
     "requestId": "646",
     "title": "Страна хороших девочек",
@@ -11514,6 +11954,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна старобинец",
     "depositEur": 20,
     "coverImage": {
@@ -11524,6 +11966,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0d0b7baba883",
     "requestId": "660",
     "title": "Где же братик?",
@@ -11545,6 +11988,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "рита зенюк",
     "depositEur": 20,
     "coverImage": {
@@ -11555,6 +12000,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0f16ed4b32a0",
     "requestId": "662",
     "title": "Pequeños regalos",
@@ -11576,6 +12022,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/439ebfc0c8255ef28d83-720.webp",
@@ -11585,6 +12033,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0f17022f43ec",
     "requestId": "751",
     "title": "Amanecer en la cosecha",
@@ -11606,6 +12055,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "suzanne-collins",
     "depositEur": 20,
     "coverImage": {
@@ -11616,6 +12067,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0f62f24d37d9",
     "requestId": "746",
     "title": "Ну ,погодите! Или двое на одного",
@@ -11637,6 +12089,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "александр курляндский",
     "depositEur": 20,
     "coverImage": {
@@ -11647,6 +12101,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0fd2dc1a9888",
     "requestId": "782",
     "title": "Все приключения шоколадного дедушки(Шоколадный дедушка. Тайна старого сундука)",
@@ -11668,6 +12123,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "валентин постников и наринэ абгарян",
     "depositEur": 20,
     "coverImage": {
@@ -11678,6 +12135,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-146049b33f84",
     "requestId": "665",
     "title": "Загадочное дело о пропаших колбасках",
@@ -11699,6 +12157,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "а. гатти, д. морозинотто",
     "depositEur": 20,
     "coverImage": {
@@ -11709,6 +12169,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-15a02414600e",
     "requestId": "736",
     "title": "Mujercitas",
@@ -11730,6 +12191,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "louisa m. alcott",
     "depositEur": 20,
     "coverImage": {
@@ -11740,6 +12203,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-15cc3b039bbe",
     "requestId": "727",
     "title": "Котофизика",
@@ -11761,6 +12225,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ирина горюнова",
     "depositEur": 20,
     "coverImage": {
@@ -11771,6 +12237,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-160aeca1304e",
     "requestId": "784",
     "title": "Винни-Пух(анг",
@@ -11792,6 +12259,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "а. а. милн",
     "depositEur": 20,
     "coverImage": {
@@ -11802,6 +12271,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-181ef4c161a3",
     "requestId": "766",
     "title": "Часодеи. Часограмма",
@@ -11823,6 +12293,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "щерба наталья",
     "depositEur": 20,
     "coverImage": {
@@ -11833,6 +12305,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1ea4f60d3522",
     "requestId": "681",
     "title": "Кот да Винчи. Похищение в день рождения",
@@ -11854,6 +12327,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "катя матюшкина",
     "depositEur": 20,
     "coverImage": {
@@ -11864,6 +12339,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1f28709eb8bd",
     "requestId": "777",
     "title": "Доктор Мёдус и секрет птерозавра",
@@ -11885,6 +12361,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "аннетте херцог и лаура беднарски",
     "depositEur": 20,
     "coverImage": {
@@ -11895,6 +12373,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-223c68859d15",
     "requestId": "693",
     "title": "Ай да концерт! Или неожиданные приключения",
@@ -11916,6 +12395,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "рита зенюк",
     "depositEur": 20,
     "coverImage": {
@@ -11926,6 +12407,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-240f22ab7bfb",
     "requestId": "749",
     "title": "Плюшевая голова",
@@ -11947,6 +12429,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "влад райбер",
     "depositEur": 20,
     "coverImage": {
@@ -11957,6 +12441,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2449967d05e3",
     "requestId": "700",
     "title": "Мармеладная бабушка",
@@ -11978,6 +12463,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников",
     "depositEur": 20,
     "coverImage": {
@@ -11988,6 +12475,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-25cac73b0c38",
     "requestId": "714",
     "title": "Книга джунглей",
@@ -12009,6 +12497,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/d469012014af5f8ea920-720.webp",
@@ -12018,6 +12508,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-26ac97c9cd9f",
     "requestId": "650",
     "title": "Приключения плюшевого тигра",
@@ -12039,6 +12530,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "софья прокофьева",
     "depositEur": 20,
     "coverImage": {
@@ -12049,6 +12542,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-28932ef7ab60",
     "requestId": "723",
     "title": "Гарри Поттер и кубок огня",
@@ -12070,6 +12564,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -12080,6 +12576,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2e0dab56f176",
     "requestId": "652",
     "title": "Храбрая сердцем",
@@ -12101,6 +12598,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -12111,6 +12610,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2ecb66e4b35d",
     "requestId": "655",
     "title": "Волшебство,проснись!",
@@ -12132,6 +12632,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна блюм",
     "depositEur": 20,
     "coverImage": {
@@ -12142,6 +12644,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2f3a1ce878d5",
     "requestId": "744",
     "title": "Новые приключения далматинецев",
@@ -12163,6 +12666,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "доди смит",
     "depositEur": 20,
     "coverImage": {
@@ -12173,6 +12678,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-300db82f394f",
     "requestId": "704",
     "title": "Часодеи. Часовая башня",
@@ -12194,6 +12700,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "щерба наталья",
     "depositEur": 20,
     "coverImage": {
@@ -12204,6 +12712,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-317f2c6208ce",
     "requestId": "639",
     "title": "Бей хвостом! Загадка солнечного дельфина",
@@ -12225,6 +12734,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "елена хрусталева",
     "depositEur": 20,
     "coverImage": {
@@ -12235,6 +12746,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-34aef7a79c04",
     "requestId": "672",
     "title": "Мяукис. Приключения ведьминого кота",
@@ -12256,6 +12768,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "альба де эван,к. домингес,п. чешир",
     "depositEur": 20,
     "coverImage": {
@@ -12266,6 +12780,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3835c2a4a751",
     "requestId": "689",
     "title": "За лесами,за горами",
@@ -12287,6 +12802,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "надежда притулина",
     "depositEur": 20,
     "coverImage": {
@@ -12297,6 +12814,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3a66eba65f86",
     "requestId": "669",
     "title": "Гарри Поттер и Орден Феникса",
@@ -12318,6 +12836,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -12328,6 +12848,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3aa3b1426952",
     "requestId": "696",
     "title": "Превращения. Из чегоделаются привычные вещи?",
@@ -12349,6 +12870,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "билл слевин",
     "depositEur": 20,
     "coverImage": {
@@ -12359,6 +12882,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3c4359f6e184",
     "requestId": "709",
     "title": "Все правила испанского языка в схемах и таблицах",
@@ -12380,6 +12904,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "с.а.матвеев",
     "depositEur": 20,
     "coverImage": {
@@ -12390,6 +12916,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3c6907fbddaf",
     "requestId": "726",
     "title": "Дерево лжи",
@@ -12411,6 +12938,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "фрэнсис хардинг",
     "depositEur": 20,
     "coverImage": {
@@ -12421,6 +12950,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3d410e1e4589",
     "requestId": "658",
     "title": "The lonely spiders",
@@ -12442,6 +12972,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "terry angell",
     "depositEur": 20,
     "coverImage": {
@@ -12452,6 +12984,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3fb691bf03c2",
     "requestId": "754",
     "title": "Алиса в стране чудес",
@@ -12473,6 +13006,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "льюис кэрролл",
     "depositEur": 20,
     "coverImage": {
@@ -12483,6 +13018,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-409c0cce7529",
     "requestId": "769",
     "title": "Scooby-Doo",
@@ -12504,6 +13040,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "j.gelsey",
     "depositEur": 20,
     "coverImage": {
@@ -12514,6 +13052,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-428b17ed375b",
     "requestId": "715",
     "title": "Русалочка",
@@ -12535,6 +13074,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -12545,6 +13086,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42e018d0d4f4",
     "requestId": "674",
     "title": "Котохимия",
@@ -12566,6 +13108,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ирина горюнова,алексей лисаченко",
     "depositEur": 20,
     "coverImage": {
@@ -12576,6 +13120,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-444896f9b436",
     "requestId": "678",
     "title": "Секрет Патера Пьетро",
@@ -12597,6 +13142,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ингвар амбьернсен",
     "depositEur": 20,
     "coverImage": {
@@ -12607,6 +13154,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4835154dcef9",
     "requestId": "648",
     "title": "Гарри Поттер и принц-полукровка",
@@ -12628,6 +13176,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -12638,6 +13188,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4a5551ad9597",
     "requestId": "666",
     "title": "Scooby-Doo",
@@ -12659,6 +13210,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "james gelsey",
     "depositEur": 20,
     "coverImage": {
@@ -12669,6 +13222,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-506279c8a0d6",
     "requestId": "728",
     "title": "Зверский детектив. 4 книги под одной обложкой",
@@ -12690,6 +13244,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна старобинец",
     "depositEur": 20,
     "coverImage": {
@@ -12700,6 +13256,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52303796d24f",
     "requestId": "761",
     "title": "Un dia por los jardines de Valencia",
@@ -12721,6 +13278,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/894c629c34ad28c1f8b6-720.webp",
@@ -12730,6 +13289,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5283c0a5a78a",
     "requestId": "694",
     "title": "Путешествия Гулливера",
@@ -12751,6 +13311,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "джонатан свифт",
     "depositEur": 20,
     "coverImage": {
@@ -12761,6 +13323,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52b6b28555e9",
     "requestId": "737",
     "title": "Азбука программирования игр в Roblox Studio. Книга 2",
@@ -12782,6 +13345,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. рубочкин и ю. вербиченко",
     "depositEur": 20,
     "coverImage": {
@@ -12792,6 +13357,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-541eeda6a729",
     "requestId": "767",
     "title": "Колыбельная для Розочки",
@@ -12813,6 +13379,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна блюм",
     "depositEur": 20,
     "coverImage": {
@@ -12823,6 +13391,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-543a56238507",
     "requestId": "756",
     "title": "Старые и новые истории о Простоквашино. Большой сборник «Планета детства»",
@@ -12844,6 +13413,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "эдуард успенский",
     "depositEur": 20,
     "coverImage": {
@@ -12854,6 +13425,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-571a8ac641a9",
     "requestId": "675",
     "title": "Почему и зачем?",
@@ -12875,6 +13447,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "мартила лаффон,ортанс де шабане",
     "depositEur": 20,
     "coverImage": {
@@ -12885,6 +13459,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-59eadfadeb01",
     "requestId": "734",
     "title": "Вредные или полезные?",
@@ -12906,6 +13481,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "жиль маканьо",
     "depositEur": 20,
     "coverImage": {
@@ -12916,6 +13493,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5d0eaf93a005",
     "requestId": "679",
     "title": "Русские народные сказки. Издание с коричневой обложкой",
@@ -12937,6 +13515,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/aa18a7c31dcbe8af58af-720.webp",
@@ -12946,6 +13526,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5d990a967fab",
     "requestId": "724",
     "title": "Дело о похищенных карпах",
@@ -12967,6 +13548,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "шойнеманн фрауке",
     "depositEur": 20,
     "coverImage": {
@@ -12977,6 +13560,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5ebcade4c5ca",
     "requestId": "739",
     "title": "Большие гонки",
@@ -12998,6 +13582,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "рита зенюк",
     "depositEur": 20,
     "coverImage": {
@@ -13008,6 +13594,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5f0a94cf0202",
     "requestId": "747",
     "title": "Учитесь у кошек",
@@ -13029,6 +13616,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга лукас",
     "depositEur": 20,
     "coverImage": {
@@ -13039,6 +13628,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6094916a6005",
     "requestId": "667",
     "title": "Карандаш и Самоделкин на Северном полюсе",
@@ -13060,6 +13650,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников(см. ю. дружков)",
     "depositEur": 20,
     "coverImage": {
@@ -13070,6 +13662,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-626c669c6f9a",
     "requestId": "668",
     "title": "Обезьяньи шалости",
@@ -13091,6 +13684,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "трейси кордерой",
     "depositEur": 20,
     "coverImage": {
@@ -13101,6 +13696,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-633a5f9c302a",
     "requestId": "656",
     "title": "Трефовый том",
@@ -13122,6 +13718,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "федор нечитайло",
     "depositEur": 20,
     "coverImage": {
@@ -13132,6 +13730,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6399e8c3b9b7",
     "requestId": "702",
     "title": "Накорми рычащего медведя",
@@ -13153,6 +13752,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "мадлен оттеншлегер и марейке фоглер",
     "depositEur": 20,
     "coverImage": {
@@ -13163,6 +13764,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6819fb0e87a4",
     "requestId": "659",
     "title": "Колючий,ушастый,а главное-зубастый",
@@ -13184,6 +13786,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ирина антонова",
     "depositEur": 20,
     "coverImage": {
@@ -13194,6 +13798,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-681f79ac78b9",
     "requestId": "657",
     "title": "Превращения",
@@ -13215,6 +13820,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "билл слевин",
     "depositEur": 20,
     "coverImage": {
@@ -13225,6 +13832,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-68baf386cb43",
     "requestId": "716",
     "title": "Испанский для новичков",
@@ -13246,6 +13854,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. с. грахович",
     "depositEur": 20,
     "coverImage": {
@@ -13256,6 +13866,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6cf5d7166228",
     "requestId": "682",
     "title": "Nick and Pat's diary",
@@ -13277,6 +13888,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "yulia puchkova",
     "depositEur": 20,
     "coverImage": {
@@ -13287,6 +13900,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d2be82e99fa",
     "requestId": "732",
     "title": "Мохнатая миссия",
@@ -13308,6 +13922,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "шойнеманн фрауке",
     "depositEur": 20,
     "coverImage": {
@@ -13318,6 +13934,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6f85d9e16f4d",
     "requestId": "684",
     "title": "Песня кукушки",
@@ -13339,6 +13956,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "фрэнсис хардинг",
     "depositEur": 20,
     "coverImage": {
@@ -13349,6 +13968,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6fa3af6bf64d",
     "requestId": "745",
     "title": "Мне письмо!",
@@ -13370,6 +13990,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга фадеева",
     "depositEur": 20,
     "coverImage": {
@@ -13380,6 +14002,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6ff9de7408eb",
     "requestId": "759",
     "title": "Плачущий монстр",
@@ -13401,6 +14024,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "влад райбер",
     "depositEur": 20,
     "coverImage": {
@@ -13411,6 +14036,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-704ff5b035e1",
     "requestId": "735",
     "title": "Послание в бутылке",
@@ -13432,6 +14058,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "франциска гем",
     "depositEur": 20,
     "coverImage": {
@@ -13442,6 +14070,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-70df092edd83",
     "requestId": "755",
     "title": "Весна-время кошек",
@@ -13463,6 +14092,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга лукас",
     "depositEur": 20,
     "coverImage": {
@@ -13473,6 +14104,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-70e3910e0c9f",
     "requestId": "654",
     "title": "Гуфи. Рассеянный,как я",
@@ -13494,6 +14126,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -13504,6 +14138,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-71f45278289a",
     "requestId": "719",
     "title": "День рождения Кота Леопольда",
@@ -13525,6 +14160,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "альберт левенбук и аркадий хайт",
     "depositEur": 20,
     "coverImage": {
@@ -13535,6 +14172,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-726a39726d64",
     "requestId": "647",
     "title": "Полная хрестоматия для начальной школы. 1-4 классы. Обложка с кораблем",
@@ -13556,6 +14194,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/a41671f09c361a3b3822-720.webp",
@@ -13565,6 +14205,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-747b59a804a8",
     "requestId": "673",
     "title": "Круглосветный Дед Мороз",
@@ -13586,6 +14227,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна никольская и александр голубев",
     "depositEur": 20,
     "coverImage": {
@@ -13596,6 +14239,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7765458fb080",
     "requestId": "663",
     "title": "Все сказки и картинки",
@@ -13617,6 +14261,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. сутеев",
     "depositEur": 20,
     "coverImage": {
@@ -13627,6 +14273,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-781fdedc4212",
     "requestId": "642",
     "title": "Часовая битва",
@@ -13648,6 +14295,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "наталья щерба",
     "depositEur": 20,
     "coverImage": {
@@ -13658,6 +14307,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-788648106759",
     "requestId": "653",
     "title": "Гарри Поттер и филосовский камень",
@@ -13679,6 +14329,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -13689,6 +14341,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-789a7a0f0d4b",
     "requestId": "688",
     "title": "Гарри Поттер и тайная комната",
@@ -13710,6 +14363,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -13720,6 +14375,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-79f43eae279d",
     "requestId": "763",
     "title": "Крутые ребята",
@@ -13741,6 +14397,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ингвар амбьернсен",
     "depositEur": 20,
     "coverImage": {
@@ -13751,6 +14409,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7f83f85fb002",
     "requestId": "649",
     "title": "Чудесное путешествие Нильса с дикими гусями",
@@ -13772,6 +14431,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "сельма лагерлеф",
     "depositEur": 20,
     "coverImage": {
@@ -13782,6 +14443,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7fe9bda65496",
     "requestId": "699",
     "title": "Кошмарный звонок",
@@ -13803,6 +14465,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "влад райбер",
     "depositEur": 20,
     "coverImage": {
@@ -13813,6 +14477,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-81d93f0b2a7c",
     "requestId": "743",
     "title": "Гарри Поттер и дары смерти",
@@ -13834,6 +14499,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "дж.ролинг",
     "depositEur": 20,
     "coverImage": {
@@ -13844,6 +14511,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8213be0d93f7",
     "requestId": "698",
     "title": "Reddy's funny stories",
@@ -13865,6 +14533,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "yulia puchkova",
     "depositEur": 20,
     "coverImage": {
@@ -13875,6 +14545,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-83941ce8bc0c",
     "requestId": "638",
     "title": "Серия:Милла и мини-мамонтенок. 1.Путешествие со звездным вихрем",
@@ -13896,6 +14567,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "а. фабиш",
     "depositEur": 20,
     "coverImage": {
@@ -13906,6 +14579,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-84197566872a",
     "requestId": "643",
     "title": "Робинзон и тринадцать жадностей",
@@ -13927,6 +14601,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "г. остер",
     "depositEur": 20,
     "coverImage": {
@@ -13937,6 +14613,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-85b646a5e2bc",
     "requestId": "753",
     "title": "101 далматинец",
@@ -13958,6 +14635,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -13968,6 +14647,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-86ed676c84ce",
     "requestId": "750",
     "title": "Паучий дар",
@@ -13989,6 +14669,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "фрэнсис хардинг",
     "depositEur": 20,
     "coverImage": {
@@ -13999,6 +14681,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-86f2134e7116",
     "requestId": "695",
     "title": "Земля королей. Червовый том",
@@ -14020,6 +14703,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "федор нечитайло",
     "depositEur": 20,
     "coverImage": {
@@ -14030,6 +14715,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-879a11800967",
     "requestId": "645",
     "title": "Секрет шкатулки",
@@ -14051,6 +14737,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "александра калинина",
     "depositEur": 20,
     "coverImage": {
@@ -14061,6 +14749,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8eb64c1e9f46",
     "requestId": "686",
     "title": "Не грусти,единорожка!",
@@ -14082,6 +14771,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна блюм",
     "depositEur": 20,
     "coverImage": {
@@ -14092,6 +14783,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-91bb6c2689ca",
     "requestId": "706",
     "title": "Найдись,прошу!",
@@ -14113,6 +14805,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "лариса назарова и константин григорьев",
     "depositEur": 20,
     "coverImage": {
@@ -14123,6 +14817,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-972573dad38a",
     "requestId": "691",
     "title": "Лошадка мохноногая торопится,бежит",
@@ -14144,6 +14839,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга колпакова",
     "depositEur": 20,
     "coverImage": {
@@ -14154,6 +14851,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-981b076f3015",
     "requestId": "718",
     "title": "Веселые рассказы о школьниках",
@@ -14175,6 +14873,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "голявкин,раскин,драгунский,пивоварова, сотник",
     "depositEur": 20,
     "coverImage": {
@@ -14185,6 +14885,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-98228864c63d",
     "requestId": "785",
     "title": "Летний лагерь",
@@ -14206,6 +14907,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "влад райбер",
     "depositEur": 20,
     "coverImage": {
@@ -14216,6 +14919,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9850113a424e",
     "requestId": "641",
     "title": "Тимур и его команда",
@@ -14237,6 +14941,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "аркадий гайдар",
     "depositEur": 20,
     "coverImage": {
@@ -14247,6 +14953,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9958c7034860",
     "requestId": "707",
     "title": "Неожиданное наследство",
@@ -14268,6 +14975,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ингвар амбьернсен",
     "depositEur": 20,
     "coverImage": {
@@ -14278,6 +14987,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9d280a71d415",
     "requestId": "635",
     "title": "Тараканы",
@@ -14299,6 +15009,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ю несбе",
     "depositEur": 20,
     "coverImage": {
@@ -14309,6 +15021,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9e7009b540ab",
     "requestId": "781",
     "title": "Кошкам можно все",
@@ -14330,6 +15043,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга лукас",
     "depositEur": 20,
     "coverImage": {
@@ -14340,6 +15055,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a35b4cc536bd",
     "requestId": "748",
     "title": "Карандаш и Самоделкин на острове динозавров",
@@ -14361,6 +15077,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников(см. ю. дружков)",
     "depositEur": 20,
     "coverImage": {
@@ -14371,6 +15089,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a4199ff70ec0",
     "requestId": "664",
     "title": "Дикий путь домой",
@@ -14392,6 +15111,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "софи кертли",
     "depositEur": 20,
     "coverImage": {
@@ -14402,6 +15123,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a6786c922564",
     "requestId": "636",
     "title": "The adventures in the grasslands",
@@ -14423,6 +15145,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "yulia puchkova",
     "depositEur": 20,
     "coverImage": {
@@ -14433,6 +15157,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a7678299353d",
     "requestId": "776",
     "title": "Карандаш и Самоделкин на необитаемом острове",
@@ -14454,6 +15179,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников",
     "depositEur": 20,
     "coverImage": {
@@ -14464,6 +15191,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a7b793af433e",
     "requestId": "677",
     "title": "Platero y yo",
@@ -14485,6 +15213,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "juan ramon jimenez",
     "depositEur": 20,
     "coverImage": {
@@ -14495,6 +15225,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a8d153ac4694",
     "requestId": "712",
     "title": "Трое против ведьмы",
@@ -14516,6 +15247,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "адам джейн эпштейн,э.джейкобсон",
     "depositEur": 20,
     "coverImage": {
@@ -14526,6 +15259,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a9b8556ec6cb",
     "requestId": "764",
     "title": "Большой переполох,или как довести бабушек до белого каления",
@@ -14547,6 +15281,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "кристина марси",
     "depositEur": 20,
     "coverImage": {
@@ -14557,6 +15293,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-aaec1cc25794",
     "requestId": "774",
     "title": "Scooby-Doo",
@@ -14578,6 +15315,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "j. gelsey",
     "depositEur": 20,
     "coverImage": {
@@ -14588,6 +15327,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ac44675fb141",
     "requestId": "676",
     "title": "Вредные или полезные?. Животные с дурной репутацией",
@@ -14609,6 +15349,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "жиль маканьо",
     "depositEur": 20,
     "coverImage": {
@@ -14619,6 +15361,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b03b53daebfe",
     "requestId": "711",
     "title": "Большая книга сказок про Бабу Ягу",
@@ -14640,6 +15383,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга камышева",
     "depositEur": 20,
     "coverImage": {
@@ -14650,6 +15395,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b17a9f713f78",
     "requestId": "738",
     "title": "Ошибаются даже кошки",
@@ -14671,6 +15417,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга лукас",
     "depositEur": 20,
     "coverImage": {
@@ -14681,6 +15429,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b4978f5e95e7",
     "requestId": "683",
     "title": "Карандаш и Самоделкин в Стране пирамид",
@@ -14702,6 +15451,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников(см. ю. дружков)",
     "depositEur": 20,
     "coverImage": {
@@ -14712,6 +15463,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b50a7b33a666",
     "requestId": "779",
     "title": "Спешите делать добрые дела",
@@ -14733,6 +15485,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/889091f347925a8d7cb7-720.webp",
@@ -14742,6 +15496,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b984c24e6ed5",
     "requestId": "640",
     "title": "Часодеи. Часовое имя",
@@ -14763,6 +15518,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "щерба наталья",
     "depositEur": 20,
     "coverImage": {
@@ -14773,6 +15530,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bab5b6a1d260",
     "requestId": "710",
     "title": "Плетёный король",
@@ -14794,6 +15552,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "к. анкрум",
     "depositEur": 20,
     "coverImage": {
@@ -14804,6 +15564,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bc5e04fce106",
     "requestId": "725",
     "title": "Солнышко на память",
@@ -14825,6 +15586,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. сутеев",
     "depositEur": 20,
     "coverImage": {
@@ -14835,6 +15598,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bebbe3246adb",
     "requestId": "783",
     "title": "Полная хрестоматия для начальной школы. 1-4 классы. Обложка с воздушным шаром",
@@ -14856,6 +15620,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/9736a0219751707152d1-720.webp",
@@ -14865,6 +15631,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bf34d63d0cea",
     "requestId": "701",
     "title": "Как Уинстон доставил Рождество. Рождественская история с адвент-календарем",
@@ -14886,6 +15653,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "алекс т. смит",
     "depositEur": 20,
     "coverImage": {
@@ -14896,6 +15665,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c43f2d286a86",
     "requestId": "752",
     "title": "Северная корона",
@@ -14917,6 +15687,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна джейн",
     "depositEur": 20,
     "coverImage": {
@@ -14927,6 +15699,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c4fc884c6e8d",
     "requestId": "730",
     "title": "Вес-все-все дети и эти",
@@ -14948,6 +15721,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "г. остер",
     "depositEur": 20,
     "coverImage": {
@@ -14958,6 +15733,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c50fbbb47b88",
     "requestId": "775",
     "title": "Немезида",
@@ -14979,6 +15755,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ю несбе",
     "depositEur": 20,
     "coverImage": {
@@ -14989,6 +15767,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c5536a2fc610",
     "requestId": "771",
     "title": "Азбука программирования игр в Roblox Studio. Книга 1",
@@ -15010,6 +15789,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. рубочкин и ю. вербиченко",
     "depositEur": 20,
     "coverImage": {
@@ -15020,6 +15801,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c73899614890",
     "requestId": "651",
     "title": "Easy stories",
@@ -15041,6 +15823,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "простые рассказы. а1",
     "depositEur": 20,
     "coverImage": {
@@ -15051,6 +15835,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ca1275bbc399",
     "requestId": "705",
     "title": "Vision salvaje",
@@ -15072,6 +15857,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "fotografos 2006",
     "depositEur": 20,
     "coverImage": {
@@ -15082,6 +15869,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cac42f0d439e",
     "requestId": "733",
     "title": "Часодеи. Часовое сердце",
@@ -15103,6 +15891,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "щерба наталья",
     "depositEur": 20,
     "coverImage": {
@@ -15113,6 +15903,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cc38bf53380e",
     "requestId": "760",
     "title": "Кошачья маска",
@@ -15134,6 +15925,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "влад райбер",
     "depositEur": 20,
     "coverImage": {
@@ -15144,6 +15937,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d4d8c137249d",
     "requestId": "765",
     "title": "7 иллюстрированных словарей русского языка для детей в одной книге(см.науки и программирование)",
@@ -15165,6 +15959,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "д. в. недогонов(составитель)",
     "depositEur": 20,
     "coverImage": {
@@ -15175,6 +15971,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d536b78163e6",
     "requestId": "780",
     "title": "Милла и мини-мамонтенок. Путешествие со звездным вихрем",
@@ -15196,6 +15993,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "александра фабиш",
     "depositEur": 20,
     "coverImage": {
@@ -15206,6 +16005,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d709b50f3e6f",
     "requestId": "770",
     "title": "Entrenamiento de tu Perro",
@@ -15227,6 +16027,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "uschi birr y ekard lind",
     "depositEur": 20,
     "coverImage": {
@@ -15237,6 +16039,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d98a41c72460",
     "requestId": "758",
     "title": "Зверополис",
@@ -15258,6 +16061,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "disney комиксы",
     "depositEur": 20,
     "coverImage": {
@@ -15268,6 +16073,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-db8adb44414c",
     "requestId": "670",
     "title": "Расследование ведут чемпионы",
@@ -15289,6 +16095,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "шойнеманн фрауке",
     "depositEur": 20,
     "coverImage": {
@@ -15299,6 +16107,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-dd7211ab2de3",
     "requestId": "671",
     "title": "Спасти Деда Мороза!. Новогодняя сказка",
@@ -15320,6 +16129,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "а. усачев и м. мокиенко",
     "depositEur": 20,
     "coverImage": {
@@ -15330,6 +16141,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-de126b828536",
     "requestId": "773",
     "title": "Старые и новые истории о Простоквашино. Издание АСТ",
@@ -15351,6 +16163,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "эдуард успенский",
     "depositEur": 20,
     "coverImage": {
@@ -15361,6 +16175,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-de87f4ae8cc1",
     "requestId": "708",
     "title": "Как?",
@@ -15382,6 +16197,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "мартила лаффон,ортанс де шабане",
     "depositEur": 20,
     "coverImage": {
@@ -15392,6 +16209,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-dee2c3136e37",
     "requestId": "713",
     "title": "Карандаш и Самоделкин на Острове гигантских насекомых",
@@ -15413,6 +16231,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников(см. ю. дружков)",
     "depositEur": 20,
     "coverImage": {
@@ -15423,6 +16243,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e00dae6a3310",
     "requestId": "637",
     "title": "Часодеи. Часовой ключ",
@@ -15444,6 +16265,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "щерба наталья",
     "depositEur": 20,
     "coverImage": {
@@ -15454,6 +16277,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e0bbf087c984",
     "requestId": "757",
     "title": "Неандертальский мальчик в школе и дома",
@@ -15475,6 +16299,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "лучано мальмузи",
     "depositEur": 20,
     "coverImage": {
@@ -15485,6 +16311,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e101ecfdae90",
     "requestId": "690",
     "title": "Совсем немного магии",
@@ -15506,6 +16333,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "трейси кордерой",
     "depositEur": 20,
     "coverImage": {
@@ -15516,6 +16345,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e1634199b887",
     "requestId": "697",
     "title": "Пентаграмма",
@@ -15537,6 +16367,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ю несбе",
     "depositEur": 20,
     "coverImage": {
@@ -15547,6 +16379,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e2ec46d05e22",
     "requestId": "717",
     "title": "Мечты единорогов",
@@ -15568,6 +16401,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна блюм",
     "depositEur": 20,
     "coverImage": {
@@ -15578,6 +16413,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e3bcc43f3a23",
     "requestId": "720",
     "title": "Паутина чудес",
@@ -15599,6 +16435,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "александра калинина",
     "depositEur": 20,
     "coverImage": {
@@ -15609,6 +16447,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eaa89e9cfcc3",
     "requestId": "740",
     "title": "Кот да Винчи",
@@ -15630,6 +16469,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "катя матюшкина",
     "depositEur": 20,
     "coverImage": {
@@ -15640,6 +16481,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eb444826d531",
     "requestId": "741",
     "title": "Спасибо Уинн-Дикси",
@@ -15661,6 +16503,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "кейт ди камило",
     "depositEur": 20,
     "coverImage": {
@@ -15671,6 +16515,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ee3a4f56489b",
     "requestId": "731",
     "title": "Программирование для детей",
@@ -15692,6 +16537,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "к. ворденман+ дж. вудкок+ ш. макаманус и др",
     "depositEur": 20,
     "coverImage": {
@@ -15702,6 +16549,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ef082fdfd146",
     "requestId": "729",
     "title": "Винни-Пух(анг. рус)",
@@ -15723,6 +16571,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "а. а. милн",
     "depositEur": 20,
     "coverImage": {
@@ -15733,6 +16583,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f00fa14f933f",
     "requestId": "778",
     "title": "Секрет пропавшей вредины",
@@ -15754,6 +16605,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "шойнеманн фрауке",
     "depositEur": 20,
     "coverImage": {
@@ -15764,6 +16617,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f119025dce3c",
     "requestId": "692",
     "title": "Карандаш и Самоделкин в деревне Козявкино",
@@ -15785,6 +16639,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. постников(см. ю. дружков)",
     "depositEur": 20,
     "coverImage": {
@@ -15795,6 +16651,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f32897359def",
     "requestId": "722",
     "title": "Новая школа",
@@ -15816,6 +16673,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "arrikin books",
     "depositEur": 20,
     "coverImage": {
@@ -15826,6 +16685,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f7673f4d3ca6",
     "requestId": "768",
     "title": "Самая жуткая ночь",
@@ -15847,6 +16707,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "трейси кордерой",
     "depositEur": 20,
     "coverImage": {
@@ -15857,6 +16719,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f908287412d8",
     "requestId": "772",
     "title": "El club comic de ChikiGato. 1 .Dav Pilkey",
@@ -15878,6 +16741,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/d5ebefa93746fa876489-720.webp",
@@ -15887,6 +16752,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fa2f5f727d7a",
     "requestId": "661",
     "title": "Ведьма",
@@ -15908,6 +16774,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна джейн",
     "depositEur": 20,
     "coverImage": {
@@ -15918,6 +16786,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fb31f0cd4b8e",
     "requestId": "644",
     "title": "Сборник. Внеклассное чтение",
@@ -15939,6 +16808,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "чехов,платонов,пришвин,житков,бажов,шварц,зощенко,драгунский",
     "depositEur": 20,
     "coverImage": {
@@ -15949,6 +16820,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fd10d752f976",
     "requestId": "742",
     "title": "Опасная книга",
@@ -15970,6 +16842,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-17T09:31:04+02:00",
     "updatedAt": "2026-09-17T14:20:30",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "александра калинина",
     "depositEur": 20,
     "coverImage": {
@@ -15980,6 +16854,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0021bff5db0d",
     "requestId": "630",
     "title": "Утраченное сокровище",
@@ -16001,6 +16876,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16011,6 +16888,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-03ba16215483",
     "requestId": "623",
     "title": "Говорящий карман",
@@ -16032,6 +16910,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16042,6 +16922,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0e7e07ca7ce8",
     "requestId": "624",
     "title": "Тигр в рюкзаке",
@@ -16063,6 +16944,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16073,6 +16956,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-151ab6b4cf0d",
     "requestId": "632",
     "title": "Красношейка",
@@ -16094,6 +16978,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ю несбе",
     "depositEur": 20,
     "coverImage": {
@@ -16104,6 +16990,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1690d42fd82e",
     "requestId": "629",
     "title": "Тайная лестница",
@@ -16125,6 +17012,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16135,6 +17024,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-173ceaeb82e8",
     "requestId": "633",
     "title": "Как Уинстон вернулся домой на Рождество",
@@ -16156,6 +17046,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "алекс т. смит",
     "depositEur": 20,
     "coverImage": {
@@ -16166,6 +17058,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1f5693acf18a",
     "requestId": "634",
     "title": "Как Уинстон доставил Рождество",
@@ -16187,6 +17080,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "алекс т. смит",
     "depositEur": 20,
     "coverImage": {
@@ -16197,6 +17092,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2a684d81be64",
     "requestId": "627",
     "title": "Почему русалка плачет",
@@ -16218,6 +17114,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16228,6 +17126,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-394f75f907f8",
     "requestId": "622",
     "title": "Секрет пролитых чернил",
@@ -16249,6 +17148,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16259,6 +17160,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3a595aa7fd3d",
     "requestId": "628",
     "title": "Щенок под прикрытием",
@@ -16280,6 +17182,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16290,6 +17194,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42fbc80c8eed",
     "requestId": "618",
     "title": "Щенок из кармана",
@@ -16311,6 +17216,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16321,6 +17228,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-436489e3f16f",
     "requestId": "615",
     "title": "Котенок Пушинка,или рождественское чудо",
@@ -16342,6 +17250,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16352,6 +17262,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-563ff16badc8",
     "requestId": "608",
     "title": "Щенок Тоби,или старший друг",
@@ -16373,6 +17284,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16383,6 +17296,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-64bfb4987025",
     "requestId": "607",
     "title": "Мышонок Трюфель",
@@ -16404,6 +17318,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16414,6 +17330,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-703d85b56a7c",
     "requestId": "614",
     "title": "Щенок Крошка,или друзья навек",
@@ -16435,6 +17352,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16445,6 +17364,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-786608e2987d",
     "requestId": "613",
     "title": "Котенок Одуванчик,или игра в прятки",
@@ -16466,6 +17386,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16476,6 +17398,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8579afedbb9d",
     "requestId": "606",
     "title": "Котенок Клео,или путешествие непоседы",
@@ -16497,6 +17420,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16507,6 +17432,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9ce42c0169a2",
     "requestId": "616",
     "title": "Щенок Люси,или переполох на каникулах",
@@ -16528,6 +17454,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16538,6 +17466,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a1137ced1235",
     "requestId": "621",
     "title": "Пропавший изумруд",
@@ -16559,6 +17488,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16569,6 +17500,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a6b25616cf9f",
     "requestId": "612",
     "title": "Щенок Элли,или долгая дорога домой",
@@ -16590,6 +17522,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16600,6 +17534,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b0a29cbc3a81",
     "requestId": "609",
     "title": "Котенок Сильвер,или полосатый храбрец",
@@ -16621,6 +17556,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16631,6 +17568,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b2440a90f2c1",
     "requestId": "610",
     "title": "Щенок Оскар,или секрет счастливого рождества",
@@ -16652,6 +17590,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16662,6 +17602,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c78e1139a59f",
     "requestId": "611",
     "title": "Щенок Любимчик,или давай мириться!",
@@ -16683,6 +17624,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16693,6 +17636,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c931a2c3637d",
     "requestId": "620",
     "title": "Дерево с секретом",
@@ -16714,6 +17658,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16724,6 +17670,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-dc8ef91bbfa9",
     "requestId": "631",
     "title": "Перо феникса",
@@ -16745,6 +17692,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16755,6 +17704,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e14d5ea25010",
     "requestId": "625",
     "title": "Серебряная пони,или счастливое волшебство",
@@ -16776,6 +17726,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16786,6 +17738,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ed91a7fbcae3",
     "requestId": "617",
     "title": "Котенок Милли,или с возвращением,леопард!",
@@ -16807,6 +17760,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16817,6 +17772,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-efc6021b0f5d",
     "requestId": "626",
     "title": "Призрак кошки",
@@ -16838,6 +17794,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16848,6 +17806,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f8b8f888579e",
     "requestId": "619",
     "title": "Пес из лунного света",
@@ -16869,6 +17828,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16879,6 +17840,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ff636e316295",
     "requestId": "605",
     "title": "Щенок Уголек,или как перестать бояться",
@@ -16900,6 +17862,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T21:08:14+02:00",
     "updatedAt": "2026-09-16T21:08:14+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16910,6 +17874,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0e5caece89af",
     "requestId": "592",
     "title": "Котенок Дымка,или тайна домика на дереве",
@@ -16931,6 +17896,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16941,6 +17908,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-11172bbacc1c",
     "requestId": "597",
     "title": "Котенок Звездочка,или двойной сюрприз",
@@ -16962,6 +17930,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -16972,6 +17942,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-191c740b5bd5",
     "requestId": "600",
     "title": "Щенок Асти,или послушай,как я читаю",
@@ -16993,6 +17964,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17003,6 +17976,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-381d9747ae44",
     "requestId": "589",
     "title": "Волшебная сова и Ко. Тайна единорога",
@@ -17024,6 +17998,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "преображенская евгения",
     "depositEur": 20,
     "coverImage": {
@@ -17034,6 +18010,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-513d8cb7197c",
     "requestId": "593",
     "title": "Котенок Роззи,или острый нюх",
@@ -17055,6 +18032,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17065,6 +18044,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6342554759ea",
     "requestId": "603",
     "title": "Щенок Гарри,или здравствуй,дом!",
@@ -17086,6 +18066,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17096,6 +18078,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7f495f776342",
     "requestId": "591",
     "title": "Котенок Усатик,или отважное сердце",
@@ -17117,6 +18100,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17127,6 +18112,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8791088ba30a",
     "requestId": "588",
     "title": "Настоящие приключения",
@@ -17148,6 +18134,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "эдуард веркин",
     "depositEur": 20,
     "coverImage": {
@@ -17158,6 +18146,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-897fb9e70a4b",
     "requestId": "590",
     "title": "Щенок Джесс,или давай дружить!",
@@ -17179,6 +18168,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17189,6 +18180,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-92b06f6eea8d",
     "requestId": "596",
     "title": "Щенок Рина,или таинственное путешествие",
@@ -17210,6 +18202,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17220,6 +18214,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9a0db721bb52",
     "requestId": "584",
     "title": "Последний \"Котобой\", или Вверх и вниз по Амазонке",
@@ -17241,6 +18236,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "андрей усачев",
     "depositEur": 20,
     "coverImage": {
@@ -17251,6 +18248,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ba6172c97610",
     "requestId": "585",
     "title": "Месть зубной феи",
@@ -17272,6 +18270,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "норклифф джеймс",
     "depositEur": 20,
     "coverImage": {
@@ -17282,6 +18282,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bf17ed4347cd",
     "requestId": "598",
     "title": "Щенок Монти,или развесели меня!",
@@ -17303,6 +18304,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17313,6 +18316,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c0079e48fc50",
     "requestId": "599",
     "title": "Котенок Пуговка,или храбрость в награду",
@@ -17334,6 +18338,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17344,6 +18350,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cda91a7d8e60",
     "requestId": "595",
     "title": "Щенок Уинстон,или неделя добрых дел",
@@ -17365,6 +18372,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17375,6 +18384,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e24a3d18d569",
     "requestId": "586",
     "title": "Карандаш и Самоделкин на острове фантастических растений",
@@ -17396,6 +18406,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/c8ba3af2d8e88e66ab0e-700.webp",
@@ -17405,6 +18417,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eadffebb1a71",
     "requestId": "601",
     "title": "Щенок Сэм,или украденное счастье",
@@ -17426,6 +18439,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17436,6 +18451,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ee7c4d03cfa6",
     "requestId": "594",
     "title": "Котенок Клякса,или загадка привидения",
@@ -17457,6 +18473,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17467,6 +18485,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f7bfcf5e3082",
     "requestId": "604",
     "title": "Щенок Тимми,или я иду искать!",
@@ -17488,6 +18507,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17498,6 +18519,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f9ab9ec4f551",
     "requestId": "587",
     "title": "Потусторонний город",
@@ -17519,6 +18541,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "райбер влад",
     "depositEur": 20,
     "coverImage": {
@@ -17529,6 +18553,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fe100eca2ebf",
     "requestId": "602",
     "title": "Котенок Веснушка,или как научиться помогать",
@@ -17550,6 +18575,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T20:41:53+02:00",
     "updatedAt": "2026-09-16T20:41:53+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -17560,6 +18587,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-00ec7431c419",
     "requestId": "574",
     "title": "Милла и мини-мамонтенок. Находка на клубничной грядке",
@@ -17581,6 +18609,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "а. фабиш",
     "depositEur": 20,
     "coverImage": {
@@ -17591,6 +18621,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-08043459d92b",
     "requestId": "580",
     "title": "Рассвет Жатвы",
@@ -17612,6 +18643,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "suzanne-collins",
     "depositEur": 20,
     "coverImage": {
@@ -17622,6 +18655,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0d004056ce08",
     "requestId": "572",
     "title": "Фрося - ель обыкновенная",
@@ -17643,6 +18677,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "ольга фадеева",
     "depositEur": 20,
     "coverImage": {
@@ -17653,6 +18689,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-24b380bfc135",
     "requestId": "571",
     "title": "Шоколадная война",
@@ -17674,6 +18711,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "роберт кормье",
     "depositEur": 20,
     "coverImage": {
@@ -17684,6 +18723,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-24f2686e8ac4",
     "requestId": "576",
     "title": "Приключения в мире чисел",
@@ -17705,6 +18745,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. левшин,эм. александрова",
     "depositEur": 20,
     "coverImage": {
@@ -17715,6 +18757,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2a1e47161703",
     "requestId": "562",
     "title": "451° по Фаренгейту",
@@ -17736,6 +18779,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "рэй брэдбери",
     "depositEur": 20,
     "coverImage": {
@@ -17746,6 +18791,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-35cb2dfd591a",
     "requestId": "579",
     "title": "Серебряные глаза",
@@ -17767,6 +18813,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "скотт коутон; кира брид-райсли",
     "depositEur": 20,
     "coverImage": {
@@ -17777,6 +18825,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-402b10c73c02",
     "requestId": "565",
     "title": "Ходячий замок",
@@ -17798,6 +18847,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "диана уинн джонс",
     "depositEur": 20,
     "coverImage": {
@@ -17808,6 +18859,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-601ac8374c95",
     "requestId": "567",
     "title": "Все приключения и странствия двух филоматиков",
@@ -17829,6 +18881,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. левшин,эм. александрова",
     "depositEur": 20,
     "coverImage": {
@@ -17839,6 +18893,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-67fbf87fecab",
     "requestId": "573",
     "title": "Алиса в Зазеркалье. Внеклассное чтение",
@@ -17860,6 +18915,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "льюис кэрролл",
     "depositEur": 20,
     "coverImage": {
@@ -17870,6 +18927,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d930d3cad0b",
     "requestId": "581",
     "title": "Все приключения рассеянного магистра. Трилогия",
@@ -17891,6 +18949,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. левин",
     "depositEur": 20,
     "coverImage": {
@@ -17901,6 +18961,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6e62b6287d68",
     "requestId": "563",
     "title": "Все приключения нулика. Трилогия",
@@ -17922,6 +18983,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "в. левин",
     "depositEur": 20,
     "coverImage": {
@@ -17932,6 +18995,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-800ab8010f40",
     "requestId": "568",
     "title": "Сказание о Дональде. Волшебный молот",
@@ -17953,6 +19017,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/b25fd1d28d3239dab8cd-484.webp",
@@ -17962,6 +19028,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9652d25e34a8",
     "requestId": "564",
     "title": "Винт Разболтайло. Гениальный, как я",
@@ -17983,6 +19050,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "сальваньини руди, маккетто августо, бадино серджо",
     "depositEur": 20,
     "coverImage": {
@@ -17993,6 +19062,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ac550d06312c",
     "requestId": "577",
     "title": "Потерянная во времени",
@@ -18014,6 +19084,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "arrikin books",
     "depositEur": 20,
     "coverImage": {
@@ -18024,6 +19096,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-adadcab86ee9",
     "requestId": "569",
     "title": "Призрак города. Блоквью миддл",
@@ -18045,6 +19118,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "arrikin books",
     "depositEur": 20,
     "coverImage": {
@@ -18055,6 +19130,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bcc8af8d80d9",
     "requestId": "570",
     "title": "Поверить в чудо,или как спасти Новый год",
@@ -18076,6 +19152,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анастасия лютикова",
     "depositEur": 20,
     "coverImage": {
@@ -18086,6 +19164,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c5a35a53a079",
     "requestId": "583",
     "title": "Дональд Дак. Замкнутый круг",
@@ -18107,6 +19186,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "павезе, кинни, халас",
     "depositEur": 20,
     "coverImage": {
@@ -18117,6 +19198,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c5ad34960a54",
     "requestId": "566",
     "title": "Похищенный кубок",
@@ -18138,6 +19220,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "arrikin books",
     "depositEur": 20,
     "coverImage": {
@@ -18148,6 +19232,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e91252f3d073",
     "requestId": "582",
     "title": "Пиратский квест",
@@ -18169,6 +19254,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "arrikin books",
     "depositEur": 20,
     "coverImage": {
@@ -18179,6 +19266,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ec79e04923fa",
     "requestId": "575",
     "title": "Школа снеговиков",
@@ -18200,6 +19288,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "depositEur": 20,
     "coverImage": {
       "src": "./assets/covers/optimized/26e317bf0799af56b712-720.webp",
@@ -18209,6 +19299,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f1ce74671825",
     "requestId": "578",
     "title": "Серебряные глаза. Графический роман",
@@ -18230,6 +19321,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-16T19:41:17+02:00",
     "updatedAt": "2026-09-16T19:41:17+02:00",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "скотт коутон; кира брид-райсли; клаудия шредер",
     "depositEur": 20,
     "coverImage": {
@@ -18240,6 +19333,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-27eb7e868205",
     "requestId": "561",
     "title": "Сказки русских писателей",
@@ -18260,18 +19354,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "https://www.wildberries.ru/catalog/0/search.aspx?search=978-5-488-01240-0",
     "addedAt": "2026-09-16T15:22:12",
     "updatedAt": "2026-09-16T17:59:39",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "коллектив авторов",
     "coverImage": {
       "src": "./assets/covers/optimized/962ef4a19d24feab6970-300.webp",
       "srcset": "./assets/covers/optimized/962ef4a19d24feab6970-300.webp 300w",
       "width": 300,
       "height": 386
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-aa3b7d292a2f",
     "requestId": "560",
     "title": "Чудик-нехочуха",
@@ -18301,6 +19395,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-45e152304a73",
     "requestId": "559",
     "title": "Маленький красный Трактор и секрет настоящего счастья",
@@ -18330,6 +19425,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-009b8b8cdc77",
     "requestId": "441",
     "title": "Юникорния. Первый полёт Софии",
@@ -18359,6 +19455,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-011b6118376a",
     "requestId": "463",
     "title": "Старые мастера рулят",
@@ -18388,6 +19485,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0130f3c62a11",
     "requestId": "479",
     "title": "Тараканья банда. Возвращение домой",
@@ -18417,6 +19515,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-01aec0e4affa",
     "requestId": "477",
     "title": "Тараканья банда. Сокровище для пиратов",
@@ -18446,6 +19545,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-01efbb53ac30",
     "requestId": "470",
     "title": "Невероятная история о гигантской груше",
@@ -18475,6 +19575,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-028be59fa232",
     "requestId": "485",
     "title": "Aprendiz de Caballero. Los dragones no saben nadar",
@@ -18504,6 +19605,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0351171c679a",
     "requestId": "508",
     "title": "Планета Земля. Большая энциклопедия в графиках, иллюстрациях и схемах",
@@ -18533,6 +19635,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-057a5765bdc1",
     "requestId": "541",
     "title": "Побег из библиотеки мистера Лимончелло",
@@ -18562,6 +19665,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-06098982586c",
     "requestId": "327",
     "title": "Героические животные. Истории самых невероятных подвигов",
@@ -18591,6 +19695,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-081b58929da9",
     "requestId": "454",
     "title": "Дети с Горластой улицы",
@@ -18620,6 +19725,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0c025b747edb",
     "requestId": "483",
     "title": "Adivinacedario",
@@ -18649,6 +19755,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0c8221c7ee6f",
     "requestId": "258",
     "title": "Побег из пирамиды. Книга-квест",
@@ -18678,6 +19785,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0d0c10db2691",
     "requestId": "513",
     "title": "Коля рисует",
@@ -18707,6 +19815,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0d40153e720a",
     "requestId": "432",
     "title": "Академия единорогов. Ава и Звезда",
@@ -18736,6 +19845,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0d5e60fc408d",
     "requestId": "351",
     "title": "Тату и пату. Невероятные изобретения на все времена",
@@ -18765,6 +19875,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-10879bc687d5",
     "requestId": "521",
     "title": "Я люблю тебя тихо-тихо",
@@ -18794,6 +19905,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-10c631455214",
     "requestId": "426",
     "title": "Книга с фонариком. Пропажа в музее",
@@ -18822,6 +19934,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-10daacea9d44",
     "requestId": "491",
     "title": "Puedo inventar cosas increibles",
@@ -18851,6 +19964,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-11761ade514a",
     "requestId": "282",
     "title": "Эмиль и Марго. Чудеса без проблем",
@@ -18880,6 +19994,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1200f4ac3aab",
     "requestId": "271",
     "title": "Чевостик. Как устроен мозг",
@@ -18909,6 +20024,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1216431fd574",
     "requestId": "272",
     "title": "Грейс. Королевство вверх копытами",
@@ -18938,6 +20054,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-12a2ae2f813a",
     "requestId": "409",
     "title": "Расскажи мне! О живом мире",
@@ -18967,6 +20084,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-130c404b0403",
     "requestId": "320",
     "title": "Сказки на ночь. Когда твоя мама волшебница",
@@ -18996,6 +20114,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1324156f5894",
     "requestId": "268",
     "title": "Чевостик. Камни, минералы и металлы",
@@ -19025,6 +20144,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-146c30cf5bcc",
     "requestId": "451",
     "title": "Волчья песня",
@@ -19054,6 +20174,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1492bf4cd456",
     "requestId": "553",
     "title": "Policán 4. POLICÁN Y CHIKIGATO",
@@ -19083,6 +20204,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-14d35941a7fa",
     "requestId": "285",
     "title": "Эмиль и Марго. Весь мир кувырком",
@@ -19112,6 +20234,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-15b55570dc4d",
     "requestId": "515",
     "title": "Лошади. Дикие и прирученные",
@@ -19141,6 +20264,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1605c97fe1fd",
     "requestId": "537",
     "title": "Анекдоты с героями сказок",
@@ -19170,6 +20294,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1644b41c3279",
     "requestId": "347",
     "title": "Сказка о потерянном времени",
@@ -19199,6 +20324,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-16b1aa336908",
     "requestId": "389",
     "title": "Все делают ЭТО",
@@ -19228,6 +20354,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-17083ad3d4a4",
     "requestId": "509",
     "title": "Эксперименты для детей. Свет и Цвет",
@@ -19257,6 +20384,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-183a0fa6505a",
     "requestId": "269",
     "title": "Чевостик. Увлекательная биология",
@@ -19286,6 +20414,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1859c85ceb2b",
     "requestId": "312",
     "title": "Профессор Астрокот и его путешествие в космос",
@@ -19315,6 +20444,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-19277b291019",
     "requestId": "294",
     "title": "Эмиль и Марго. Монстры повсюду!",
@@ -19344,6 +20474,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-19d6d5457a75",
     "requestId": "460",
     "title": "Тысяча и одна пчела",
@@ -19373,6 +20504,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1b2fabebd685",
     "requestId": "555",
     "title": "Policán 2. SITUACION DESESPERRADA",
@@ -19402,6 +20534,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1b78c1e0fe6c",
     "requestId": "330",
     "title": "Сказки на ночь для юных бунтарок 2",
@@ -19431,6 +20564,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1e19543b014a",
     "requestId": "300",
     "title": "Живой мир под микроскопом",
@@ -19460,6 +20594,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1ef43264f281",
     "requestId": "551",
     "title": "Policán 6. LA CAMADA DE LOS SALVAJES",
@@ -19489,6 +20624,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1f6ec8801cc6",
     "requestId": "297",
     "title": "Эмиль и Марго. Грандиозный побег",
@@ -19518,6 +20654,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-210b3517c2b7",
     "requestId": "473",
     "title": "Маленькое Привидение. Ночная Прогулка",
@@ -19547,6 +20684,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-21d0494a79a7",
     "requestId": "255",
     "title": "Карлхен упрямится",
@@ -19576,6 +20714,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-221216b41315",
     "requestId": "326",
     "title": "Просто о важном. Учимся понимать себя и других",
@@ -19605,6 +20744,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-228fcea03fb8",
     "requestId": "328",
     "title": "Диппер и Мэйбл. Сокровища Пиратов Времени",
@@ -19634,6 +20774,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-236ab6ecc8b6",
     "requestId": "436",
     "title": "Юникорния. Дом для Неро",
@@ -19663,6 +20804,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-237d2355627b",
     "requestId": "276",
     "title": "Девочки взрослеют",
@@ -19692,6 +20834,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-24988dca908a",
     "requestId": "476",
     "title": "Связанные одной нитью",
@@ -19721,6 +20864,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-24fd10bfd7ab",
     "requestId": "263",
     "title": "Эмиль и Марго. Каменный монстр",
@@ -19750,6 +20894,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-25443c53a3fa",
     "requestId": "393",
     "title": "Акулиска Враг Редиски и другие истории о Лисе и Поросенке",
@@ -19779,6 +20924,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-260bbf51e6ec",
     "requestId": "310",
     "title": "Уно. Ушастый неопознанный объект",
@@ -19808,6 +20954,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2733b33385be",
     "requestId": "484",
     "title": "La bella y la Bestia",
@@ -19836,6 +20983,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-29481ca51dd4",
     "requestId": "257",
     "title": "Просто о важном. Зимние истории про Миру и Гошу",
@@ -19865,6 +21013,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-29a75485c701",
     "requestId": "325",
     "title": "Просто о важном. Вместе находим выход из сложных ситуаций",
@@ -19894,6 +21043,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2bde2be30d10",
     "requestId": "384",
     "title": "Вафельное сердце",
@@ -19923,6 +21073,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2e0457b9896a",
     "requestId": "378",
     "title": "Кэлпурния. Графический роман",
@@ -19952,6 +21103,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2e64d9930bb5",
     "requestId": "238",
     "title": "Аня и Маня",
@@ -19981,6 +21133,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2e93a5d931c7",
     "requestId": "284",
     "title": "Эмиль и Марго. Ветер свободы",
@@ -20010,6 +21163,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-30b64f26605c",
     "requestId": "527",
     "title": "Кеплер-62. Книга шестая: тайна",
@@ -20039,6 +21193,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-31b31c6d6256",
     "requestId": "487",
     "title": "Puedo liderar el cambio",
@@ -20068,6 +21223,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-31ef650fcab8",
     "requestId": "459",
     "title": "Тысяча и одна рыба",
@@ -20097,6 +21253,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3222970f27cd",
     "requestId": "442",
     "title": "Маленькая колдунья",
@@ -20126,6 +21283,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-32c98db9f9e6",
     "requestId": "373",
     "title": "Линдберг. Невероятные приключения летающего мышонка",
@@ -20155,6 +21313,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-32d929542bb6",
     "requestId": "250",
     "title": "Месть ужасного Генри",
@@ -20184,6 +21343,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3425d515ce06",
     "requestId": "391",
     "title": "На краю света",
@@ -20213,6 +21373,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-34dd4f6be52e",
     "requestId": "467",
     "title": "Занимательная таблица умножения",
@@ -20242,6 +21403,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-354e46b26490",
     "requestId": "424",
     "title": "Волшебные камни Бааса",
@@ -20271,6 +21433,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-35c0c6a9fbbf",
     "requestId": "408",
     "title": "Расскажи мне! О природе",
@@ -20300,6 +21463,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-365cfd19225a",
     "requestId": "498",
     "title": "Русско-испанский визуальный словарь",
@@ -20329,6 +21493,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3785cd706f0a",
     "requestId": "539",
     "title": "Сказочный единорог",
@@ -20358,6 +21523,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-37d89a240652",
     "requestId": "512",
     "title": "Крыши летят! Сказки переулка строителей",
@@ -20387,6 +21553,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3803c5481bac",
     "requestId": "496",
     "title": "Los Porqués de la Naturaleza",
@@ -20415,6 +21582,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3a71f8c1c4d6",
     "requestId": "511",
     "title": "Елка номер четыре. Сказки переулка строителей",
@@ -20444,6 +21612,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3bc711f6126b",
     "requestId": "435",
     "title": "Юникорния. Невероятные капкейки",
@@ -20473,6 +21642,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3c42c90d1727",
     "requestId": "239",
     "title": "Ужасный Генри готовится к рождеству",
@@ -20502,6 +21672,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3d381c4e9333",
     "requestId": "443",
     "title": "Из чего всё сделано? Атомы и материя",
@@ -20531,6 +21702,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3e60866d8dcf",
     "requestId": "416",
     "title": "Внеклассное чтение",
@@ -20559,6 +21731,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3fdb108f86c7",
     "requestId": "379",
     "title": "Дневник кота-убийцы. Все истории",
@@ -20588,6 +21761,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-407c5c1e7f0b",
     "requestId": "494",
     "title": "Азбука зарубежных художников",
@@ -20617,6 +21791,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4087c779f572",
     "requestId": "535",
     "title": "Пендервики. Летняя история",
@@ -20646,6 +21821,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42455bfb47b1",
     "requestId": "523",
     "title": "Летчик для особых поручений",
@@ -20675,6 +21851,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42686b53c3be",
     "requestId": "510",
     "title": "Эксперименты для детей. Оптические Иллюзии",
@@ -20704,6 +21881,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42e0ad7b321a",
     "requestId": "340",
     "title": "Профессор кислых щей",
@@ -20733,6 +21911,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-42faa0574b62",
     "requestId": "486",
     "title": "L'Univers",
@@ -20762,6 +21941,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-430f4927fe29",
     "requestId": "437",
     "title": "Коты-детективы. Таинственное исчезновение золотого кота",
@@ -20791,6 +21971,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4317e7460d5a",
     "requestId": "365",
     "title": "Мировая история в комиксах",
@@ -20820,6 +22001,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4394462e06fb",
     "requestId": "447",
     "title": "Дневник Единорожки: Храбрая Блесточка",
@@ -20849,6 +22031,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-466325b28cf0",
     "requestId": "456",
     "title": "Про Лотту с горластой улицы",
@@ -20878,6 +22061,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-46bd53c3b3f0",
     "requestId": "398",
     "title": "Зверские сказки",
@@ -20907,6 +22091,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-475ed015f944",
     "requestId": "309",
     "title": "Уно. Невероятный друг",
@@ -20936,6 +22121,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-486ab74d2cdb",
     "requestId": "554",
     "title": "Policán 3. HISTORIA DE DOS MININOS",
@@ -20965,6 +22151,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4a5a76095283",
     "requestId": "543",
     "title": "Возвращение на седьмой холм",
@@ -20994,6 +22181,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4c0881bc7289",
     "requestId": "547",
     "title": "Как славный рыцарь сэр Бидон дракона победил",
@@ -21023,6 +22211,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4c3ca88fa901",
     "requestId": "497",
     "title": "Larousse de los pequeñines. Los sustantivos",
@@ -21052,6 +22241,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4c961be7554d",
     "requestId": "514",
     "title": "Радость своими руками",
@@ -21081,6 +22271,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4cfb358c0016",
     "requestId": "546",
     "title": "Инженер будущего",
@@ -21110,6 +22301,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4e146a28590a",
     "requestId": "350",
     "title": "Смешные человечки",
@@ -21139,6 +22331,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4e217e61317e",
     "requestId": "534",
     "title": "Пендервики на улице Гардем",
@@ -21168,6 +22361,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4f04c6d7cf9e",
     "requestId": "363",
     "title": "Поверь в себя! Идеи и советы в комиксах",
@@ -21197,6 +22391,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4f577127ab92",
     "requestId": "444",
     "title": "Математические головоломки",
@@ -21226,6 +22421,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5007bced942c",
     "requestId": "401",
     "title": "Стоп угроза. Личная безопасность",
@@ -21255,6 +22451,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5068073e30d5",
     "requestId": "522",
     "title": "Эффект домино. Невидимые нити природы",
@@ -21284,6 +22481,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-51c415b9e6ec",
     "requestId": "261",
     "title": "Уно. На поиски сокровищ",
@@ -21313,6 +22511,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-523ff5dd5220",
     "requestId": "372",
     "title": "Большая книга зверей",
@@ -21342,6 +22541,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-52535fff6df1",
     "requestId": "413",
     "title": "Школа благородных мышей",
@@ -21371,6 +22571,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5277347d3a9c",
     "requestId": "423",
     "title": "Максандер и другая девочка",
@@ -21400,6 +22601,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-532179b76f1b",
     "requestId": "251",
     "title": "Ужасный Генри и тайное общество",
@@ -21429,6 +22631,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5368bc2b2cec",
     "requestId": "339",
     "title": "Агент на мягких лапках",
@@ -21458,6 +22661,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-54608b4b3032",
     "requestId": "376",
     "title": "Эйнштейн. Фантастическое путешествие мышонка через пространство и время",
@@ -21487,6 +22691,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-54a97fb89d62",
     "requestId": "533",
     "title": "Пендервики на Чаячьем мысу",
@@ -21516,6 +22721,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-56e7088bc7a6",
     "requestId": "506",
     "title": "Динозавры на Рентген",
@@ -21545,6 +22751,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5701da242ef1",
     "requestId": "267",
     "title": "Увлекательная наука в комиксах. Физика и география",
@@ -21574,6 +22781,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5721f9d1ebb0",
     "requestId": "311",
     "title": "Просто о важном. Учимся договариваться и дружить",
@@ -21603,6 +22811,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-57e29b358223",
     "requestId": "412",
     "title": "Что ты чувствуешь?",
@@ -21632,6 +22841,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5833eebc8d27",
     "requestId": "323",
     "title": "Живая природа. За городом",
@@ -21661,6 +22871,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5a7db73799d0",
     "requestId": "368",
     "title": "Все не так",
@@ -21690,6 +22901,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5b9d84446c35",
     "requestId": "386",
     "title": "Вафлямбала",
@@ -21719,6 +22931,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5bacc60afd49",
     "requestId": "370",
     "title": "Каждая может быть принцессой",
@@ -21748,6 +22961,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5c569a4609cc",
     "requestId": "277",
     "title": "Сны Бонго",
@@ -21777,6 +22991,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5d0f61513383",
     "requestId": "274",
     "title": "Эмиль и Марго. Витаем в облаках",
@@ -21806,6 +23021,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5d5c8d413384",
     "requestId": "517",
     "title": "Первое музыкальное путешествие",
@@ -21835,6 +23051,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5da150d53372",
     "requestId": "343",
     "title": "Сказки из мышиной норы. Книга первая",
@@ -21864,6 +23081,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5da7a41fb916",
     "requestId": "542",
     "title": "Дневник юного натуралиста",
@@ -21893,6 +23111,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5f70170890aa",
     "requestId": "536",
     "title": "Школьные “приколы”",
@@ -21922,6 +23141,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-618b091b69a6",
     "requestId": "395",
     "title": "Ночная радуга. Восьмирье. Книга вторая",
@@ -21951,6 +23171,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-620e6f2945e0",
     "requestId": "299",
     "title": "Тело человека Как работает наш удивительный организм",
@@ -21980,6 +23201,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-63e536270117",
     "requestId": "452",
     "title": "Джереми Джеймс, или Слоны не сидят на машинах",
@@ -22009,6 +23231,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-640b4688095c",
     "requestId": "381",
     "title": "Слепая курица, хромая утка",
@@ -22038,6 +23261,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-642d11aa2a6f",
     "requestId": "410",
     "title": "Расскажи мне! О космосе",
@@ -22067,6 +23291,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6519bbcc3818",
     "requestId": "321",
     "title": "Раз, два, три - замри!",
@@ -22096,6 +23321,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-671c32d51308",
     "requestId": "519",
     "title": "La iaia de Rosa",
@@ -22125,6 +23351,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6852649a7e6e",
     "requestId": "246",
     "title": "Ужасный Генри и мумия",
@@ -22154,6 +23381,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-68b028959a69",
     "requestId": "478",
     "title": "Тараканья банда. Ограбление века",
@@ -22183,6 +23411,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6b275de4b0a8",
     "requestId": "292",
     "title": "Эмиль и Марго. Чудовищные глупости",
@@ -22212,6 +23441,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6b81b0beaa21",
     "requestId": "461",
     "title": "Тысяча и одна птица",
@@ -22241,6 +23471,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6bb2ad488a84",
     "requestId": "256",
     "title": "Ужасный Генри",
@@ -22270,6 +23501,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d266da1ef75",
     "requestId": "278",
     "title": "Просто о важном. Мира и Гоша защищают себя. Учимся отстаивать личные границы",
@@ -22299,6 +23531,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d4e11ca2ae6",
     "requestId": "428",
     "title": "Позитивная Иззи",
@@ -22328,6 +23561,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-70ddf7276064",
     "requestId": "382",
     "title": "Всепроглот",
@@ -22357,6 +23591,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-714e12b90328",
     "requestId": "305",
     "title": "Как собрать самолет",
@@ -22386,6 +23621,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-73eb3bf05c4f",
     "requestId": "507",
     "title": "Человековедение",
@@ -22415,6 +23651,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75b2535c8346",
     "requestId": "248",
     "title": "Ужасный Генри и королева",
@@ -22444,6 +23681,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75b30bf16483",
     "requestId": "464",
     "title": "История музыки для детей",
@@ -22473,6 +23711,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75ba02025c58",
     "requestId": "298",
     "title": "Эмиль и Марго. Вот это поворот!",
@@ -22502,6 +23741,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75fd53b6e1c1",
     "requestId": "345",
     "title": "Аленький цветочек",
@@ -22531,6 +23771,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-79986d5ac334",
     "requestId": "488",
     "title": "Jo puc ser una llegenda de l’esport",
@@ -22560,6 +23801,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7a50a2efb217",
     "requestId": "480",
     "title": "Маленький единорог",
@@ -22589,6 +23831,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7a8d9a0fa322",
     "requestId": "493",
     "title": "Я могу нарисовать 1000 вещей",
@@ -22618,6 +23861,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7bcfed25feef",
     "requestId": "531",
     "title": "Кеплер-62. Книга вторая: обратный отсчет",
@@ -22647,6 +23891,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7c0d175c5b0f",
     "requestId": "374",
     "title": "Эдисон. Тайна пропавшего сокровища",
@@ -22676,6 +23921,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7fb3ce287b58",
     "requestId": "425",
     "title": "Как Тима укусила лошадь",
@@ -22705,6 +23951,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-812804441c45",
     "requestId": "427",
     "title": "Энциклопедия \"150 интересных \"почему\"",
@@ -22734,6 +23981,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8170d71740f2",
     "requestId": "262",
     "title": "Школа монстров. Том 1 Первый раз в страшный класс",
@@ -22763,6 +24011,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-81e5d98cd1fe",
     "requestId": "468",
     "title": "Я чувствую… Что?",
@@ -22791,6 +24040,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-82fe1c451cbd",
     "requestId": "243",
     "title": "Ужасный Генри разбогател",
@@ -22820,6 +24070,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-87a006deb51d",
     "requestId": "390",
     "title": "Настоящие бумажные вещи Т. Гримса",
@@ -22849,6 +24100,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-88bc000c2747",
     "requestId": "275",
     "title": "Как взрослеют мальчики",
@@ -22878,6 +24130,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-88c27507ca4c",
     "requestId": "377",
     "title": "Лето в Михалувке и в Вильгельмувке",
@@ -22907,6 +24160,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8a1441c991ad",
     "requestId": "397",
     "title": "Зверский детектив",
@@ -22936,6 +24190,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8b9f638e11b2",
     "requestId": "394",
     "title": "Мечты и печальки. Восьмирье. Книга третья",
@@ -22965,6 +24220,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8c169b09f2ad",
     "requestId": "417",
     "title": "В школе снова перемены",
@@ -22994,6 +24250,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8eb4cb301ce7",
     "requestId": "499",
     "title": "Большие и маленькие приключения с Хвостиком. Книга 2",
@@ -23023,6 +24280,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8f804afb8af3",
     "requestId": "283",
     "title": "Эмиль и Марго. Время шалостей!",
@@ -23052,6 +24310,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9067fa59fa7a",
     "requestId": "366",
     "title": "Физика вокруг нас",
@@ -23081,6 +24340,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-90af917a4ae7",
     "requestId": "362",
     "title": "Разные мы",
@@ -23110,6 +24370,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9262acf41dc1",
     "requestId": "335",
     "title": "Ни Дня Без. Проектирования",
@@ -23139,6 +24400,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9330eeb1427a",
     "requestId": "361",
     "title": "Музыкальные соседи",
@@ -23168,6 +24430,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-944066b48f3f",
     "requestId": "348",
     "title": "Что лучше?",
@@ -23197,6 +24460,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-95d8f3703ed6",
     "requestId": "471",
     "title": "Коржик идет в поход",
@@ -23226,6 +24490,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-95db443b85e9",
     "requestId": "342",
     "title": "Сказки на ночь для юных бунтарок",
@@ -23255,6 +24520,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9610c447609b",
     "requestId": "383",
     "title": "Изумительный Мистер Лис",
@@ -23284,6 +24550,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-979dc1281d64",
     "requestId": "356",
     "title": "Давай поедем в Уналашку",
@@ -23313,6 +24580,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-97b385755d4f",
     "requestId": "469",
     "title": "Интимный ликбез с родителями и без",
@@ -23342,6 +24610,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9899f2d78d65",
     "requestId": "415",
     "title": "Гак и Буртик в Стране бездельников",
@@ -23371,6 +24640,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-98cc2e245afb",
     "requestId": "429",
     "title": "Хранители единорогов. Приключения в стране фей",
@@ -23400,6 +24670,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9958fe8f1c5a",
     "requestId": "302",
     "title": "Чевостик Животные",
@@ -23429,6 +24700,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-99ebd6b8c5db",
     "requestId": "315",
     "title": "Оглянись вокруг",
@@ -23458,6 +24730,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9be03dab4120",
     "requestId": "245",
     "title": "Ужасный Генри и ненавистная няня",
@@ -23487,6 +24760,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9e1dd555da4e",
     "requestId": "481",
     "title": "Новый Год в домике мышонка",
@@ -23516,6 +24790,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9ee47157eb3a",
     "requestId": "532",
     "title": "Кеплер-62. Книга первая: приглашение",
@@ -23545,6 +24820,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9ee4de635beb",
     "requestId": "318",
     "title": "Природа вокруг нас. Растения и Деревья",
@@ -23574,6 +24850,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9f893047da91",
     "requestId": "472",
     "title": "Маленькое Привидение. Первый Полет",
@@ -23603,6 +24880,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9fd195ce9cb3",
     "requestId": "241",
     "title": "Ужасный Генри и дом с привидениями",
@@ -23632,6 +24910,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9fe6d0345c14",
     "requestId": "316",
     "title": "Чевостик. Откуда берутся дети",
@@ -23661,6 +24940,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a16ead5f230f",
     "requestId": "324",
     "title": "Просто о важном. Вместе ищем ответы на сложные вопросы",
@@ -23690,6 +24970,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a20a04220813",
     "requestId": "421",
     "title": "Детектив Таша Тунцова. Добро пожаловать в Котовиль",
@@ -23719,6 +25000,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a21f7d054ee2",
     "requestId": "333",
     "title": "Ни Дня Без. Технологий",
@@ -23748,6 +25030,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a27fcd3a5b6d",
     "requestId": "438",
     "title": "Академия единорогов. Скарлетт и Вспышка",
@@ -23777,6 +25060,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a30416066ba8",
     "requestId": "253",
     "title": "Мишка Бруно в лесу",
@@ -23806,6 +25090,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a31987d475de",
     "requestId": "385",
     "title": "Куда подевались волшебники?",
@@ -23835,6 +25120,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a33b2b88a0fb",
     "requestId": "369",
     "title": "Эрхарт. Невероятный полет полевки вокруг света",
@@ -23864,6 +25150,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a4aab6e6847f",
     "requestId": "259",
     "title": "Замок колдуна. Книга-квест",
@@ -23893,6 +25180,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a5278817356e",
     "requestId": "288",
     "title": "Спасение дикого робота",
@@ -23922,6 +25210,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a533b8526020",
     "requestId": "260",
     "title": "Твое тело Как оно работает и меняется",
@@ -23951,6 +25240,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a5a81af83f59",
     "requestId": "380",
     "title": "Бомбочкой не прыгать!",
@@ -23980,6 +25270,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a61803d2bc67",
     "requestId": "264",
     "title": "Эмиль и Марго. Страшно важная церемония",
@@ -24009,6 +25300,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a6f0196a6925",
     "requestId": "462",
     "title": "Тысяча и один муравей",
@@ -24038,6 +25330,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a75d03af46af",
     "requestId": "337",
     "title": "Маленькая Баба-Яга. Маленький Водяной. Маленькое Привидение",
@@ -24067,6 +25360,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a7710f1bf4ab",
     "requestId": "422",
     "title": "Лесные детективы",
@@ -24096,6 +25390,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a79277a3c68e",
     "requestId": "247",
     "title": "Ужасный Генри и мелкие неприятности",
@@ -24125,6 +25420,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a8c22673028f",
     "requestId": "407",
     "title": "Расскажи мне! О человеке",
@@ -24154,6 +25450,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a9d4b0815acb",
     "requestId": "490",
     "title": "Puedo ser un gran científico",
@@ -24183,6 +25480,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-aae520a387d6",
     "requestId": "544",
     "title": "Школа юного инженера",
@@ -24212,6 +25510,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ab4801c9316e",
     "requestId": "399",
     "title": "Быстро читающий червячок",
@@ -24241,6 +25540,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ab57a5a98a74",
     "requestId": "242",
     "title": "Ужасный Генри и фея",
@@ -24270,6 +25570,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-acc4107395f8",
     "requestId": "503",
     "title": "Поллианна",
@@ -24299,6 +25600,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ad3bcb48bc4b",
     "requestId": "291",
     "title": "Эмиль и Марго. Неугомонные монстры",
@@ -24328,6 +25630,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ae12e504e497",
     "requestId": "474",
     "title": "Маленькое Привидение. Супер-Пупер Везение",
@@ -24357,6 +25660,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-aed65e11d615",
     "requestId": "504",
     "title": "Все математические приключения",
@@ -24386,6 +25690,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-afebac38c2e5",
     "requestId": "526",
     "title": "Аня здесь и там",
@@ -24415,6 +25720,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b032cee44b4c",
     "requestId": "457",
     "title": "Рассказы о картинах. История живописи для детей",
@@ -24444,6 +25750,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b10471058c2a",
     "requestId": "313",
     "title": "Большая книга умных игр",
@@ -24473,6 +25780,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b15f5619b068",
     "requestId": "475",
     "title": "Маленькое Привидение. Счастливая Подкова",
@@ -24502,6 +25810,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b1cbae627e20",
     "requestId": "492",
     "title": "Смотри, как разумно устроено! Бионика",
@@ -24531,6 +25840,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b24ded6cba3d",
     "requestId": "430",
     "title": "Юникорния. День рождения Алисы",
@@ -24560,6 +25870,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b445adde717d",
     "requestId": "244",
     "title": "Ужасный Генри и худший в мире подарок",
@@ -24589,6 +25900,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b47b6f7cb7dd",
     "requestId": "419",
     "title": "Чудесные превращения Марьи Петровны Уткиной",
@@ -24618,6 +25930,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b4fa2cf3edf1",
     "requestId": "433",
     "title": "Хранители единорогов. Путешествие в Страну русалок",
@@ -24647,6 +25960,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b55ca7b55f80",
     "requestId": "314",
     "title": "Просто и важном. Учимся говорить о своих чувствах",
@@ -24676,6 +25990,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b579e40b5e31",
     "requestId": "557",
     "title": "Охота за бабочкой",
@@ -24705,6 +26020,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b70d41827cf0",
     "requestId": "525",
     "title": "Оруженосец Кашка",
@@ -24734,6 +26050,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b73e058521f4",
     "requestId": "549",
     "title": "Policán 8. ATRAPA 22",
@@ -24763,6 +26080,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b84f9e16a365",
     "requestId": "319",
     "title": "Тильда Яблочное Семечко. Весна, лето, осень и зима",
@@ -24792,6 +26110,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b8f033505a05",
     "requestId": "403",
     "title": "Стоп угроза. Безопасный город",
@@ -24821,6 +26140,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b9295ab7fc8a",
     "requestId": "266",
     "title": "Увлекательная наука в комиксах. Химия и биология",
@@ -24850,6 +26170,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b9a7d5f4bbc4",
     "requestId": "465",
     "title": "История картин для детей",
@@ -24879,6 +26200,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bad2a133cd85",
     "requestId": "405",
     "title": "Сказки для высокочувствительных детей",
@@ -24908,6 +26230,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bb270a457101",
     "requestId": "396",
     "title": "32 августа. Восьмирье. Книга первая",
@@ -24937,6 +26260,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bba96d5eb30f",
     "requestId": "252",
     "title": "Я сама!",
@@ -24966,6 +26290,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bbbbe6297b17",
     "requestId": "304",
     "title": "Эволюция Как изменилась жизнь за миллиарды лет",
@@ -24995,6 +26320,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bdecaf38ae20",
     "requestId": "317",
     "title": "Детектив Мяу. Дело о пропавшей канарейке",
@@ -25024,6 +26350,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bdf766f193a9",
     "requestId": "360",
     "title": "Волшебные линзы и хитроумные ящички. История оптики для любознательных",
@@ -25053,6 +26380,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bee6cbdeeeb9",
     "requestId": "420",
     "title": "Большая книга самолётов",
@@ -25082,6 +26410,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c03708cdc866",
     "requestId": "352",
     "title": "Трудно быть волком",
@@ -25111,6 +26440,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c13449bc3e43",
     "requestId": "341",
     "title": "Денискины рассказы",
@@ -25140,6 +26470,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c51e876b607c",
     "requestId": "295",
     "title": "Эмиль и Марго. Монстры в игре",
@@ -25169,6 +26500,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c5484efb3ed3",
     "requestId": "270",
     "title": "Мифическая экономика для детей",
@@ -25198,6 +26530,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c5c714543bb6",
     "requestId": "265",
     "title": "Только не читайте эту книгу!",
@@ -25227,6 +26560,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c681fc7849b7",
     "requestId": "450",
     "title": "Единорог Маргариты",
@@ -25256,6 +26590,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c88589f103bd",
     "requestId": "552",
     "title": "Policán 5. EL SEÑOR DE LAS PULGAS",
@@ -25285,6 +26620,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c89f84ae83c0",
     "requestId": "550",
     "title": "Policán 7. POR QUIEN RUEDAN LAS PELOTAS",
@@ -25314,6 +26650,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cbef072f2afd",
     "requestId": "411",
     "title": "Чудик-нехочуха",
@@ -25343,6 +26680,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ccc4ed92f3c8",
     "requestId": "240",
     "title": "Ужасный Генри и машина времени",
@@ -25372,6 +26710,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cd77686f466d",
     "requestId": "357",
     "title": "Веста-Линнея и ее друзья",
@@ -25401,6 +26740,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ce0b85c76b93",
     "requestId": "448",
     "title": "Дневник Единорожки: Мой лучший друг",
@@ -25430,6 +26770,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ce8e9695bc51",
     "requestId": "358",
     "title": "Веста-Линнея и мама-монстр",
@@ -25459,6 +26800,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cf487967f686",
     "requestId": "359",
     "title": "Привет, Маттиас!",
@@ -25488,6 +26830,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cfa35bc17b1c",
     "requestId": "331",
     "title": "Кто хочет быть единорогом?",
@@ -25517,6 +26860,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cfc076ae149a",
     "requestId": "289",
     "title": "Миссия дикого робота",
@@ -25546,6 +26890,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d069fd927150",
     "requestId": "502",
     "title": "Волшебник Изумрудного города",
@@ -25575,6 +26920,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d13a95be7991",
     "requestId": "329",
     "title": "Сборник занимательный головоломок",
@@ -25604,6 +26950,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d50b18f5d12b",
     "requestId": "349",
     "title": "Буква Я",
@@ -25633,6 +26980,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d53080df581b",
     "requestId": "334",
     "title": "Ни Дня Без. Математики",
@@ -25662,6 +27010,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d5991c88824a",
     "requestId": "336",
     "title": "Большая книга о природе",
@@ -25691,6 +27040,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d65a064dcb2f",
     "requestId": "402",
     "title": "Стоп угроза. Безопасный мир",
@@ -25720,6 +27070,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d6628ce7abdb",
     "requestId": "387",
     "title": "Кафе “Птичий хвост”",
@@ -25749,6 +27100,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d7c6d18f64a5",
     "requestId": "458",
     "title": "Рони дочь разбойника",
@@ -25778,6 +27130,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d7f77b5e0866",
     "requestId": "353",
     "title": "Новые приключения Маттиаса",
@@ -25807,6 +27160,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d8c665360385",
     "requestId": "538",
     "title": "Школьные анекдоты",
@@ -25836,6 +27190,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d8f6e0e82886",
     "requestId": "431",
     "title": "Академия единорогов. София и Рейнбоу",
@@ -25865,6 +27220,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d9301175feac",
     "requestId": "455",
     "title": "Черный красавчик",
@@ -25894,6 +27250,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-dabf760bfded",
     "requestId": "449",
     "title": "Спешили пони сквозь метель",
@@ -25923,6 +27280,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-dcc3dfe80d20",
     "requestId": "489",
     "title": "Puedo representar el cambio",
@@ -25952,6 +27310,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-de408a20ce21",
     "requestId": "364",
     "title": "Химия вокруг нас",
@@ -25981,6 +27340,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-deddb52215f4",
     "requestId": "400",
     "title": "Эврика!: 50 вдохновляющих историй об ученых и изобретателях",
@@ -26010,6 +27370,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-dfc87839ca7f",
     "requestId": "280",
     "title": "Чевостик. Россия. Большая энциклопедия",
@@ -26039,6 +27400,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e159041cf26c",
     "requestId": "307",
     "title": "Эмиль и Марго. Монстрам вход запрещен!",
@@ -26068,6 +27430,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e23e229e87b1",
     "requestId": "249",
     "title": "Тайный план Ужасного Генри",
@@ -26097,6 +27460,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e2494483e730",
     "requestId": "530",
     "title": "Кеплер-62. Книга третья: полет",
@@ -26126,6 +27490,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e2560c0734fa",
     "requestId": "500",
     "title": "Большие и маленькие приключения с Хвостиком",
@@ -26155,6 +27520,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e33a5fb0850f",
     "requestId": "308",
     "title": "Может ли жираф облизать свои уши?",
@@ -26184,6 +27550,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e33d536d7c64",
     "requestId": "404",
     "title": "Стоп угроза. Безопасное общение",
@@ -26213,6 +27580,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e510c5faca30",
     "requestId": "482",
     "title": "Mi primer libro de cocina",
@@ -26242,6 +27610,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e515662d1741",
     "requestId": "540",
     "title": "Полёт Гарпии",
@@ -26271,6 +27640,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e52dac39a039",
     "requestId": "524",
     "title": "Дети синего фламинго",
@@ -26300,6 +27670,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e5513e99b0de",
     "requestId": "338",
     "title": "LEGO книга развлечений",
@@ -26329,6 +27700,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e55161705e8e",
     "requestId": "344",
     "title": "Сказки",
@@ -26358,6 +27730,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e606d55b5c65",
     "requestId": "287",
     "title": "Школа магический зверей. Приключения начинаются!",
@@ -26387,6 +27760,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e83ed0f5391c",
     "requestId": "434",
     "title": "Юникорния. Облачный квест Софии",
@@ -26416,6 +27790,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e85abd46eee8",
     "requestId": "446",
     "title": "Дневник Единорожки: Капризная принцесса",
@@ -26445,6 +27820,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e892d6443c00",
     "requestId": "293",
     "title": "Эмиль и Марго. Ни дня без приключений",
@@ -26474,6 +27850,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eb659b441e4b",
     "requestId": "406",
     "title": "Верю в себя",
@@ -26503,6 +27880,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eb8cce8b89f7",
     "requestId": "505",
     "title": "Запах. Обонятельные факты",
@@ -26532,6 +27910,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eb919dba8af1",
     "requestId": "371",
     "title": "Детектив Самсон",
@@ -26561,6 +27940,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ebbf8918ab16",
     "requestId": "332",
     "title": "Ни Дня Без. Науки",
@@ -26590,6 +27970,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ebf99a36d614",
     "requestId": "529",
     "title": "Кеплер-62. Книга четвертая: первопроходцы",
@@ -26619,6 +28000,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ecbbb506ff57",
     "requestId": "548",
     "title": "Policán 9. CRIMEN Y GATITO",
@@ -26648,6 +28030,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ed6ee00ebff3",
     "requestId": "558",
     "title": "Unicornia 14 Luces, nieve… y acción!",
@@ -26677,6 +28060,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-edab11ee30f8",
     "requestId": "545",
     "title": "Стань инженером",
@@ -26706,6 +28090,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-edef50b49cce",
     "requestId": "466",
     "title": "Мое тело. Волшебные окошки",
@@ -26734,6 +28119,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ee86c72e9758",
     "requestId": "392",
     "title": "Тео — театральный капитан",
@@ -26763,6 +28149,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eeb9d4abf16c",
     "requestId": "520",
     "title": "Россия интересная",
@@ -26792,6 +28179,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ef46d093027a",
     "requestId": "254",
     "title": "Карлхен растет",
@@ -26821,6 +28209,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ef6f5b566e50",
     "requestId": "281",
     "title": "Чевостик. Как устроен человек",
@@ -26850,6 +28239,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f1b7f4c432a8",
     "requestId": "518",
     "title": "Una formiga original",
@@ -26879,6 +28269,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f230e86ee3f2",
     "requestId": "346",
     "title": "Иван-царевич и серый волк",
@@ -26907,6 +28298,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f39cd27150f3",
     "requestId": "367",
     "title": "Естественная история в комиксах",
@@ -26936,6 +28328,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f3c9f35165a9",
     "requestId": "440",
     "title": "Мифы Древней Греции для детей",
@@ -26964,6 +28357,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f419a1f43b8a",
     "requestId": "439",
     "title": "Как это работает. Исследуем 250 объектов и устройств",
@@ -26993,6 +28387,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f5bf79f50fd2",
     "requestId": "501",
     "title": "Осторожно — 2 “А” Все приключения благородных хулиганов",
@@ -27022,6 +28417,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f61581e334db",
     "requestId": "414",
     "title": "Бобосказки",
@@ -27051,6 +28447,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f61920cb569d",
     "requestId": "303",
     "title": "Книга искателя приключений",
@@ -27080,6 +28477,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f88f6ec298c7",
     "requestId": "286",
     "title": "Эмиль и Марго. А вот и не страшно!",
@@ -27109,6 +28507,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f895b9b649b1",
     "requestId": "301",
     "title": "Может ли лошадь решать уравнения?",
@@ -27138,6 +28537,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f941eae8882f",
     "requestId": "355",
     "title": "Дети против пластика",
@@ -27167,6 +28567,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fa430b8f37a5",
     "requestId": "418",
     "title": "А что там в школе?",
@@ -27196,6 +28597,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fa470e65e9ff",
     "requestId": "556",
     "title": "Policán",
@@ -27225,6 +28627,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fa48b972b830",
     "requestId": "273",
     "title": "Грейс. Проделки озорной принцессы",
@@ -27254,6 +28657,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fb748aaa0080",
     "requestId": "516",
     "title": "Очень может быть",
@@ -27283,6 +28687,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fba692df32d3",
     "requestId": "453",
     "title": "Эмиль из Ленненберги",
@@ -27312,6 +28717,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fc023dc2eb68",
     "requestId": "495",
     "title": "Азбука русских художников",
@@ -27341,6 +28747,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fc63ff87ea4a",
     "requestId": "388",
     "title": "Лесной квест",
@@ -27370,6 +28777,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fc77f51cf8e0",
     "requestId": "528",
     "title": "Кеплер-62. Книга пятая: вирус",
@@ -27399,6 +28807,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fc90d0abd5a9",
     "requestId": "306",
     "title": "Как собрать автомобиль",
@@ -27428,6 +28837,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fc9471f5ce34",
     "requestId": "322",
     "title": "Чей бок?",
@@ -27457,6 +28867,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fce032c86455",
     "requestId": "375",
     "title": "Армстронг. Невероятное путешествие мышонка на Луну",
@@ -27486,6 +28897,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fd8aa335d047",
     "requestId": "445",
     "title": "Дневник Единорожки: Блесточка и дракон",
@@ -27515,6 +28927,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fe2dbe69bab4",
     "requestId": "354",
     "title": "Лето Маттиаса",
@@ -27544,6 +28957,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fec06eb416e1",
     "requestId": "296",
     "title": "Эмиль и Марго. Каникулы с монстрами",
@@ -27573,6 +28987,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ff8724684c8b",
     "requestId": "290",
     "title": "Дикий робот",
@@ -27602,6 +29017,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ff8fe8ef4243",
     "requestId": "279",
     "title": "Уно. Неугомонный спасатель",
@@ -27631,6 +29047,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-019ada40af8d",
     "requestId": "235",
     "title": "Девочка из города+ Гуси-Лебеди",
@@ -27662,6 +29079,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-13ed456c59b7",
     "requestId": "233",
     "title": "Антарктический «Котобой», или Приключения подо льдами",
@@ -27693,6 +29111,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3d98a4a77862",
     "requestId": "234",
     "title": "Петронелла и злой пекарь",
@@ -27724,6 +29143,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d10a410dd50",
     "requestId": "231",
     "title": "Особое мясо",
@@ -27755,6 +29175,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-777ef303d464",
     "requestId": "232",
     "title": "Поклонник",
@@ -27786,6 +29207,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8501ef00b564",
     "requestId": "236",
     "title": "Щенок Генри, или Летнее чудо",
@@ -27817,6 +29239,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-864c024fe691",
     "requestId": "237",
     "title": "Наследница черного дракона",
@@ -27848,6 +29271,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c0eb9898bf44",
     "requestId": "230",
     "title": "Кот и мурлик. Удивительный концерт",
@@ -27879,6 +29303,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d03f831731fd",
     "requestId": "229",
     "title": "Спасение дикого робота",
@@ -27910,6 +29335,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2d6b39c0710e",
     "requestId": "221",
     "title": "Карандаш и Самоделкин в стране пингвинов",
@@ -27941,6 +29367,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2f7a0d74a6f2",
     "requestId": "214",
     "title": "Котобой",
@@ -27972,6 +29399,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4aae337859c1",
     "requestId": "219",
     "title": "Котенок Сэмми, или Семья для крохи",
@@ -28003,6 +29431,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5dd9b615f470",
     "requestId": "225",
     "title": "Tom Sawyer",
@@ -28034,6 +29463,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6f8caa085eb8",
     "requestId": "224",
     "title": "У кошек всегда каникулы",
@@ -28065,6 +29495,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-762e0d844769",
     "requestId": "215",
     "title": "Снежная королева",
@@ -28096,6 +29527,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-79f7de702fda",
     "requestId": "220",
     "title": "Милый дом Чи. Книга 6",
@@ -28127,6 +29559,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8e5ac8f3dba3",
     "requestId": "218",
     "title": "Испанские легенды",
@@ -28158,6 +29591,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-95c6226260de",
     "requestId": "222",
     "title": "Готовлю сам без мамы",
@@ -28189,6 +29623,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c6c069dad5e1",
     "requestId": "227",
     "title": "Нетопырь",
@@ -28220,6 +29655,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cee609b52897",
     "requestId": "223",
     "title": "Всегда хорошее время",
@@ -28251,6 +29687,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f019fa141966",
     "requestId": "216",
     "title": "Мяу Мяу. Эти странные люди",
@@ -28282,6 +29719,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f4612191bb52",
     "requestId": "217",
     "title": "Первое криминальное дело СОСЫСКИ",
@@ -28313,6 +29751,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f6d8804baafc",
     "requestId": "228",
     "title": "Долгая дорога домой",
@@ -28344,6 +29783,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f9227d08a927",
     "requestId": "226",
     "title": "Котёнок Фиалка, или Коробка с сюрпризом",
@@ -28375,6 +29815,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0ab2c4111b8b",
     "requestId": "212",
     "title": "Тайна единорога",
@@ -28406,6 +29847,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-27678d7f5f0a",
     "requestId": "209",
     "title": "Звезда черного дракона",
@@ -28437,6 +29879,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-29b9e2ae51d2",
     "requestId": "207",
     "title": "Спаситель",
@@ -28468,6 +29911,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2b66d3b35fb7",
     "requestId": "205",
     "title": "Дикий робот",
@@ -28499,6 +29943,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2f01e7c7f5d2",
     "requestId": "201",
     "title": "Магия весны. Ула и Винка",
@@ -28530,6 +29975,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-650ca21de7eb",
     "requestId": "203",
     "title": "Золотой Ключик или Приключения Буратино",
@@ -28561,6 +30007,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6788efeacf59",
     "requestId": "213",
     "title": "Загадка закрытого ящика",
@@ -28592,6 +30039,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-77331ed383ee",
     "requestId": "204",
     "title": "Имя для капитана",
@@ -28623,6 +30071,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-948a20e85dc7",
     "requestId": "210",
     "title": "Аля,Кляксич и буква А. Три истории",
@@ -28654,6 +30103,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b777c5dc3bfe",
     "requestId": "200",
     "title": "Каникулы кота Егора",
@@ -28685,6 +30135,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bd2bbcdaff7d",
     "requestId": "208",
     "title": "Там, за чертой блокады",
@@ -28716,6 +30167,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d5a3261f1533",
     "requestId": "211",
     "title": "Искра",
@@ -28747,6 +30199,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eeb09f72ea30",
     "requestId": "202",
     "title": "Секрет в чемодане",
@@ -28778,6 +30231,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-02e5a9a7e1fa",
     "requestId": "196",
     "title": "Книга рецептов по вселенной Хаяо Миядзаки и студии GHIBLI",
@@ -28809,6 +30263,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-063e288e2bd9",
     "requestId": "188",
     "title": "Как Федя, Вася и Тося на рыбалку ходили",
@@ -28840,6 +30295,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0a5a1faa316e",
     "requestId": "193",
     "title": "Земля королей",
@@ -28871,6 +30327,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3b00b021e643",
     "requestId": "190",
     "title": "Пиратские проделки",
@@ -28902,6 +30359,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3b55ccdb599c",
     "requestId": "198",
     "title": "Фауст",
@@ -28933,6 +30391,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-540616fffed1",
     "requestId": "189",
     "title": "Несравненная Ябеда-Корябеда",
@@ -28964,6 +30423,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-59e5a3f12b7c",
     "requestId": "199",
     "title": "Голодные игры. Рассвет жатвы (на испанском языке)",
@@ -28996,6 +30456,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6b44dc13c53a",
     "requestId": "197",
     "title": "Сахарный ребёнок. Люди. События. Факты",
@@ -29027,6 +30488,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-75c8b807048b",
     "requestId": "187",
     "title": "Карандаш и Самоделкин на Луне",
@@ -29058,6 +30520,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b9a05e556e1e",
     "requestId": "195",
     "title": "Сказка с подробностями",
@@ -29089,6 +30552,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d956493f34cf",
     "requestId": "192",
     "title": "Щенок Сид, или Лучший трюк",
@@ -29120,6 +30584,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f128352b0a08",
     "requestId": "194",
     "title": "Когда дыхание растворяется в воздухе",
@@ -29151,6 +30616,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-07a865be7d0c",
     "requestId": "184",
     "title": "Щенок Скаут, или Мохнатый ученик",
@@ -29182,6 +30648,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-092f835f5d6d",
     "requestId": "180",
     "title": "Плавучий диван",
@@ -29213,6 +30680,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-172a7cde884e",
     "requestId": "177",
     "title": "Сказка о потерянном времени",
@@ -29244,6 +30712,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3ea125c7e40d",
     "requestId": "178",
     "title": "Ро или космический Новый год",
@@ -29275,6 +30744,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-585276ba9b7d",
     "requestId": "179",
     "title": "Таинственное исчезновение золотого кота",
@@ -29306,6 +30776,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-68ddc553e7e8",
     "requestId": "181",
     "title": "Я хочу в школу!",
@@ -29337,6 +30808,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a3c3eabaee5b",
     "requestId": "186",
     "title": "Аладдин. Графический роман",
@@ -29368,6 +30840,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d2e1c34890b5",
     "requestId": "185",
     "title": "Милый дом Чи. Книга 7",
@@ -29399,6 +30872,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d881dc46cb52",
     "requestId": "183",
     "title": "Рассказы для детей",
@@ -29430,6 +30904,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e328a3ccc3c2",
     "requestId": "182",
     "title": "Дневник Пети Васина и Васи Петина",
@@ -29461,6 +30936,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0ce386fd156e",
     "requestId": "174",
     "title": "Крошка Венди и дом на дереве",
@@ -29492,6 +30968,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-114e5015114a",
     "requestId": "176",
     "title": "Котёнок Стенли, или Настоящий клад",
@@ -29523,6 +31000,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-199855530c8e",
     "requestId": "162",
     "title": "Ужасы Фазбера. В бассейн!",
@@ -29554,6 +31032,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2c66bc98d139",
     "requestId": "172",
     "title": "Карандаш и Самоделкин на Марсе",
@@ -29585,6 +31064,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-33d67281b1ca",
     "requestId": "167",
     "title": "Mother cat's tales",
@@ -29616,6 +31096,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-440d36b897e8",
     "requestId": "164",
     "title": "Электроника для начинающих",
@@ -29647,6 +31128,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6015aa8e50f9",
     "requestId": "171",
     "title": "Кумихо. Ангел лунного света",
@@ -29678,6 +31160,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-621d8779fdd4",
     "requestId": "173",
     "title": "Дональд Дак. Безумный попугай",
@@ -29709,6 +31192,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-66797fc03733",
     "requestId": "165",
     "title": "Каштановый человечек",
@@ -29740,6 +31224,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6763b3c95dc6",
     "requestId": "163",
     "title": "Котофеи. Все новогодние истории",
@@ -29771,6 +31256,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-934943cb978b",
     "requestId": "169",
     "title": "Дональд Дак. Невезучий, как я",
@@ -29802,6 +31288,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ae0034160f6d",
     "requestId": "170",
     "title": "Человек недостойный",
@@ -29833,6 +31320,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bfe6c2287a5b",
     "requestId": "168",
     "title": "«Котобой», или Приключения котов на море и на суше",
@@ -29864,6 +31352,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ca71d562d29e",
     "requestId": "175",
     "title": "Она не больна",
@@ -29895,6 +31384,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d966367b5fdb",
     "requestId": "166",
     "title": "Тайна странников Края. Книга 3",
@@ -29926,6 +31416,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0c08918caf57",
     "requestId": "155",
     "title": "Вторжение из Майнкрафта. Книга 2",
@@ -29957,6 +31448,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-166a03b2dc6c",
     "requestId": "149",
     "title": "Неандертальский мальчик",
@@ -29988,6 +31480,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-49a48a5c0159",
     "requestId": "158",
     "title": "Кошачье детективное агентство",
@@ -30019,6 +31512,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-56ce498e6e1a",
     "requestId": "159",
     "title": "Сказки Сутеева",
@@ -30050,6 +31544,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5d014ffd42d6",
     "requestId": "150",
     "title": "Гуфи. Рассеянный, как я",
@@ -30081,6 +31576,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7c4d49fd7431",
     "requestId": "161",
     "title": "Выпусти меня отсюда!",
@@ -30112,6 +31608,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-93c837dcc3f6",
     "requestId": "151",
     "title": "Воздушный \"Котобой\", или Приключения котов в небе и на земле",
@@ -30143,6 +31640,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a207e364645b",
     "requestId": "152",
     "title": "Дом П",
@@ -30174,6 +31672,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a59bbb5b999a",
     "requestId": "148",
     "title": "Книга рецептов из аниме. Часть 1",
@@ -30205,6 +31704,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cb9bcbee0a16",
     "requestId": "160",
     "title": "Гимназия №13",
@@ -30236,6 +31736,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ce01f771b141",
     "requestId": "153",
     "title": "Щенок Кнопочка, или Умная малышка",
@@ -30267,6 +31768,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d8d4c685f018",
     "requestId": "154",
     "title": "Гуси-лебеди",
@@ -30298,6 +31800,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ecff4b5a6421",
     "requestId": "157",
     "title": "Самые смешные рассказы",
@@ -30329,6 +31832,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ed65673faa1e",
     "requestId": "156",
     "title": "Неандертальский мальчик. Большой поход. Возвращение домой",
@@ -30360,6 +31864,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-235d2d9a8891",
     "requestId": "143",
     "title": "По осколкам твоего сердца",
@@ -30391,6 +31896,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-24ed8c4435fb",
     "requestId": "144",
     "title": "Щенок Молли, или Ищу хозяйку",
@@ -30422,6 +31928,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-32bb14dd8435",
     "requestId": "145",
     "title": "Милый дом Чи. Книга 2",
@@ -30453,6 +31960,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3b93a2e41c04",
     "requestId": "139",
     "title": "Внеклассное чтение. 3 класс",
@@ -30484,6 +31992,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5276e6d35bd7",
     "requestId": "134",
     "title": "Все сказки о кролике Питере",
@@ -30515,6 +32024,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-57876053ca44",
     "requestId": "141",
     "title": "Щенок Макс, или Выбери меня!",
@@ -30546,6 +32056,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-657170f574ed",
     "requestId": "136",
     "title": "Милый дом Чи. Книга 8",
@@ -30577,6 +32088,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-66a1d62f2abb",
     "requestId": "140",
     "title": "Чебурашка. История любимого героя(по фильму)",
@@ -30608,6 +32120,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6966692e2e5b",
     "requestId": "137",
     "title": "Тайна мальчика из джунглей",
@@ -30639,6 +32152,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9b2fe3645a30",
     "requestId": "146",
     "title": "Не открывать! Голодная!",
@@ -30670,6 +32184,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ac4a5667177f",
     "requestId": "142",
     "title": "Подарок для Бабы Яги",
@@ -30701,6 +32216,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b1a9c84c1308",
     "requestId": "138",
     "title": "Его фанатка",
@@ -30732,6 +32248,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e477ddf429d6",
     "requestId": "147",
     "title": "Милый дом Чи. Книга 12",
@@ -30763,6 +32280,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e993d27da08f",
     "requestId": "132",
     "title": "Ловушка для Кота Мороза",
@@ -30794,6 +32312,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ebb3eb6ba07d",
     "requestId": "133",
     "title": "Семь жизней в запасе",
@@ -30825,6 +32344,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f0b3c61e4db2",
     "requestId": "135",
     "title": "Кошки идут по снегу",
@@ -30856,6 +32376,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-164f233e4731",
     "requestId": "130",
     "title": "Маленькие истории про Чебурашку",
@@ -30887,6 +32408,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-178698b976f3",
     "requestId": "131",
     "title": "Кто похитил короля кухни?",
@@ -30918,6 +32440,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1a54caae027b",
     "requestId": "119",
     "title": "Карандаш и Самоделкин в стране шоколадных деревьев",
@@ -30949,6 +32472,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2375fdd22553",
     "requestId": "120",
     "title": "Не навреди",
@@ -30980,6 +32504,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2f6dbfb3a400",
     "requestId": "123",
     "title": "Ратц и Мими",
@@ -31011,6 +32536,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-37076025ab51",
     "requestId": "128",
     "title": "Милый дом Чи. Книга 5",
@@ -31042,6 +32568,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4529212ed6f7",
     "requestId": "126",
     "title": "Волшебная Школа Карандаша и Самоделкина",
@@ -31073,6 +32600,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6019d6332bbe",
     "requestId": "129",
     "title": "Внеклассное чтение",
@@ -31104,6 +32632,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-72879e5f231b",
     "requestId": "121",
     "title": "Щенок Барни, или Пушистый герой",
@@ -31135,6 +32664,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-810d4b51a574",
     "requestId": "122",
     "title": "Котёнок Рыжик, или Как найти сокровище",
@@ -31166,6 +32696,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-abcf4a43ef85",
     "requestId": "127",
     "title": "Неандертальский мальчик и кроманьонцы",
@@ -31197,6 +32728,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b8f443312912",
     "requestId": "125",
     "title": "Второе криминальное дело СОСЫСКИ",
@@ -31228,6 +32760,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cb73cc3c8aa3",
     "requestId": "124",
     "title": "Где же медведь?",
@@ -31259,6 +32792,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-eaa81a078a6a",
     "requestId": "117",
     "title": "Хроники Нарнии",
@@ -31290,6 +32824,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f0f3e799e341",
     "requestId": "118",
     "title": "Странники. Том 2",
@@ -31321,6 +32856,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0ae5cbd78129",
     "requestId": "107",
     "title": "Бунтарка в академии. Турнир четырех стихий",
@@ -31352,6 +32888,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0bc7996615c7",
     "requestId": "108",
     "title": "Милый дом Чи. Книга 4",
@@ -31383,6 +32920,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3009617b5527",
     "requestId": "112",
     "title": "Египетский ребус",
@@ -31414,6 +32952,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3f653f52b464",
     "requestId": "113",
     "title": "Детский детектив. Уинстон, берегись! (#4)",
@@ -31445,6 +32984,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4605dd66a06c",
     "requestId": "106",
     "title": "Испанский язык для тех,кто не знает ничего",
@@ -31476,6 +33016,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5063e404dd20",
     "requestId": "114",
     "title": "Нежные истории. Серебряная пони, или Счастливое волшебство",
@@ -31507,6 +33048,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5f116710fe6c",
     "requestId": "116",
     "title": "Котенок Снежинка, или Зимнее волшебство",
@@ -31538,6 +33080,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c57c44d1d850",
     "requestId": "115",
     "title": "Играем в науку",
@@ -31569,6 +33112,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-cb83f06a7947",
     "requestId": "111",
     "title": "Маленький принц",
@@ -31600,6 +33144,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ea91851a5c7b",
     "requestId": "110",
     "title": "Эмили и волшебная дверь",
@@ -31631,6 +33176,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f60c726f09c2",
     "requestId": "109",
     "title": "Мост Дьявола",
@@ -31662,6 +33208,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-02ef8cb1eaab",
     "requestId": "95",
     "title": "Кот и мурлик",
@@ -31693,6 +33240,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-03a95f98a1c2",
     "requestId": "104",
     "title": "Щенок Фред, или Уплывший дом",
@@ -31724,6 +33272,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-09dc58b983f8",
     "requestId": "99",
     "title": "Не забывай меня,лети!",
@@ -31755,6 +33304,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-10492f3ff894",
     "requestId": "101",
     "title": "Когда дружба провожала меня домой",
@@ -31786,6 +33336,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-125c26503e37",
     "requestId": "96",
     "title": "Тоня Глиммердал",
@@ -31817,6 +33368,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-318f62e5652f",
     "requestId": "102",
     "title": "Котёнок Пират, или Ловкий коготь",
@@ -31848,6 +33400,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3ced227def7d",
     "requestId": "94",
     "title": "Цирк и не только!",
@@ -31879,6 +33432,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3ec12cc47bf8",
     "requestId": "97",
     "title": "Путешествие Алисы",
@@ -31910,6 +33464,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-62b68a892fcd",
     "requestId": "103",
     "title": "Милый дом Чи. Книга 1",
@@ -31941,6 +33496,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7156984b9d5a",
     "requestId": "98",
     "title": "Снежный гость",
@@ -31972,6 +33528,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a69ab4137b30",
     "requestId": "105",
     "title": "Дневник Батарейкина, или Рейкин, не позорься!",
@@ -32003,6 +33560,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e60738cfdbf2",
     "requestId": "100",
     "title": "Гриферы на опушке. Книга 4",
@@ -32034,6 +33592,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-14713ba3610b",
     "requestId": "89",
     "title": "Манюня",
@@ -32065,6 +33624,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-40aed05bfb02",
     "requestId": "86",
     "title": "Фантастическая орфография",
@@ -32096,6 +33656,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-713beb83774c",
     "requestId": "91",
     "title": "Наука не скука. Ученые ответы на детские вопросы",
@@ -32127,6 +33688,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9e25474ba4c4",
     "requestId": "87",
     "title": "Котёнок Тучка, или Пушистое приключение",
@@ -32158,6 +33720,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9e2d4265fc1b",
     "requestId": "93",
     "title": "Котёнок Тигр, или Искатель приключений",
@@ -32189,6 +33752,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a007a508bd93",
     "requestId": "85",
     "title": "Тайна черного дракона",
@@ -32220,6 +33784,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a29f3723652b",
     "requestId": "90",
     "title": "Полуночный панда",
@@ -32251,6 +33816,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b2ccc8650f18",
     "requestId": "88",
     "title": "На что ловятся котофеечки",
@@ -32282,6 +33848,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e64b88eded25",
     "requestId": "92",
     "title": "Приключения Алисы в стране чудес",
@@ -32313,6 +33880,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-052fcee4916f",
     "requestId": "80",
     "title": "Гравити Фолз",
@@ -32344,6 +33912,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3aafce3f40b8",
     "requestId": "81",
     "title": "Кот и мурлик. Незваный гость",
@@ -32375,6 +33944,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-41cf0185c5b1",
     "requestId": "75",
     "title": "Королевство кривых зеркал",
@@ -32406,6 +33976,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5ee796a5394e",
     "requestId": "72",
     "title": "Миссия дикого робота",
@@ -32437,6 +34008,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-601bac283253",
     "requestId": "79",
     "title": "Котёнок Чарли, или Хвостатый бродяга",
@@ -32468,6 +34040,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-62dc6d6fe3b4",
     "requestId": "73",
     "title": "Дональд Дак. След единорога",
@@ -32499,6 +34072,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-76ffe2958895",
     "requestId": "74",
     "title": "Бекка на море",
@@ -32530,6 +34104,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-94f684bb6d4e",
     "requestId": "76",
     "title": "Сказки дядюшки Римуса. Внеклассное чтение",
@@ -32561,6 +34136,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a943feed9413",
     "requestId": "82",
     "title": "Дети блокады",
@@ -32592,6 +34168,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c2f43a5b50a5",
     "requestId": "77",
     "title": "Снежный шар",
@@ -32623,6 +34200,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c9ef6466a6b3",
     "requestId": "83",
     "title": "День рождения с тигром. Испанские сказки, солнечные и озорные. Простое чтение на испанском",
@@ -32653,6 +34231,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d6425e6a3ee6",
     "requestId": "71",
     "title": "В черном-черном городе. Криповые истории",
@@ -32684,6 +34263,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-ef77d4d0b7a8",
     "requestId": "84",
     "title": "Аля,Кляксич и буква \"А\"",
@@ -32715,6 +34295,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f1a0bcd022cf",
     "requestId": "70",
     "title": "Мой идеальный смерч",
@@ -32746,6 +34327,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1e892d2033d4",
     "requestId": "63",
     "title": "Баллада о змеях и певчих птицах",
@@ -32777,6 +34359,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2f7a2471efa2",
     "requestId": "58",
     "title": "Кто подставил Жана Усача?",
@@ -32808,6 +34391,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-416ae43d8298",
     "requestId": "56",
     "title": "Лесси",
@@ -32839,6 +34423,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4eea07e3ff32",
     "requestId": "68",
     "title": "Петронелла",
@@ -32870,6 +34455,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6e45da956291",
     "requestId": "67",
     "title": "Кошки-мышки",
@@ -32901,6 +34487,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-74d3d5578994",
     "requestId": "57",
     "title": "Чистопородный воришка",
@@ -32932,6 +34519,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8ee5e0d908c5",
     "requestId": "62",
     "title": "Маугли",
@@ -32963,6 +34551,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-99a76b0c9c69",
     "requestId": "66",
     "title": "Крипер у порога. Книга 1",
@@ -32994,6 +34583,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9af10bd89076",
     "requestId": "55",
     "title": "Принцесса в горошек",
@@ -33025,6 +34615,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a1fe5ac0fcaf",
     "requestId": "61",
     "title": "Лучшие испанские сказки. Уровень 1",
@@ -33056,6 +34647,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a4f312771119",
     "requestId": "60",
     "title": "101 Далматинец",
@@ -33087,6 +34679,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-afc366e77fe3",
     "requestId": "64",
     "title": "Милый дом Чи. Книга 11",
@@ -33118,6 +34711,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bfcc9fa89b55",
     "requestId": "59",
     "title": "Каждому нужна своя кошка",
@@ -33149,6 +34743,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c20f1defefae",
     "requestId": "69",
     "title": "Три цвета волшебства",
@@ -33180,6 +34775,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-f9aa7685bbee",
     "requestId": "65",
     "title": "Зелёная птица. Уровень 1 = El pajaro verde",
@@ -33211,6 +34807,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-061171df7de2",
     "requestId": "44",
     "title": "Рассказы для детей",
@@ -33242,6 +34839,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-229870bc44a5",
     "requestId": "52",
     "title": "Щенок Элфи, или Не хочу быть один!",
@@ -33273,6 +34871,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-3a91b49f5cc4",
     "requestId": "50",
     "title": "Счастье за дверью",
@@ -33304,6 +34903,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-46f458b1e91b",
     "requestId": "49",
     "title": "Только с тобой. Антифанатка",
@@ -33335,6 +34935,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-78e06a408e0c",
     "requestId": "45",
     "title": "Книга рецептов из аниме. Часть 2",
@@ -33366,6 +34967,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7c598ad31db9",
     "requestId": "53",
     "title": "Голодные игры",
@@ -33397,6 +34999,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-7fabb9cdc0aa",
     "requestId": "39",
     "title": "Вперёд, «Котобой»! или Новые приключения котов",
@@ -33428,6 +35031,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-81e0f16156e5",
     "requestId": "54",
     "title": "Неандертальский мальчик. Большой поход. Прыжок тигра",
@@ -33459,6 +35063,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8b4dd6b22a2a",
     "requestId": "48",
     "title": "Музыкальный приворот",
@@ -33490,6 +35095,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9861bfb4ac45",
     "requestId": "47",
     "title": "Твое сердце будет разбито",
@@ -33521,6 +35127,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-af5aa17a293a",
     "requestId": "51",
     "title": "В стране невыученных уроков. 3 в 1",
@@ -33552,6 +35159,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c779aae4979a",
     "requestId": "46",
     "title": "Сборник рассказов \"Камеди класс!\"",
@@ -33583,6 +35191,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-14fbb0a55a11",
     "requestId": "42",
     "title": "Пищеблок",
@@ -33614,6 +35223,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5bb0043bc970",
     "requestId": "43",
     "title": "Петронелла и снежная буря",
@@ -33645,6 +35255,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8d01bdc166b4",
     "requestId": "40",
     "title": "Подарок ангела и другие рассказы",
@@ -33676,6 +35287,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-e188a3e6707c",
     "requestId": "41",
     "title": "Секрет для дракона",
@@ -33707,6 +35319,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2a3b6987dd2d",
     "requestId": "37",
     "title": "Секрет ворчливой таксы",
@@ -33728,6 +35341,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -33738,6 +35353,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-436fc748983f",
     "requestId": "36",
     "title": "Девочка из города. Гуси-лебеди. Повести",
@@ -33759,6 +35375,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "любовь воронкова",
     "depositEur": 20,
     "coverImage": {
@@ -33769,6 +35387,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-5c0b287e6e1e",
     "requestId": "29",
     "title": "Заколдованный портрет",
@@ -33790,6 +35409,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -33800,6 +35421,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d119d2ccb53",
     "requestId": "35",
     "title": "По Золотому кольцу с Тимкой и Тинкой. Путеводитель",
@@ -33821,6 +35443,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "волкова, волков",
     "depositEur": 20,
     "coverImage": {
@@ -33831,6 +35455,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-6d3090f466eb",
     "requestId": "30",
     "title": "Сюрприз для мамы",
@@ -33852,6 +35477,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "зенюк, шевчук",
     "depositEur": 20,
     "coverImage": {
@@ -33862,6 +35489,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-726d7dfa3300",
     "requestId": "33",
     "title": "Подруга для ведьмочки",
@@ -33883,6 +35511,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -33893,6 +35523,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-81b148aa764e",
     "requestId": "32",
     "title": "Котенок Кэтти, или Секрет в шкафу",
@@ -33914,6 +35545,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "холли вебб",
     "depositEur": 20,
     "coverImage": {
@@ -33924,6 +35557,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8b16df7d56a8",
     "requestId": "38",
     "title": "Громкое преступление в парижском банке",
@@ -33945,6 +35579,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "гатти, морозинотто",
     "depositEur": 20,
     "coverImage": {
@@ -33955,6 +35591,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-b7cea0217bd7",
     "requestId": "31",
     "title": "Магика де Гипноз. Волшебная, как я",
@@ -33976,6 +35613,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "сальватори клаудия, пандини антонелла, лепера стефания",
     "depositEur": 20,
     "coverImage": {
@@ -33986,6 +35625,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-c4a30deef770",
     "requestId": "34",
     "title": "Небесная музыка. Дилогия в одном томе",
@@ -34007,6 +35647,8 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-13T09:36:48",
     "updatedAt": "2026-09-13T09:36:48",
+    "originalDestination": "Импорт из Telegram-архива",
+    "originalCatalogStatus": "",
     "authorKey": "анна джейн",
     "depositEur": 20,
     "coverImage": {
@@ -34017,6 +35659,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4464f446136c",
     "requestId": "28",
     "title": "Прогулки по лесу",
@@ -34046,6 +35689,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-9d8d3df91346",
     "requestId": "27",
     "title": "Сказки",
@@ -34075,6 +35719,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-4af30317648b",
     "requestId": "26",
     "title": "Народные русские сказки",
@@ -34104,6 +35749,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d77cc9c2eeb6",
     "requestId": "25",
     "title": "Азбука в загадках",
@@ -34124,18 +35770,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:30:25",
     "updatedAt": "2026-09-15T23:01:58",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "степанов, владимир александрович",
     "coverImage": {
       "src": "./assets/covers/optimized/f0a22035c4999a76ec75-444.webp",
       "srcset": "./assets/covers/optimized/d50e260a0abc19162195-360.webp 360w, ./assets/covers/optimized/f0a22035c4999a76ec75-444.webp 444w",
       "width": 444,
       "height": 657
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-59438aa1fe58",
     "requestId": "24",
     "title": "Дневник Стива. Книга 3. Собачья жизнь",
@@ -34156,18 +35802,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:24:07",
     "updatedAt": "2026-09-15T23:01:58",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "minecraft family",
     "coverImage": {
       "src": "./assets/covers/optimized/9ecf3ab014be4835d033-415.webp",
       "srcset": "./assets/covers/optimized/265320e89399dee0822c-360.webp 360w, ./assets/covers/optimized/9ecf3ab014be4835d033-415.webp 415w",
       "width": 415,
       "height": 638
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-603a774d40e4",
     "requestId": "23",
     "title": "Звёзды мудрого Бируни",
@@ -34188,18 +35834,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:23:23",
     "updatedAt": "2026-09-12T21:09:56",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "моисеева, клара моисеевна",
     "coverImage": {
       "src": "./assets/covers/optimized/4ee9fea4f04fb7d7e392-200.webp",
       "srcset": "./assets/covers/optimized/4ee9fea4f04fb7d7e392-200.webp 200w",
       "width": 200,
       "height": 287
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-28a60464cdb6",
     "requestId": "22",
     "title": "Энциклопедия раннего развития. Развивающие сказки с заданиями",
@@ -34220,18 +35866,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:22:26",
     "updatedAt": "2026-09-12T19:18:56",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "ульева, галина",
     "coverImage": {
       "src": "./assets/covers/optimized/e79091cda6105aaf6315-500.webp",
       "srcset": "./assets/covers/optimized/7236427096414fa54388-360.webp 360w, ./assets/covers/optimized/e79091cda6105aaf6315-500.webp 500w",
       "width": 500,
       "height": 500
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-9d65af6b8d5a",
     "requestId": "21",
     "title": "Конёк-Горбунок. Сборник сказок русских писателей",
@@ -34252,18 +35898,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:21:41",
     "updatedAt": "2026-09-12T21:09:56",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "пушкин, а. с.; ершов, п. п.; аксаков, с. т.; одоевский, в. ф.; мамин-сибиряк, д. н.",
     "coverImage": {
       "src": "./assets/covers/optimized/33b78e40bd49597b10f9-300.webp",
       "srcset": "./assets/covers/optimized/33b78e40bd49597b10f9-300.webp 300w",
       "width": 300,
       "height": 400
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-ae9b6a3a39c5",
     "requestId": "20",
     "title": "Библия в рассказах для детей",
@@ -34284,18 +35930,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:20:46",
     "updatedAt": "2026-09-12T19:18:45",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "воздвиженский, п. н.",
     "coverImage": {
       "src": "./assets/covers/optimized/2c43e22e0dca6b80c93b-720.webp",
       "srcset": "./assets/covers/optimized/fcc7987802b6a3bd66e2-360.webp 360w, ./assets/covers/optimized/2c43e22e0dca6b80c93b-720.webp 720w",
       "width": 720,
       "height": 950
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-d52cff9e1d3d",
     "requestId": "19",
     "title": "Откуда берутся дети. Самые первые вопросы и ответы",
@@ -34316,18 +35962,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-12T16:20:11",
     "updatedAt": "2026-09-12T20:16:31",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "дэйнс, к.",
     "coverImage": {
       "src": "./assets/covers/optimized/2fcaf2c5a0ae62e53d97-720.webp",
       "srcset": "./assets/covers/optimized/6a23baec32ee5074d1ad-360.webp 360w, ./assets/covers/optimized/2fcaf2c5a0ae62e53d97-720.webp 720w",
       "width": 720,
       "height": 802
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-b823fd18be7f",
     "requestId": "18",
     "title": "Карлсон, который живёт на крыше, опять прилетел",
@@ -34358,6 +36004,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-a5b9b565d34d",
     "requestId": "17",
     "title": "Увлекательная астрономия",
@@ -34373,23 +36020,24 @@ window.BIBLIO_BOOKS = [
     "year": "2020",
     "publisher": "Манн, Иванов и Фербер",
     "annotation": "Чевостик и дядя Кузя отправляются в обсерваторию и знакомятся с небесными светилами. Вместе с героями читатель рассматривает Луну, планеты Солнечной системы, звёзды и кометы, узнаёт, что такое световой год, орбита, спутник, метеоры и затмение. Книга предназначена для детей младшего школьного возраста.",
+    "locationNote": "Местоположение: метро Campanar",
     "sourceUrl": "https://kaspi.kz/shop/p/kachur-e-detskie-entsiklopedii-s-chevostikom-uvlekatel-naja-astronomija-101428556/",
     "livelibUrl": "https://www.livelib.ru/search?search=978-5-00169-152-5",
     "wildberriesUrl": "https://www.wildberries.ru/catalog/0/search.aspx?search=978-5-00169-152-5",
     "addedAt": "2026-09-12T15:20:44",
     "updatedAt": "2026-09-12T19:19:02",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "качур, елена",
     "coverImage": {
       "src": "./assets/covers/optimized/b7b3dd82734872c13dda-528.webp",
       "srcset": "./assets/covers/optimized/7da1fbed653b9fbf3c6b-360.webp 360w, ./assets/covers/optimized/b7b3dd82734872c13dda-528.webp 528w",
       "width": 528,
       "height": 699
-    },
-    "locationNote": "Местоположение: метро Campanar",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-47a97d0bf897",
     "requestId": "16",
     "title": "Холодное сердце 2. Вместе навсегда",
@@ -34405,23 +36053,24 @@ window.BIBLIO_BOOKS = [
     "year": "2021",
     "publisher": "Эксмо",
     "annotation": "Сборник волшебных иллюстрированных историй по мультфильму «Холодное сердце 2»: «Жил-был снеговик», «Новый библиотекарь», «Вечер семейных игр» и «Предложение». Истории рассказывают о приключениях Олафа, Анны, Эльзы, Кристоффа и жителей Эренделла.",
+    "locationNote": "Местоположение: метро Campanar",
     "sourceUrl": "https://eksmo.ru/book/frozen-2-extension-story-kniga-1-u-n--ITD1126869/",
     "livelibUrl": "https://www.livelib.ru/search?search=978-5-04-117763-8",
     "wildberriesUrl": "https://www.wildberries.ru/catalog/0/search.aspx?search=978-5-04-117763-8",
     "addedAt": "2026-09-12T15:14:15",
     "updatedAt": "2026-09-12T19:18:38",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "фрэнсис, сьюзан; disney",
     "coverImage": {
       "src": "./assets/covers/optimized/19ec17229be80219687c-720.webp",
       "srcset": "./assets/covers/optimized/12d3f80dc59be10dd12f-360.webp 360w, ./assets/covers/optimized/19ec17229be80219687c-720.webp 720w",
       "width": 720,
       "height": 947
-    },
-    "locationNote": "Местоположение: метро Campanar",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-a436c83db4a2",
     "requestId": "15",
     "title": "Сказки и стихи",
@@ -34451,6 +36100,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-bf3005b249f5",
     "requestId": "13",
     "title": "Первоклассные сказки разных народов",
@@ -34482,6 +36132,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-1d9dbd6d7e07",
     "requestId": "14",
     "title": "Капибара Клара и спасение карнавала",
@@ -34502,18 +36153,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "https://www.wildberries.ru/catalog/0/search.aspx?search=978-5-17172-023-0",
     "addedAt": "2026-09-10T11:40:54",
     "updatedAt": "2026-09-10T12:21:37",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "ольга романова",
     "coverImage": {
       "src": "./assets/covers/optimized/6773414f46112eba6f6c-400.webp",
       "srcset": "./assets/covers/optimized/36d0024b09828c786e3e-360.webp 360w, ./assets/covers/optimized/6773414f46112eba6f6c-400.webp 400w",
       "width": 400,
       "height": 629
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-af3dd42bc303",
     "requestId": "12",
     "title": "Что ты чувствуешь? Энциклопедия для малышей в сказках",
@@ -34543,6 +36194,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-2fc63abe2c11",
     "requestId": "11",
     "title": "Я побеждаю страхи. Энциклопедия для малышей в сказках",
@@ -34572,6 +36224,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-38c5e1eb59c7",
     "requestId": "10",
     "title": "Давай дружить",
@@ -34601,6 +36254,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-083dfb4845d2",
     "requestId": "9",
     "title": "Не дам себя в обиду",
@@ -34630,6 +36284,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-fdf04ed660d5",
     "requestId": "8",
     "title": "Ёжик ищет маму",
@@ -34659,6 +36314,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-8401fe9705e3",
     "requestId": "7",
     "title": "Ёлка, пряники, подарки. Чудесные истории под Новый год",
@@ -34688,6 +36344,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-86a31103b61d",
     "requestId": "6",
     "title": "Моя мама самая лучшая",
@@ -34717,6 +36374,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-86aa0d917ccb",
     "requestId": "5",
     "title": "Сказки про дни недели",
@@ -34746,6 +36404,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-d35e45950eaa",
     "requestId": "4",
     "title": "Фундук и добрая осень",
@@ -34775,6 +36434,7 @@ window.BIBLIO_BOOKS = [
     }
   },
   {
+    "city": "valencia",
     "id": "b-0f7d7c73790c",
     "requestId": "3",
     "title": "Первые русские сказки",
@@ -34795,18 +36455,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-09T15:44:35",
     "updatedAt": "2026-09-09T18:27:39",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "русские народные сказки; обработка: а. толстой, а. афанасьев, о. капица и др.",
     "coverImage": {
       "src": "./assets/covers/optimized/6c8c0a4a4a37053c5f77-720.webp",
       "srcset": "./assets/covers/optimized/107ca30502dd77850ade-360.webp 360w, ./assets/covers/optimized/6c8c0a4a4a37053c5f77-720.webp 720w",
       "width": 720,
       "height": 941
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-fb7f878af6b1",
     "requestId": "2",
     "title": "Весёлые сказки и стихи",
@@ -34827,18 +36487,18 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-09T15:44:02",
     "updatedAt": "2026-09-09T18:27:39",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "пляцковский, михаил спартакович",
     "coverImage": {
       "src": "./assets/covers/optimized/d463533d41aadf914299-720.webp",
       "srcset": "./assets/covers/optimized/1d91f256308089c4ec9b-360.webp 360w, ./assets/covers/optimized/d463533d41aadf914299-720.webp 720w",
       "width": 720,
       "height": 938
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   },
   {
+    "city": "valencia",
     "id": "b-e007ec3ba605",
     "requestId": "1",
     "title": "Лучшие стихи",
@@ -34859,15 +36519,14 @@ window.BIBLIO_BOOKS = [
     "wildberriesUrl": "",
     "addedAt": "2026-09-09T15:42:48",
     "updatedAt": "2026-09-09T18:27:39",
+    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
+    "originalCatalogStatus": "Pilar Faus",
     "authorKey": "барто, агния львовна",
     "coverImage": {
       "src": "./assets/covers/optimized/5c5da3b0b47bf8b347b9-642.webp",
       "srcset": "./assets/covers/optimized/7e4e776e7d016fec460f-360.webp 360w, ./assets/covers/optimized/5c5da3b0b47bf8b347b9-642.webp 642w",
       "width": 642,
       "height": 852
-    },
-    "locationNote": "",
-    "originalDestination": "Передать книгу в Biblioteca Pública de Valencia Pilar Faus",
-    "originalCatalogStatus": "Pilar Faus"
+    }
   }
 ];
