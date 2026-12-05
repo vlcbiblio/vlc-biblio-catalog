@@ -8365,6 +8365,23 @@
         }
       ]
     },
+    "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-ba5ead427f77.jpg": {
+      "sourceBytes": 117138,
+      "variants": [
+        {
+          "bytes": 20758,
+          "height": 567,
+          "src": "./assets/covers/optimized/aa1721c6b0654972ba64-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 40208,
+          "height": 1134,
+          "src": "./assets/covers/optimized/3e49a8ad36ff9fe9b514-720.webp",
+          "width": 720
+        }
+      ]
+    },
     "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-ba6172c97610.jpg": {
       "sourceBytes": 163446,
       "variants": [

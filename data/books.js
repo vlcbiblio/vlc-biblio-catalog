@@ -36599,5 +36599,35 @@ window.BIBLIO_BOOKS = [
       "width": 642,
       "height": 852
     }
+  },
+  {
+    "city": "barcelona",
+    "id": "b-ba5ead427f77",
+    "requestId": "1155",
+    "title": "Танатонавты",
+    "author": "Бернар Вербер",
+    "section": "exchange",
+    "catalogStatus": "Частная библиотека",
+    "libraryKey": "user:f1e0ef2c33b8",
+    "sourceKind": "user",
+    "availability": "available",
+    "audience": "adult",
+    "cover": "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-ba5ead427f77.jpg",
+    "isbn": "",
+    "year": "",
+    "publisher": "",
+    "annotation": "Фантастический роман о смельчаках, которые открывают способ исследовать мир после смерти. Их путешествия превращаются в освоение неведомого пространства и вызывают соперничество религиозных конфессий.",
+    "sourceUrl": "https://ast.ru/book/tanatonavty-042347/",
+    "livelibUrl": "https://www.livelib.ru/search?search=%D0%A2%D0%B0%D0%BD%D0%B0%D1%82%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D1%8B+%D0%92%D0%B5%D1%80%D0%B1%D0%B5%D1%80",
+    "wildberriesUrl": "",
+    "addedAt": "2026-12-05T17:41:52",
+    "updatedAt": "2026-12-05T20:07:57+01:00",
+    "authorKey": "бернар вербер",
+    "coverImage": {
+      "src": "./assets/covers/optimized/3e49a8ad36ff9fe9b514-720.webp",
+      "srcset": "./assets/covers/optimized/aa1721c6b0654972ba64-360.webp 360w, ./assets/covers/optimized/3e49a8ad36ff9fe9b514-720.webp 720w",
+      "width": 720,
+      "height": 1134
+    }
   }
 ];
