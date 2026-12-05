@@ -193,13 +193,15 @@ sibling Telegram repository: `../1.Telegram/_bot/PROCESSING_QUALITY.md` and
 `../1.Telegram/_bot/REVIEW_WORKFLOW.md`. Keep runtime submissions and private review
 reports out of this public catalog repository.
 
-Pilar Faus assignments remain in the source database and `data/books.js`
-(`section`, `catalogStatus`, `libraryKey`, `sourceKind` and availability).
-The public presentation currently treats these records as private collections:
-`assets/city-books.js` projects browser copies and `presentation_book` in
-`generate_catalog_site.py` projects generated pages. Neither rewrites the registry
-or promotes transferred books to available. Restore the collection through these
-presentation rules if needed, rather than reconstructing the original assignments.
+While Pilar Faus transfers are suspended, its books use the normal private
+collection destination and lending states in the database and public registry.
+They can be requested, reserved and returned through the existing bot workflow.
+Original intake values are retained in `original_destination`,
+`original_catalog_status` and `original_availability_status` in the database;
+the public export includes `originalDestination` and `originalCatalogStatus`.
+Owners and book IDs remain unchanged. Active loans take precedence over making
+a book available. The presentation fallback for legacy snapshots remains in
+`assets/city-books.js` and `presentation_book` in `generate_catalog_site.py`.
 
 ## Cover handling
 

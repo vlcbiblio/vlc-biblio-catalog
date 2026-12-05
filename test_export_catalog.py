@@ -8,6 +8,21 @@ import export_catalog as export
 
 
 class CatalogOnlyExportTests(unittest.TestCase):
+    def test_suspended_library_uses_normal_lending_and_preserves_original_destination(self):
+        row = {"destination": "Загрузить книгу в каталог", "catalog_status": "Частная библиотека",
+               "original_destination": "Передать книгу в Pilar Faus", "original_catalog_status": "Pilar Faus",
+               "username": "owner", "book_number": "42", "title": "Book", "availability_status": "available"}
+        for state in ("available", "reserved", "unavailable"):
+            row["availability_status"] = state
+            book = export.public_book(row)
+            self.assertEqual(book["section"], "exchange")
+            self.assertEqual(book["sourceKind"], "user")
+            self.assertTrue(book["libraryKey"].startswith("user:"))
+            self.assertEqual(book["availability"], state)
+            self.assertEqual(book["originalDestination"], "Передать книгу в Pilar Faus")
+            self.assertEqual(book["originalCatalogStatus"], "Pilar Faus")
+            self.assertEqual(row["original_destination"], "Передать книгу в Pilar Faus")
+
     def test_book_city_preserves_barcelona_and_defaults_historical_rows(self):
         self.assertEqual(export.public_book({"title": "Legacy"})["city"], "valencia")
         self.assertEqual(export.public_book({"title": "New", "city": "barcelona"})["city"], "barcelona")

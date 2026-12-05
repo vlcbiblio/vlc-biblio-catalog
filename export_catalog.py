@@ -346,6 +346,10 @@ def public_book(row):
                            or row.get("catalog_added_at")),
     }
     author_key = author_key_for(book["author"])
+    # Historical intake destination is independent from current lending behavior.
+    if clean(row.get("original_destination")):
+        book["originalDestination"] = clean(row["original_destination"])
+        book["originalCatalogStatus"] = clean(row.get("original_catalog_status"))
     if author_key:
         book["authorKey"] = author_key
     search_aliases = clean(row.get("search_aliases"))
