@@ -8,6 +8,12 @@ import export_catalog as export
 
 
 class CatalogOnlyExportTests(unittest.TestCase):
+    def test_book_city_preserves_barcelona_and_defaults_historical_rows(self):
+        self.assertEqual(export.public_book({"title": "Legacy"})["city"], "valencia")
+        self.assertEqual(export.public_book({"title": "New", "city": "barcelona"})["city"], "barcelona")
+        with self.assertRaises(ValueError):
+            export.public_book({"title": "Unknown", "city": "invalid"})
+
     def test_same_site_original_cover_works_without_optimized_manifest(self):
         from PIL import Image
         from generate_catalog_site import static_book_markup

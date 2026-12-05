@@ -1,5 +1,6 @@
 """City routing and catalog separation in a real browser, without external services."""
 import threading
+import json
 import unittest
 from functools import partial
 from http.server import ThreadingHTTPServer
@@ -214,9 +215,25 @@ class CityTests(unittest.TestCase):
         self.assertTrue(any("/data/books.js" in url for url in requested))
         self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS"), [])
         expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("0")
-        self.assertEqual(self.page.locator('a[href*="t.me"]').count(), 0)
+        self.assertEqual(self.page.locator('a[href*="start=book_"]').count(), 0)
         self.select_city("valencia")
         expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("1")
+
+    def test_mixed_registry_shows_only_current_city_and_book_page_remembers_city(self):
+        books = [
+            {"id": "test-24", "requestId": "25", "title": "Valencia only", "section": "exchange", "availability": "available"},
+            {"id": "test-25", "requestId": "26", "title": "Barcelona only", "section": "exchange", "availability": "available", "city": "barcelona"},
+        ]
+        self.page.route("**/data/books.js*", lambda route: route.fulfill(
+            content_type="application/javascript", body="window.BIBLIO_BOOKS = " + json.dumps(books) + ";"))
+        self.page.goto(self.base + "/?city=valencia")
+        self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS.map(book => book.id)"), ["test-24"])
+        self.select_city("barcelona")
+        self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS.map(book => book.id)"), ["test-25"])
+        expect(self.page.locator("#totalCount")).to_have_text("1")
+        self.page.goto(self.base + "/book.html?id=test-25")
+        expect(self.page.locator(".city-picker summary")).to_contain_text("Барселона")
+        self.assertEqual(self.page.evaluate("document.documentElement.dataset.biblioCity"), "barcelona")
 
     def test_explicit_query_and_book_links(self):
         self.page.goto(self.base + "/?city=barcelona")
