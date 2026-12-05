@@ -95,12 +95,13 @@ def write_city_pages(root, books=()):
             source = re.sub(r'^[ \t]*<a\b[^>]*\bdata-i18n="catalog.nav.donate"[^>]*>.*?</a>\s*\n', '', source, flags=re.MULTILINE)
             source = re.sub(r'<title>.*?</title>', '<title data-i18n="catalog.pageTitle">' + html.escape(translations["ru"]["catalog.pageTitle"]) + '</title>', source, count=1)
             source = re.sub(r'(<meta name="description" content=")[^"]+', lambda m: m[1] + html.escape(translations["ru"]["catalog.description"], quote=True), source, count=1)
-            # Keep the same blocks, but do not invent Barcelona contacts or order routes.
-            source = re.sub(r'<div class="instagram-row">.*?</div>', '<div class="instagram-row"><span class="instagram-link" data-i18n="city.contactsPending">' + html.escape(translations["ru"]["city.contactsPending"]) + '</span></div>', source, count=1, flags=re.DOTALL)
+            # Share the project social contacts; keep local order routes pending.
             def pending_link(match):
                 attrs = match[1]
                 class_match = re.search(r'class="([^"]+)"', attrs)
                 classes = class_match[1] if class_match else ""
+                if "telegram-link" in classes.split():
+                    return match[0]
                 return f'<span class="{classes}" aria-disabled="true" data-i18n="city.comingSoon">{html.escape(translations["ru"]["city.comingSoon"])}</span>'
             source = re.sub(r'<a\b([^>]*href="https://t\.me/[^>]+)>.*?</a>', pending_link, source, flags=re.DOTALL)
             source = source.replace('id="empty" data-i18n="catalog.empty"', 'id="empty" data-i18n="city.noBooks"')
