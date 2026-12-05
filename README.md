@@ -5,6 +5,8 @@ Static catalog prototype for VLC Biblio.
 ## Interface languages
 
 Choose RU, ES or EN in the language selector. The choice is saved in this browser;
+on first visit the first supported browser/system language is used (RU/ES/EN,
+English fallback). An explicit URL language overrides the saved preference.
 `?lang=en` opens an explicit English version and also works without local storage.
 City switching and internal navigation preserve the language independently of city.
 English covers navigation, book actions, basket/favourites, categories, events,
@@ -31,8 +33,11 @@ Checks: `python -X utf8 -m unittest test_cities test_english_dictionary test_gen
 - The city selector remembers the choice in this browser. The common home URL
   follows that preference; direct Valencia book/event links remain direct links.
   `?city=valencia` and `?city=barcelona` explicitly select a city on the home URL.
-- Geolocation runs only after clicking the detection button. It suggests the
-  nearest supported city within 80 km; the reader follows the suggestion manually.
+- On first entry at the common home URL without a saved or explicit city,
+  geolocation requests browser permission and suggests the nearest supported city
+  within 80 km. The reader confirms by following the suggestion or chooses manually.
+  The default city is not saved until selected. Failed/unconfirmed automatic
+  detection is not repeated in the same tab session; the detection button can retry.
   Coordinates are neither stored nor sent to an external geolocation service.
 - City selection and RU/ES/EN language selection are independent. Barcelona's lists
   use a separate path-scoped shelf key; existing Valencia lists are preserved.

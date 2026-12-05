@@ -4,12 +4,15 @@
 
   const storageKey = "vlc-biblio:language";
   const supported = new Set(["ru", "es", "en"]);
-  let locale = "ru";
+  let locale = (navigator.languages?.length ? navigator.languages : [navigator.language])
+    .map(value => String(value || "").toLowerCase().split(/[-_]/)[0])
+    .find(value => supported.has(value)) || "en";
   try {
     const saved = localStorage.getItem(storageKey);
     if (supported.has(saved)) locale = saved;
+    else localStorage.setItem(storageKey, locale);
   } catch {
-    // Russian remains the default when browser storage is unavailable.
+    // Browser language still works when storage is unavailable.
   }
   const requestedLocale = new URLSearchParams(location.search).get("lang");
   if (supported.has(requestedLocale)) {

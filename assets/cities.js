@@ -12,7 +12,10 @@
   if (!["ru", "es", "en"].includes(initialLanguage)) {
     try { initialLanguage = localStorage.getItem("vlc-biblio:language"); } catch { /* Default below. */ }
   }
-  document.documentElement.dataset.cityLocale = ["ru", "es", "en"].includes(initialLanguage) ? initialLanguage : "ru";
+  const browserLanguage = (navigator.languages?.length ? navigator.languages : [navigator.language])
+    .map(value => String(value || "").toLowerCase().split(/[-_]/)[0])
+    .find(value => ["ru", "es", "en"].includes(value)) || "en";
+  document.documentElement.dataset.cityLocale = ["ru", "es", "en"].includes(initialLanguage) ? initialLanguage : browserLanguage;
   const explicit = query.get("city");
   const isHome = location.pathname === root.pathname || location.pathname === new URL("index.html", root).pathname;
   let saved;
@@ -38,7 +41,6 @@
 
   function init() {
     current = document.documentElement.dataset.biblioCity || current;
-    remember(current);
     const locale = window.BiblioI18n?.locale || document.documentElement.dataset.cityLocale;
     const es = locale === "es";
     const en = locale === "en";
@@ -96,7 +98,8 @@
       }
     });
     const manual = text("Выберите город вручную.", "Elige la ciudad manualmente.", "Choose a city manually.");
-    locate.addEventListener("click", () => {
+    const detectCity = () => {
+      if (locate.disabled) return;
       if (!navigator.geolocation) { status.textContent = manual; return; }
       locate.disabled = true;
       status.replaceChildren(document.createTextNode(text("Определяем местоположение…", "Detectando ubicación…", "Detecting your location…")));
@@ -120,7 +123,18 @@
         locate.disabled = false;
         status.textContent = text("Местоположение недоступно. ", "Ubicación no disponible. ", "Location is unavailable. ") + manual;
       }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
-    });
+    };
+    locate.addEventListener("click", detectCity);
+    // Ask only on the common first-entry URL. Direct links and saved choices win.
+    // A failed or unconfirmed attempt must not silently save the default city.
+    if (isHome && !query.has("book") && !valid(saved) && !valid(explicit)) {
+      let attempted = false;
+      try {
+        attempted = sessionStorage.getItem(storageKey + ":location-attempted") === "1";
+        sessionStorage.setItem(storageKey + ":location-attempted", "1");
+      } catch { /* Detection still works when storage is unavailable. */ }
+      if (!attempted) detectCity();
+    }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });
   else init();
