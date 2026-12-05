@@ -9,13 +9,13 @@
   const query = new URLSearchParams(location.search);
   // This script runs in <head>, before the browser can paint the static selector.
   let initialLanguage = query.get("lang");
-  if (!["ru", "es", "en"].includes(initialLanguage)) {
+  if (!["ru", "es", "en", "uk"].includes(initialLanguage)) {
     try { initialLanguage = localStorage.getItem("vlc-biblio:language"); } catch { /* Default below. */ }
   }
   const browserLanguage = (navigator.languages?.length ? navigator.languages : [navigator.language])
     .map(value => String(value || "").toLowerCase().split(/[-_]/)[0])
-    .find(value => ["ru", "es", "en"].includes(value)) || "en";
-  document.documentElement.dataset.cityLocale = ["ru", "es", "en"].includes(initialLanguage) ? initialLanguage : browserLanguage;
+    .find(value => ["ru", "es", "en", "uk"].includes(value)) || "en";
+  document.documentElement.dataset.cityLocale = ["ru", "es", "en", "uk"].includes(initialLanguage) ? initialLanguage : browserLanguage;
   const explicit = query.get("city");
   const isHome = location.pathname === root.pathname || location.pathname === new URL("index.html", root).pathname;
   let saved;
@@ -25,7 +25,7 @@
   }
   function cityUrl(city) {
     const url = new URL(city === "barcelona" ? "barcelona/" : "?city=valencia", root);
-    if (["ru", "es", "en"].includes(query.get("lang"))) url.searchParams.set("lang", query.get("lang"));
+    if (["ru", "es", "en", "uk"].includes(query.get("lang"))) url.searchParams.set("lang", query.get("lang"));
     return url;
   }
   if (isHome && !query.has("book")) {
@@ -44,17 +44,17 @@
     const locale = window.BiblioI18n?.locale || document.documentElement.dataset.cityLocale;
     const es = locale === "es";
     const en = locale === "en";
-    const text = (ru, spanish, english) => en ? english : es ? spanish : ru;
-    const names = { valencia: text("Валенсия", "València", "Valencia"), barcelona: text("Барселона", "Barcelona", "Barcelona") };
+    const text = (ru, spanish, english, ukrainian) => locale === "uk" ? ukrainian : en ? english : es ? spanish : ru;
+    const names = { valencia: text("Валенсия", "València", "Valencia", "Валенсія"), barcelona: text("Барселона", "Barcelona", "Barcelona", "Барселона") };
     const bar = document.querySelector("[data-city-selector]") || document.createElement("nav");
     bar.replaceChildren();
     bar.className = "city-bar";
-    bar.setAttribute("aria-label", text("Выбор города", "Elegir ciudad", "Choose city"));
+    bar.setAttribute("aria-label", text("Выбор города", "Elegir ciudad", "Choose city", "Вибір міста"));
     const picker = document.createElement("details");
     picker.className = "city-picker";
     picker.open = isHome && !valid(saved) && !valid(explicit) && !query.has("book");
     const summary = document.createElement("summary");
-    summary.setAttribute("aria-label", text(`Город: ${names[current]}. Изменить город`, `Ciudad: ${names[current]}. Cambiar ciudad`, `City: ${names[current]}. Change city`));
+    summary.setAttribute("aria-label", text(`Город: ${names[current]}. Изменить город`, `Ciudad: ${names[current]}. Cambiar ciudad`, `City: ${names[current]}. Change city`, `Місто: ${names[current]}. Змінити місто`));
     const pin = document.createElement("span");
     pin.textContent = "📍";
     pin.setAttribute("aria-hidden", "true");
@@ -68,7 +68,7 @@
     picker.append(summary, options);
     bar.append(picker);
     const label = document.createElement("span");
-    label.textContent = text("Ваш город", "Tu ciudad", "Your city");
+    label.textContent = text("Ваш город", "Tu ciudad", "Your city", "Ваше місто");
     options.append(label);
     for (const city of ["valencia", "barcelona"]) {
       const link = document.createElement("a");
@@ -81,7 +81,7 @@
     }
     const locate = document.createElement("button");
     locate.type = "button";
-    locate.textContent = text("Определить мой город", "Detectar mi ciudad", "Detect my city");
+    locate.textContent = text("Определить мой город", "Detectar mi ciudad", "Detect my city", "Визначити моє місто");
     const status = document.createElement("span");
     status.className = "city-status";
     status.setAttribute("role", "status");
@@ -97,12 +97,12 @@
         summary.focus();
       }
     });
-    const manual = text("Выберите город вручную.", "Elige la ciudad manualmente.", "Choose a city manually.");
+    const manual = text("Выберите город вручную.", "Elige la ciudad manualmente.", "Choose a city manually.", "Виберіть місто вручну.");
     const detectCity = () => {
       if (locate.disabled) return;
       if (!navigator.geolocation) { status.textContent = manual; return; }
       locate.disabled = true;
-      status.replaceChildren(document.createTextNode(text("Определяем местоположение…", "Detectando ubicación…", "Detecting your location…")));
+      status.replaceChildren(document.createTextNode(text("Определяем местоположение…", "Detectando ubicación…", "Detecting your location…", "Визначаємо місцеперебування…")));
       navigator.geolocation.getCurrentPosition(position => {
         locate.disabled = false;
         const { latitude, longitude } = position.coords;
@@ -116,12 +116,12 @@
         if (km > 80) { status.textContent = manual; return; }
         const suggestion = document.createElement("a");
         suggestion.href = cityUrl(city).href;
-        suggestion.textContent = text(`Рядом ${names[city]} — открыть каталог →`, `Cerca de ${names[city]} — abrir catálogo →`, `Near ${names[city]} — open catalogue →`);
+        suggestion.textContent = text(`Рядом ${names[city]} — открыть каталог →`, `Cerca de ${names[city]} — abrir catálogo →`, `Near ${names[city]} — open catalogue →`, `Поруч ${names[city]} — відкрити каталог →`);
         suggestion.addEventListener("click", () => remember(city));
         status.replaceChildren(suggestion);
       }, () => {
         locate.disabled = false;
-        status.textContent = text("Местоположение недоступно. ", "Ubicación no disponible. ", "Location is unavailable. ") + manual;
+        status.textContent = text("Местоположение недоступно. ", "Ubicación no disponible. ", "Location is unavailable. ", "Місцеперебування недоступне. ") + manual;
       }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
     };
     locate.addEventListener("click", detectCity);

@@ -19,4 +19,5 @@ select.language-toggle { width:auto; min-width:66px; flex-shrink:0; padding:7px;
 html:not([data-city-locale]) .city-bar [data-city-locale="ru"],
 html[data-city-locale="ru"] .city-bar [data-city-locale="ru"],
 html[data-city-locale="es"] .city-bar [data-city-locale="es"],
+html[data-city-locale="uk"] .city-bar [data-city-locale="uk"],
 html[data-city-locale="en"] .city-bar [data-city-locale="en"] { display:inline; }

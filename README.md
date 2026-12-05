@@ -4,12 +4,12 @@ Static catalog prototype for VLC Biblio.
 
 ## Interface languages
 
-Choose RU, ES or EN in the language selector. The choice is saved in this browser;
-on first visit the first supported browser/system language is used (RU/ES/EN,
+Choose RU, ES, EN or UK in the language selector. The choice is saved in this browser;
+on first visit the first supported browser/system language is used (RU/ES/EN/UK,
 English fallback). An explicit URL language overrides the saved preference.
-`?lang=en` opens an explicit English version and also works without local storage.
+`?lang=en` opens an explicit English version; `?lang=uk` opens Ukrainian and also works without local storage.
 City switching and internal navigation preserve the language independently of city.
-English covers navigation, book actions, basket/favourites, categories, events,
+English and Ukrainian cover navigation, book actions, basket/favourites, categories, events,
 privacy and legal information. Book titles, authors and descriptions retain their
 original data. Translation keys are in `assets/i18n.js`; category labels are in
 `assets/local-categories.js`. No external translation service is used.
@@ -23,7 +23,7 @@ Checks: `python -X utf8 -m unittest test_cities test_english_dictionary test_gen
 - `/barcelona/` and its event, archive, selection and information pages are generated
   from the same root HTML templates by `generate_catalog_site.py`. Styles, layout
   and catalogue controls are shared. Its empty payload is `data/cities/barcelona.js`;
-  local RU/ES/EN text is in `data/cities/barcelona-content.json` (the corresponding
+  local RU/ES/EN/UK text is in `data/cities/barcelona-content.json` (the corresponding
   JS file is generated). Unknown contacts and order routes stay unavailable.
   Add reviewed local books and explicit local ordering routes before publication.
 - City labels are present as ASCII HTML entities in the initial document. The head
@@ -39,7 +39,7 @@ Checks: `python -X utf8 -m unittest test_cities test_english_dictionary test_gen
   The default city is not saved until selected. Failed/unconfirmed automatic
   detection is not repeated in the same tab session; the detection button can retry.
   Coordinates are neither stored nor sent to an external geolocation service.
-- City selection and RU/ES/EN language selection are independent. Barcelona's lists
+- City selection and RU/ES/EN/UK language selection are independent. Barcelona's lists
   use a separate path-scoped shelf key; existing Valencia lists are preserved.
 - Browser checks: `python -X utf8 -m unittest test_cities -v`.
 

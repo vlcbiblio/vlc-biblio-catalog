@@ -20,22 +20,22 @@ CITY_TEMPLATES = ("index.html", "events.html", "events-archive.html", "new-year.
 
 def city_navigation(city="valencia"):
     """Readable static labels, with the selected language visible before first paint."""
-    def labels(ru, es, en):
+    def labels(ru, es, en, uk):
         return "".join(
             f'<span data-city-locale="{locale}">{html.escape(label).encode("ascii", "xmlcharrefreplace").decode("ascii")}</span>'
-            for locale, label in (("ru", ru), ("es", es), ("en", en))
+            for locale, label in (("ru", ru), ("es", es), ("en", en), ("uk", uk))
         )
     current = lambda name: ' aria-current="location"' if city == name else ""
-    selected = labels("Барселона", "Barcelona", "Barcelona") if city == "barcelona" else labels("Валенсия", "València", "Valencia")
+    selected = labels("Барселона", "Barcelona", "Barcelona", "Барселона") if city == "barcelona" else labels("Валенсия", "València", "Valencia", "Валенсія")
     return (
         '<nav class="city-bar" data-city-selector aria-label="City">'
         '<details class="city-picker"><summary><span aria-hidden="true">📍</span>'
         f'{selected}<span class="city-chevron" aria-hidden="true">▾</span></summary>'
         '<div class="city-options">'
-        f'<span>{labels("Ваш город", "Tu ciudad", "Your city")}</span>'
-        f'<a href="./?city=valencia" data-city="valencia"{current("valencia")}>{labels("Валенсия", "València", "Valencia")}</a>'
-        f'<a href="./barcelona/" data-city="barcelona"{current("barcelona")}>{labels("Барселона", "Barcelona", "Barcelona")}</a>'
-        f'<button type="button">{labels("Определить мой город", "Detectar mi ciudad", "Detect my city")}</button>'
+        f'<span>{labels("Ваш город", "Tu ciudad", "Your city", "Ваше місто")}</span>'
+        f'<a href="./?city=valencia" data-city="valencia"{current("valencia")}>{labels("Валенсия", "València", "Valencia", "Валенсія")}</a>'
+        f'<a href="./barcelona/" data-city="barcelona"{current("barcelona")}>{labels("Барселона", "Barcelona", "Barcelona", "Барселона")}</a>'
+        f'<button type="button">{labels("Определить мой город", "Detectar mi ciudad", "Detect my city", "Визначити моє місто")}</button>'
         '<span class="city-status" role="status"></span></div></details></nav>'
     )
 
@@ -74,7 +74,7 @@ def write_city_pages(root, books=()):
                                 '<meta name="viewport" content="width=device-width, initial-scale=1" />\n    <base href="../" />', 1)
         source = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation("barcelona"), source, flags=re.DOTALL)
         source = re.sub(r'<script type="application/ld\+json">.*?</script>', '', source, flags=re.DOTALL)
-        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=shared-city-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
+        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=uk-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
         # Links and back links stay in the selected city; common assets use <base>.
         for page in CITY_TEMPLATES:
             source = source.replace(f'href="./{page}"', f'href="./barcelona/{page}"')

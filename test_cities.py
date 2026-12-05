@@ -43,6 +43,60 @@ class CityTests(unittest.TestCase):
         if not picker.evaluate("node => node.open"):
             picker.locator("summary").click()
 
+    def test_ukrainian_browser_detection_and_saved_selection(self):
+        self.context.add_init_script("Object.defineProperty(navigator, 'languages', {value: ['uk-UA', 'en-US']})")
+        self.page.goto(self.base + "/?city=valencia")
+        expect(self.page.locator("html")).to_have_attribute("lang", "uk")
+        expect(self.page.locator(".city-picker summary")).to_contain_text("Валенсія")
+        expect(self.page.get_by_label("Мова інтерфейсу")).to_have_value("uk")
+        self.page.locator("[data-language-select]").select_option("en")
+        self.page.goto(self.base + "/?city=valencia")
+        expect(self.page.locator("html")).to_have_attribute("lang", "en")
+        self.page.locator("[data-language-select]").select_option("uk")
+        self.page.goto(self.base + "/?city=valencia")
+        expect(self.page.locator("html")).to_have_attribute("lang", "uk")
+
+    def test_ukrainian_book_basket_and_city_navigation_without_storage(self):
+        self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
+        self.page.goto(self.base + "/?city=valencia&lang=uk")
+        expect(self.page.locator("#catalog-title")).to_have_text("VLC Biblio — книги російською у Валенсії")
+        expect(self.page.locator("#ageFilter option").first).to_have_text("Будь-який вік")
+        expect(self.page.locator("#genreFilter option").first).to_have_text("Усі жанри й теми")
+        self.page.locator("#search").fill("Shelf volume 024")
+        expect(self.page.locator("#grid .book-link")).to_have_count(1)
+        self.page.locator("#grid .book-link").click()
+        expect(self.page.locator("html")).to_have_attribute("lang", "uk")
+        expect(self.page.locator("#content")).to_contain_text("Приватна бібліотека")
+        self.page.locator('#content [data-shelf-toggle="cart"][data-shelf-id="test-24"]').click()
+        self.page.locator('[data-shelf-toolbar] [data-shelf-open="cart"]').click()
+        expect(self.page.locator(".shelf-dialog")).to_contain_text("Запросити книгу")
+        expect(self.page.locator(".shelf-dialog")).to_contain_text("Браузер не дозволяє збереження")
+        self.page.locator("[data-shelf-close]").click()
+        self.page.locator("a.back").click()
+        expect(self.page.locator("html")).to_have_attribute("lang", "uk")
+        self.select_city("barcelona")
+        expect(self.page.locator("h1")).to_contain_text("книги російською в Барселоні")
+        expect(self.page.locator("#empty")).to_contain_text("У каталозі поки немає книг")
+        self.page.goto(self.base + "/valencia/?lang=uk")
+        expect(self.page.locator("#catalog-title")).to_contain_text("у Валенсії")
+        expect(self.page.locator("html")).to_have_attribute("lang", "uk")
+
+    def test_ukrainian_information_pages_and_mobile_layout(self):
+        for path, heading in [("events.html", "Зустрічі"), ("events-archive.html", "Архів заходів"),
+                              ("privacy.html", "Конфіденційність"), ("legal.html", "Правова інформація"),
+                              ("new-year.html", "Добірка книг до Нового року"), ("barcelona/", "книги російською в Барселоні"),
+                              ("barcelona/events.html", "Зустрічі"), ("barcelona/new-year.html", "Добірка книг до Нового року")]:
+            self.page.goto(self.base + "/" + path + "?lang=uk")
+            expect(self.page.locator("html")).to_have_attribute("lang", "uk")
+            expect(self.page.locator("h1")).to_contain_text(heading)
+            for width in [390, 1280]:
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"), path)
+        self.page.goto(self.base + "/?city=valencia&lang=uk")
+        for width in [390, 1280]:
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.page.screenshot(path=str(Path.home() / f"biblio-uk-{width}.png"), full_page=True)
+
     def select_city(self, city):
         self.open_city_picker()
         self.page.locator(f'[data-city="{city}"]').click()
