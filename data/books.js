@@ -20,7 +20,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "",
     "wildberriesUrl": "",
     "addedAt": "2026-12-05T09:45:48",
-    "updatedAt": "2026-12-05T11:06:48",
+    "updatedAt": "2026-12-05T11:13:41",
     "authorKey": "борис леонидович пастернак"
   },
   {
@@ -44,7 +44,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "",
     "wildberriesUrl": "",
     "addedAt": "2026-12-05T09:44:49",
-    "updatedAt": "2026-12-05T11:06:48",
+    "updatedAt": "2026-12-05T11:13:41",
     "authorKey": "наталья ремиш"
   },
   {
@@ -68,7 +68,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "",
     "wildberriesUrl": "",
     "addedAt": "2026-12-05T09:28:39",
-    "updatedAt": "2026-12-05T11:06:48"
+    "updatedAt": "2026-12-05T11:13:41"
   },
   {
     "city": "barcelona",
