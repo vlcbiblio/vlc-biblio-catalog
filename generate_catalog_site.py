@@ -217,7 +217,17 @@ def is_toma_source(book):
             and re.fullmatch(r"/[0-9a-f]{32}", source.path) is not None)
 
 
+def presentation_book(book):
+    """Hide the retired Pilar collection without rewriting its source assignment."""
+    pilar = book.get("section") == "library" and (
+        compact(book.get("catalogStatus")).casefold() == "pilar faus"
+        or compact(book.get("libraryKey")).casefold() == "library:pilar faus"
+    )
+    return dict(book, section="exchange", libraryKey="") if pilar else book
+
+
 def static_book_markup(book):
+    book = presentation_book(book)
     esc = lambda value: html.escape(compact(value), quote=True)
     title = esc(book.get("title") or "Без названия")
     author = esc(book.get("author") or "Автор не указан")
@@ -245,6 +255,8 @@ def static_book_markup(book):
     if private and book.get("city") == "barcelona":
         status = "🏠 Частная библиотека в Барселоне"
         note = "Книга в частной коллекции в Барселоне. Вы можете запросить книгу на время через Telegram-бота VLC Biblio."
+    if private and book.get("availability") not in {"available", "reserved"}:
+        note = "Книга в частной коллекции."
     if is_toma_source(book):
         note = ('Книга в коллекции частной библиотеки '
                 '<a href="https://www.instagram.com/toma_lib_valencia/" target="_blank" rel="noreferrer">ТОМА</a>. '
@@ -435,6 +447,7 @@ def write_site(root: Path, books):
     records = load_records(root)
     refresh_payload(root, books, records)
     books = apply_categories(books, records)
+    books = [presentation_book(book) for book in books]
     template = (root / "book.html").read_text(encoding="utf-8")
     output_dir = root / "books"
     output_dir.mkdir(parents=True, exist_ok=True)

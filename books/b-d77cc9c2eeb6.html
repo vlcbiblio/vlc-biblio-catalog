@@ -503,11 +503,11 @@
       <article class="book">
         <div class="cover"><img src="./assets/covers/optimized/f0a22035c4999a76ec75-444.webp" alt="Обложка книги: Азбука в загадках" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" /></div>
         <div class="body">
-          <div class="badges"><span class="badge library">📚 Библиотека Pilar Faus (Валенсия)</span></div>
+          <div class="badges"><span class="badge exchange">🏠 Частная библиотека в Валенсии</span></div>
           <h1>Азбука в загадках</h1>
           <p class="author">Степанов, Владимир Александрович</p>
           <p class="annotation">Небольшая книга Владимира Степанова из серии «Книжка-малышка» знакомит детей с буквами через загадки о животных. В сборник также включены стихи о цифрах. Красочные иллюстрации, твёрдый переплёт, 48 страниц.</p>
-          <div class="collection-note"><span>Книга в фонде государственной библиотеки Валенсии Pilar Faus.</span></div>
+          <div class="collection-note"><span>Книга в частной коллекции.</span></div>
           <div class="local-categories"><dl><div class="local-category-detail"><dt>Edad de lectura</dt><dd>4–6 лет</dd></div><div class="local-category-detail"><dt>Género y tema</dt><dd>Языки и учебные пособия · Поэзия</dd></div></dl></div>
           <dl class="details"><dt>ISBN</dt><dd>978-5-506-01049-4</dd><dt>Год выпуска</dt><dd>2016</dd><dt>Издательство</dt><dd>Умка</dd></dl>
           <div class="actions"></div>
@@ -521,10 +521,10 @@
     </main>
 
     <script src="./data/books.js?v=20261128163323"></script>
-    <script src="./assets/city-books.js?v=city-books-20261205-1"></script>
+    <script src="./assets/city-books.js?v=private-collections-20261205-2"></script>
     <script src="./data/book-categories.js?v=f3417273b856"></script>
     <script src="./assets/category-overlay.js?v=categories-public-20261115-1"></script>
-    <script src="./assets/i18n.js?v=private-libraries-20261205-1"></script>
+    <script src="./assets/i18n.js?v=private-collections-20261205-2"></script>
     <script src="./assets/analytics.js?v=analytics-1"></script>
     <script src="./assets/category-logic.js?v=categories-public-20261115-1"></script>
     <script src="./assets/local-categories.js?v=uk-20261205-1"></script>
@@ -563,7 +563,7 @@
       }
 
       function relatedLibraryKey(book) {
-        if (normalizeText(book.catalogStatus) === "pilar faus") return "library:pilar faus";
+        if (book.section === "library" && normalizeText(book.catalogStatus) === "pilar faus") return "library:pilar faus";
         if (book.libraryKey) return normalizeText(book.libraryKey);
         return "";
       }
@@ -659,7 +659,9 @@
         } else if (book.section === "exchange" && book.availability === "unavailable") {
           note = t("book.note.unavailable", "El libro no se puede solicitar por el momento.");
         } else if (book.section === "exchange") {
-          note = t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.");
+          note = book.availability === "available"
+            ? t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.")
+            : t("book.note.privateOnly", "El libro pertenece a una colección particular.");
         } else if (book.availability === "planned") {
           note = t("book.note.planned", "El libro se está preparando para su entrega a la biblioteca Pilar Faus.");
         } else if (book.availability === "transferred" || book.availability === "given") {

@@ -1121,7 +1121,7 @@
         <div class="catalog-summary">
           <div class="stats" aria-label="Статистика каталога" data-i18n-aria-label="catalog.stats.label">
             <div class="stat"><strong id="totalCount">1137</strong><span data-i18n="catalog.stats.total">всего</span></div>
-            <div class="stat"><strong id="exchangeCount">1117</strong><span data-i18n="catalog.stats.private">частные</span></div>
+            <div class="stat"><strong id="exchangeCount">1137</strong><span data-i18n="catalog.stats.private">частные</span></div>
           </div>
           <div data-shelf-toolbar></div>
         </div>
@@ -1264,10 +1264,10 @@
     </section>
 
     <script src="./data/books.js?v=20261128163323"></script>
-    <script src="./assets/city-books.js?v=city-books-20261205-1"></script>
+    <script src="./assets/city-books.js?v=private-collections-20261205-2"></script>
     <script src="./data/book-categories.js?v=f3417273b856"></script>
     <script src="./assets/category-overlay.js?v=categories-public-20261115-1"></script>
-    <script src="./assets/i18n.js?v=private-libraries-20261205-1"></script>
+    <script src="./assets/i18n.js?v=private-collections-20261205-2"></script>
     <script src="./assets/analytics.js?v=analytics-1"></script>
     <script src="./assets/category-logic.js?v=categories-public-20261115-1"></script>
     <script src="./assets/local-categories.js?v=uk-20261205-1"></script>
@@ -1452,7 +1452,9 @@
           return t("book.note.reserved", "El libro está reservado. Apúntate a la lista de espera para recibir un aviso cuando llegue tu turno.");
         }
         if (book.section === "exchange") {
-          return t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.");
+          return book.availability === "available"
+            ? t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.")
+            : t("book.note.privateOnly", "El libro pertenece a una colección particular.");
         }
         if (book.availability === "planned") return t("book.note.planned", "El libro se está preparando para su entrega a la biblioteca Pilar Faus.");
         if (book.availability === "transferred" || book.availability === "given") return t("book.note.transferred", "El libro ha sido entregado a la biblioteca Pilar Faus.");

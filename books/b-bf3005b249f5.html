@@ -526,10 +526,10 @@
     </main>
 
     <script src="./data/books.js?v=20261128163323"></script>
-    <script src="./assets/city-books.js?v=city-books-20261205-1"></script>
+    <script src="./assets/city-books.js?v=private-collections-20261205-2"></script>
     <script src="./data/book-categories.js?v=f3417273b856"></script>
     <script src="./assets/category-overlay.js?v=categories-public-20261115-1"></script>
-    <script src="./assets/i18n.js?v=private-libraries-20261205-1"></script>
+    <script src="./assets/i18n.js?v=private-collections-20261205-2"></script>
     <script src="./assets/analytics.js?v=analytics-1"></script>
     <script src="./assets/category-logic.js?v=categories-public-20261115-1"></script>
     <script src="./assets/local-categories.js?v=uk-20261205-1"></script>
@@ -568,7 +568,7 @@
       }
 
       function relatedLibraryKey(book) {
-        if (normalizeText(book.catalogStatus) === "pilar faus") return "library:pilar faus";
+        if (book.section === "library" && normalizeText(book.catalogStatus) === "pilar faus") return "library:pilar faus";
         if (book.libraryKey) return normalizeText(book.libraryKey);
         return "";
       }
@@ -664,7 +664,9 @@
         } else if (book.section === "exchange" && book.availability === "unavailable") {
           note = t("book.note.unavailable", "El libro no se puede solicitar por el momento.");
         } else if (book.section === "exchange") {
-          note = t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.");
+          note = book.availability === "available"
+            ? t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.")
+            : t("book.note.privateOnly", "El libro pertenece a una colección particular.");
         } else if (book.availability === "planned") {
           note = t("book.note.planned", "El libro se está preparando para su entrega a la biblioteca Pilar Faus.");
         } else if (book.availability === "transferred" || book.availability === "given") {

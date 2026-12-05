@@ -9,6 +9,25 @@ import generate_catalog_site as generate
 
 
 class StaticSiteGenerationTests(unittest.TestCase):
+    def test_pilar_assignment_is_preserved_but_static_content_is_private(self):
+        for availability in ("available", "transferred", "accepted", "planned"):
+            book = {"id": "legacy", "section": "library", "catalogStatus": "Pilar Faus",
+                    "libraryKey": "library:pilar faus", "sourceKind": "library",
+                    "requestId": "1148", "availability": availability}
+            original = dict(book)
+            display = generate.presentation_book(book)
+            self.assertEqual(display["section"], "exchange")
+            self.assertEqual(display["availability"], availability)
+            self.assertEqual(display["catalogStatus"], "Pilar Faus")
+            self.assertEqual(display["libraryKey"], "")
+            markup = generate.static_book_markup(book)
+            self.assertIn("Частная библиотека", markup)
+            self.assertNotIn("Pilar Faus", markup)
+            self.assertEqual("start=book_1148" in markup, availability == "available")
+            if availability != "available":
+                self.assertNotIn("Вы можете запросить", markup)
+            self.assertEqual(book, original)
+
     def test_toma_note_is_limited_to_new_notion_source(self):
         source = {'section': 'exchange', 'orderBot': 'toma_lib_valencia_bot',
                   'sourceUrl': 'https://funny-cannon-067.notion.site/' + 'a' * 32}

@@ -193,6 +193,14 @@ sibling Telegram repository: `../1.Telegram/_bot/PROCESSING_QUALITY.md` and
 `../1.Telegram/_bot/REVIEW_WORKFLOW.md`. Keep runtime submissions and private review
 reports out of this public catalog repository.
 
+Pilar Faus assignments remain in the source database and `data/books.js`
+(`section`, `catalogStatus`, `libraryKey`, `sourceKind` and availability).
+The public presentation currently treats these records as private collections:
+`assets/city-books.js` projects browser copies and `presentation_book` in
+`generate_catalog_site.py` projects generated pages. Neither rewrites the registry
+or promotes transferred books to available. Restore the collection through these
+presentation rules if needed, rather than reconstructing the original assignments.
+
 ## Cover handling
 
 The catalog uses local WebP copies of the existing public cover images, with variants

@@ -11,6 +11,39 @@ from test_catalog_navigation import CatalogHandler
 
 
 class CityTests(unittest.TestCase):
+    def test_pilar_books_display_as_private_without_losing_assignment(self):
+        books = [
+            {"id": "test-24", "requestId": "25", "title": "Legacy available", "author": "Same author", "section": "library",
+             "catalogStatus": "Pilar Faus", "libraryKey": "library:pilar faus", "availability": "available"},
+            {"id": "test-25", "requestId": "26", "title": "Legacy transferred", "author": "Same author", "section": "library",
+             "catalogStatus": "Pilar Faus", "libraryKey": "library:pilar faus", "availability": "transferred"},
+        ]
+        self.page.route("**/data/books.js*", lambda route: route.fulfill(
+            content_type="application/javascript", body="window.BIBLIO_BOOKS = " + json.dumps(books) + ";"))
+        self.page.goto(self.base + "/?city=valencia&lang=en")
+        expect(self.page.locator("#exchangeCount")).to_have_text("2")
+        expect(self.page.locator("#grid .badge.exchange")).to_have_count(2)
+        self.assertNotIn("Pilar Faus", self.page.locator("#grid").inner_text())
+        for language, label, note in (
+            ("ru", "Частная библиотека", "Книга в частной коллекции."),
+            ("es", "Biblioteca particular", "El libro pertenece a una colección particular."),
+            ("en", "Private library", "This book belongs to a private collection."),
+            ("uk", "Приватна бібліотека", "Книга в приватній колекції."),
+        ):
+            self.page.goto(self.base + "/books/test-25.html?lang=" + language)
+            expect(self.page.locator("#content .badge")).to_contain_text(label)
+            expect(self.page.locator("#content .collection-note")).to_have_text(note)
+            self.assertNotIn("Pilar Faus", self.page.locator("#content").inner_text())
+            self.assertEqual(self.page.locator('#content > .book a[href*="maps"], #content > .book [data-shelf-toggle="cart"]').count(), 0)
+            source = self.page.evaluate("window.BIBLIO_BOOKS.find(book => book.id === 'test-25')")
+            self.assertEqual(source["catalogStatus"], "Pilar Faus")
+            self.assertEqual(source["availability"], "transferred")
+            self.assertEqual(source["libraryKey"], "")
+            expect(self.page.locator('[data-related-tab="library"]')).to_be_disabled()
+        self.page.goto(self.base + "/book.html?id=test-24&lang=en")
+        expect(self.page.locator("#content .badge")).to_contain_text("Private library")
+        expect(self.page.locator('#content [data-shelf-toggle="cart"]')).to_be_visible()
+
     @classmethod
     def setUpClass(cls):
         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), partial(CatalogHandler, directory=str(Path(__file__).parent)))
@@ -170,7 +203,7 @@ class CityTests(unittest.TestCase):
         self.page.goto(self.base + "/")
         expect(self.page.locator("#totalCount")).to_have_text("96")
         self.select_city("barcelona")
-        expect(self.page.locator("h1")).to_contain_text("Барселоне")
+        expect(self.page.locator("h1")).to_contain_text("частные библиотеки Барселоны")
         expect(self.page.locator("#totalCount")).to_have_text("0")
         self.page.goto(self.base + "/")
         expect(self.page).to_have_url(self.base + "/barcelona/")

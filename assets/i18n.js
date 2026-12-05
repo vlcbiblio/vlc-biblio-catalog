@@ -200,6 +200,7 @@
     "book.note.reserved": "Книга зарезервирована. Встаньте в очередь, чтобы получить уведомление, когда подойдёт ваша очередь.",
     "book.note.unavailable": "Книга пока недоступна для запроса.",
     "book.note.private": "Книга в частной коллекции. Вы можете запросить книгу на время.",
+    "book.note.privateOnly": "Книга в частной коллекции.",
     "book.note.toma.before": "Книга в коллекции частной библиотеки ",
     "book.note.toma.name": "ТОМА",
     "book.note.toma.after": ". Выдача книг по подписке.",
@@ -368,6 +369,7 @@
   };
 
   const es = {
+    "book.note.privateOnly": "El libro pertenece a una colección particular.",
     "language.switch": "Cambiar el idioma a ruso",
     "catalog.h1": "VLC Biblio — bibliotecas particulares de València",
     "catalog.subtitle": "Libros de colecciones particulares cerca de ti. Encuentra tu próxima lectura, pide libros prestados y comparte los tuyos.",
@@ -653,6 +655,7 @@
     "book.note.reserved": "This book is reserved. Join the waiting list to be notified when it is your turn.",
     "book.note.unavailable": "This book is currently unavailable to request.",
     "book.note.private": "This book belongs to a private collection. You can ask to borrow it.",
+    "book.note.privateOnly": "This book belongs to a private collection.",
     "book.note.toma.before": "This book belongs to the private library ",
     "book.note.toma.name": "TOMA",
     "book.note.toma.after": ". Books are lent through a subscription.",
@@ -1001,6 +1004,7 @@
     "book.note.reserved": "Книгу зарезервовано. Станьте в чергу, щоб отримати сповіщення, коли настане ваша черга.",
     "book.note.unavailable": "Книга поки недоступна для запиту.",
     "book.note.private": "Книга в приватній колекції. Ви можете попросити її на певний час.",
+    "book.note.privateOnly": "Книга в приватній колекції.",
     "book.note.toma.before": "Книга в колекції приватної бібліотеки ",
     "book.note.toma.name": "ТОМА",
     "book.note.toma.after": ". Видача книг за передплатою.",

@@ -503,11 +503,11 @@
       <article class="book">
         <div class="cover"><img src="./assets/covers/optimized/814f87b449347ab07549-481.webp" alt="Обложка книги: Психология семьи. Хрестоматия" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" /></div>
         <div class="body">
-          <div class="badges"><span class="badge library">📚 Библиотека Pilar Faus (Валенсия)</span></div>
+          <div class="badges"><span class="badge exchange">🏠 Частная библиотека в Валенсии</span></div>
           <h1>Психология семьи. Хрестоматия</h1>
           <p class="author">Д. Я. Райгородский (редактор-составитель)</p>
           <p class="annotation">Хрестоматия рассматривает эволюцию и сущность брачно-семейных отношений, модели семьи, поло-ролевую дифференциацию и межличностные отношения. Учебное пособие предназначено для студентов психологических, социологических, экономических и журналистских специальностей.</p>
-          <div class="collection-note"><span>Книга в фонде государственной библиотеки Валенсии Pilar Faus.</span></div>
+          <div class="collection-note"><span>Книга в частной коллекции.</span></div>
           <div class="local-categories"><dl><div class="local-category-detail"><dt>Edad de lectura</dt><dd>Взрослые</dd></div><div class="local-category-detail"><dt>Género y tema</dt><dd>Психология · Учебная литература</dd></div></dl></div>
           <dl class="details"><dt>ISBN</dt><dd>5-94648-005-7</dd><dt>Год выпуска</dt><dd>2002</dd><dt>Издательство</dt><dd>БАХРАХ-М</dd></dl>
           <div class="actions"></div>
@@ -521,10 +521,10 @@
     </main>
 
     <script src="./data/books.js?v=20261128163323"></script>
-    <script src="./assets/city-books.js?v=city-books-20261205-1"></script>
+    <script src="./assets/city-books.js?v=private-collections-20261205-2"></script>
     <script src="./data/book-categories.js?v=f3417273b856"></script>
     <script src="./assets/category-overlay.js?v=categories-public-20261115-1"></script>
-    <script src="./assets/i18n.js?v=private-libraries-20261205-1"></script>
+    <script src="./assets/i18n.js?v=private-collections-20261205-2"></script>
     <script src="./assets/analytics.js?v=analytics-1"></script>
     <script src="./assets/category-logic.js?v=categories-public-20261115-1"></script>
     <script src="./assets/local-categories.js?v=uk-20261205-1"></script>
@@ -563,7 +563,7 @@
       }
 
       function relatedLibraryKey(book) {
-        if (normalizeText(book.catalogStatus) === "pilar faus") return "library:pilar faus";
+        if (book.section === "library" && normalizeText(book.catalogStatus) === "pilar faus") return "library:pilar faus";
         if (book.libraryKey) return normalizeText(book.libraryKey);
         return "";
       }
@@ -659,7 +659,9 @@
         } else if (book.section === "exchange" && book.availability === "unavailable") {
           note = t("book.note.unavailable", "El libro no se puede solicitar por el momento.");
         } else if (book.section === "exchange") {
-          note = t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.");
+          note = book.availability === "available"
+            ? t("book.note.private", "El libro pertenece a una colección particular. Puedes solicitarlo en préstamo.")
+            : t("book.note.privateOnly", "El libro pertenece a una colección particular.");
         } else if (book.availability === "planned") {
           note = t("book.note.planned", "El libro se está preparando para su entrega a la biblioteca Pilar Faus.");
         } else if (book.availability === "transferred" || book.availability === "given") {
