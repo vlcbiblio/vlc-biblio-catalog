@@ -74,7 +74,7 @@ def write_city_pages(root, books=()):
                                 '<meta name="viewport" content="width=device-width, initial-scale=1" />\n    <base href="../" />', 1)
         source = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation("barcelona"), source, flags=re.DOTALL)
         source = re.sub(r'<script type="application/ld\+json">.*?</script>', '', source, flags=re.DOTALL)
-        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=uk-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
+        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=private-libraries-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
         # Links and back links stay in the selected city; common assets use <base>.
         for page in CITY_TEMPLATES:
             source = source.replace(f'href="./{page}"', f'href="./barcelona/{page}"')
@@ -112,6 +112,15 @@ def write_city_pages(root, books=()):
             for attribute in ("og:description", "twitter:description"):
                 source = re.sub(r'(<meta (?:property|name)="' + attribute + r'" content=")[^"]+', lambda m: m[1] + html.escape(translations["ru"]["catalog.description"], quote=True), source)
             source = re.sub(r'(<meta property="og:site_name" content=")[^"]+', r'\1VLC Biblio', source)
+        # Localize all static metadata, including social previews, for the city.
+        def local_meta(match):
+            tag = match[0]
+            key = re.search(r'data-i18n-content="([^"]+)"', tag)[1]
+            value = translations["ru"].get(key)
+            if value is None:
+                return tag
+            return re.sub(r'content="[^"]*"', lambda _: 'content="' + html.escape(value, quote=True) + '"', tag, count=1)
+        source = re.sub(r'<meta\b[^>]*data-i18n-content="[^"]+"[^>]*>', local_meta, source)
         # Local text is correct even with JavaScript disabled or delayed.
         for key, value in translations["ru"].items():
             pattern = r'(<([\w-]+)\b[^>]*\bdata-i18n="' + re.escape(key) + r'"[^>]*>).*?(</\2>)'
@@ -159,7 +168,7 @@ def description_for(book):
     if annotation:
         combined = f"{prefix} {annotation}"
         return combined[:157].rstrip(" ,.;:") + ("…" if len(combined) > 157 else "")
-    return f"{title}{f' — {author}' if author else ''}. Книга на русском в Валенсии — взять почитать в каталоге VLC Biblio."
+    return f"{title}{f' — {author}' if author else ''}. Книга в каталоге VLC Biblio в Валенсии — узнать условия и взять почитать."
 
 
 def direct_action(book):
@@ -291,7 +300,7 @@ def render_book_page(template, book, *, indexable=True, embedded_books=None):
         "inLanguage": "ru",
         "isPartOf": {
             "@type": "WebSite",
-            "name": "VLC Biblio — Книги на русском в Валенсии",
+            "name": "VLC Biblio — частные библиотеки Валенсии",
             "url": SITE_URL,
         },
     }
@@ -314,7 +323,7 @@ def render_book_page(template, book, *, indexable=True, embedded_books=None):
             {
                 "@type": "ListItem",
                 "position": 1,
-                "name": "Книги на русском в Валенсии — VLC Biblio",
+                "name": "Частные библиотеки Валенсии — VLC Biblio",
                 "item": SITE_URL,
             },
             {

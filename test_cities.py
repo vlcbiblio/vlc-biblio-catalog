@@ -59,7 +59,7 @@ class CityTests(unittest.TestCase):
     def test_ukrainian_book_basket_and_city_navigation_without_storage(self):
         self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
         self.page.goto(self.base + "/?city=valencia&lang=uk")
-        expect(self.page.locator("#catalog-title")).to_have_text("VLC Biblio — книги російською у Валенсії")
+        expect(self.page.locator("#catalog-title")).to_have_text("VLC Biblio — приватні бібліотеки Валенсії")
         expect(self.page.locator("#ageFilter option").first).to_have_text("Будь-який вік")
         expect(self.page.locator("#genreFilter option").first).to_have_text("Усі жанри й теми")
         self.page.locator("#search").fill("Shelf volume 024")
@@ -75,16 +75,16 @@ class CityTests(unittest.TestCase):
         self.page.locator("a.back").click()
         expect(self.page.locator("html")).to_have_attribute("lang", "uk")
         self.select_city("barcelona")
-        expect(self.page.locator("h1")).to_contain_text("книги російською в Барселоні")
-        expect(self.page.locator("#empty")).to_contain_text("У каталозі поки немає книг")
+        expect(self.page.locator("h1")).to_contain_text("приватні бібліотеки Барселони")
+        expect(self.page.locator("#empty")).to_contain_text("Книг поки немає")
         self.page.goto(self.base + "/valencia/?lang=uk")
-        expect(self.page.locator("#catalog-title")).to_contain_text("у Валенсії")
+        expect(self.page.locator("#catalog-title")).to_contain_text("Валенсії")
         expect(self.page.locator("html")).to_have_attribute("lang", "uk")
 
     def test_ukrainian_information_pages_and_mobile_layout(self):
         for path, heading in [("events.html", "Зустрічі"), ("events-archive.html", "Архів заходів"),
                               ("privacy.html", "Конфіденційність"), ("legal.html", "Правова інформація"),
-                              ("new-year.html", "Добірка книг до Нового року"), ("barcelona/", "книги російською в Барселоні"),
+                              ("new-year.html", "Добірка книг до Нового року"), ("barcelona/", "приватні бібліотеки Барселони"),
                               ("barcelona/events.html", "Зустрічі"), ("barcelona/new-year.html", "Добірка книг до Нового року")]:
             self.page.goto(self.base + "/" + path + "?lang=uk")
             expect(self.page.locator("html")).to_have_attribute("lang", "uk")
@@ -230,7 +230,7 @@ class CityTests(unittest.TestCase):
     def test_spanish_and_mobile_layout(self):
         self.page.goto(self.base + "/barcelona/")
         self.page.locator("[data-language-select]").select_option("es")
-        expect(self.page.locator("h1")).to_contain_text("libros en ruso en Barcelona")
+        expect(self.page.locator("h1")).to_contain_text("bibliotecas particulares de Barcelona")
         expect(self.page.locator(".city-picker summary")).to_contain_text("Barcelona")
         for width in [390, 1280]:
             self.page.set_viewport_size({"width": width, "height": 900})
@@ -290,7 +290,7 @@ class CityTests(unittest.TestCase):
         self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
         self.page.goto(self.base + "/?city=valencia&lang=en")
         expect(self.page.locator("html")).to_have_attribute("lang", "en")
-        expect(self.page.locator("#catalog-title")).to_have_text("VLC Biblio — Russian books in Valencia")
+        expect(self.page.locator("#catalog-title")).to_have_text("VLC Biblio — private book collections in Valencia")
         expect(self.page.locator("#ageFilter option").first).to_have_text("Any age")
         expect(self.page.locator("#genreFilter option").first).to_have_text("All genres and subjects")
         for width in [390, 1280]:
@@ -323,18 +323,18 @@ class CityTests(unittest.TestCase):
         self.page.get_by_role("button", name="Detect my city").click()
         expect(self.page.locator(".city-status a")).to_contain_text("Near Barcelona")
         self.page.locator(".city-status a").click()
-        expect(self.page.locator("h1")).to_contain_text("Russian books in Barcelona")
+        expect(self.page.locator("h1")).to_contain_text("private book collections in Barcelona")
         expect(self.page.locator("#totalCount")).to_have_text("0")
         self.page.goto(self.base + "/")
-        expect(self.page.locator("h1")).to_contain_text("Russian books in Barcelona")
+        expect(self.page.locator("h1")).to_contain_text("private book collections in Barcelona")
         self.page.goto(self.base + "/valencia/?lang=en")
-        expect(self.page.locator("#catalog-title")).to_contain_text("Russian books in Valencia")
+        expect(self.page.locator("#catalog-title")).to_contain_text("private book collections in Valencia")
 
     def test_english_information_pages_and_mobile_layout(self):
         import re
         for path, heading in [("events.html", "Events"), ("events-archive.html", "Past events"),
                               ("privacy.html", "Privacy"), ("legal.html", "Legal notice"),
-                              ("new-year.html", "New Year book selection"), ("barcelona/", "Russian books in Barcelona")]:
+                              ("new-year.html", "New Year book selection"), ("barcelona/", "private book collections in Barcelona")]:
             self.page.goto(self.base + "/" + path + "?lang=en")
             expect(self.page.locator("h1")).to_contain_text(heading)
             for value in self.page.locator("[data-i18n], [data-i18n-html], [data-city-copy]").all_text_contents():
