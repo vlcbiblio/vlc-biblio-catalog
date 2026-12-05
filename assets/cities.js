@@ -5,7 +5,7 @@
   const root = new URL("../", script.src);
   const storageKey = `biblio:city:v1:${root.pathname}`;
   const valid = value => ["valencia", "barcelona"].includes(value);
-  const current = location.pathname.startsWith(new URL("barcelona/", root).pathname) ? "barcelona" : "valencia";
+  let current = document.documentElement.dataset.biblioCity === "barcelona" || location.pathname.startsWith(new URL("barcelona/", root).pathname) ? "barcelona" : "valencia";
   const query = new URLSearchParams(location.search);
   // This script runs in <head>, before the browser can paint the static selector.
   let initialLanguage = query.get("lang");
@@ -37,6 +37,8 @@
   if (current === "barcelona" || !isHome || query.has("book")) remember(current);
 
   function init() {
+    current = document.documentElement.dataset.biblioCity || current;
+    remember(current);
     const locale = window.BiblioI18n?.locale || document.documentElement.dataset.cityLocale;
     const es = locale === "es";
     const en = locale === "en";

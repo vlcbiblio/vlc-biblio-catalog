@@ -317,7 +317,11 @@ def public_book(row):
     section = section_for(row)
     book_number = clean(row.get("book_number"))
     request_file = clean(row.get("request_file"))
+    city = clean(row.get("city")) or "valencia"
+    if city not in {"valencia", "barcelona"}:
+        raise ValueError(f"Unsupported book city: {city}")
     book = {
+        "city": city,
         "id": public_id_for(row),
         "requestId": book_number or re.sub(r"\W+", "-", request_file).strip("-"),
         "title": clean(row.get("title")),

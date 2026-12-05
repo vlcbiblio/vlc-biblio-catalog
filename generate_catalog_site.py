@@ -51,7 +51,7 @@ def update_city_navigation(root):
             path.write_text(updated, encoding="utf-8")
 
 
-def write_city_pages(root):
+def write_city_pages(root, books=()):
     """Derive Barcelona from the Valencia templates, never from a separate design."""
     content_path = root / "data/cities/barcelona-content.json"
     if not content_path.is_file():
@@ -63,6 +63,7 @@ def write_city_pages(root):
     city_dir = root / "barcelona"
     city_dir.mkdir(exist_ok=True)
     generated = []
+    city_books = [book for book in books if book.get("city") == "barcelona"]
     for filename in CITY_TEMPLATES:
         template_path = root / filename
         if not template_path.is_file():
@@ -73,7 +74,6 @@ def write_city_pages(root):
                                 '<meta name="viewport" content="width=device-width, initial-scale=1" />\n    <base href="../" />', 1)
         source = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation("barcelona"), source, flags=re.DOTALL)
         source = re.sub(r'<script type="application/ld\+json">.*?</script>', '', source, flags=re.DOTALL)
-        source = re.sub(r'(?<=src=")\./data/books\.js\?[^"\s]+', './data/cities/barcelona.js?v=shared-city-20261205-1', source)
         source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=shared-city-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
         # Links and back links stay in the selected city; common assets use <base>.
         for page in CITY_TEMPLATES:
@@ -113,6 +113,12 @@ def write_city_pages(root):
         for key, value in translations["ru"].items():
             pattern = r'(<([\w-]+)\b[^>]*\bdata-i18n="' + re.escape(key) + r'"[^>]*>).*?(</\2>)'
             source = re.sub(pattern, lambda m: m[1] + html.escape(value) + m[3], source, flags=re.DOTALL)
+        if filename == "index.html" and city_books:
+            source = re.sub(r'<!-- LATEST_BOOKS_START -->.*?<!-- LATEST_BOOKS_END --><p[^>]*>.*?</p>',
+                            lambda _: '<!-- LATEST_BOOKS_START -->' + static_latest_books_markup(city_books) + '<!-- LATEST_BOOKS_END -->',
+                            source, count=1, flags=re.DOTALL)
+            source = re.sub(r'(<strong id="totalCount">)\d+', lambda m: m[1] + str(len(city_books)), source)
+            source = re.sub(r'(<strong id="exchangeCount">)\d+', lambda m: m[1] + str(sum(book.get("section") == "exchange" for book in city_books)), source)
         source = "\n".join(line.rstrip() for line in source.splitlines()) + "\n"
         (city_dir / filename).write_text(source, encoding="utf-8")
         generated.append(public_url)
@@ -224,6 +230,9 @@ def static_book_markup(book):
         if private else
         "Книга в фонде государственной библиотеки Валенсии Pilar Faus."
     )
+    if private and book.get("city") == "barcelona":
+        status = "🏠 Частная библиотека в Барселоне"
+        note = "Книга в частной коллекции в Барселоне. Вы можете запросить книгу на время через Telegram-бота VLC Biblio."
     if is_toma_source(book):
         note = ('Книга в коллекции частной библиотеки '
                 '<a href="https://www.instagram.com/toma_lib_valencia/" target="_blank" rel="noreferrer">ТОМА</a>. '
@@ -266,6 +275,8 @@ def render_book_page(template, book, *, indexable=True, embedded_books=None):
     title = compact(book.get("title")) or "Книга"
     author = compact(book.get("author"))
     page_title = f"{title}{f' — {author}' if author else ''} | Книги в Валенсии — VLC Biblio"
+    if book.get("city") == "barcelona":
+        page_title = page_title.replace("Валенсии", "Барселоне")
     canonical = book_url(book)
     description = description_for(book)
     image = absolute_asset_url(book.get("coverImage", {}).get("src") or book.get("cover"))
@@ -336,6 +347,10 @@ def render_book_page(template, book, *, indexable=True, embedded_books=None):
     rendered = rendered.replace("<title>Libro | VLC Biblio</title>", f"<title>{esc(page_title)}</title>", 1)
     rendered = rendered.replace("  <body>", f'  <body data-book-id="{esc(book.get("id"))}">', 1)
     rendered = rendered.replace('      <section id="content"></section>', "      " + static_book_markup(book), 1)
+    if book.get("city") == "barcelona":
+        rendered = rendered.replace('<html lang="ru">', '<html lang="ru" data-biblio-city="barcelona">', 1)
+        rendered = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation("barcelona"), rendered, flags=re.DOTALL)
+        rendered = rendered.replace('href="./"', 'href="./barcelona/"')
     if embedded_books:
         payload = json.dumps(list(embedded_books), ensure_ascii=False).replace("</", "<\\/")
         rendered = re.sub(
@@ -420,8 +435,8 @@ def write_site(root: Path, books):
         if GENERATED_BOOK_PATTERN.fullmatch(existing.name) and existing.name not in expected:
             existing.unlink()
 
-    update_homepage_snapshot(root, books)
-    city_urls = write_city_pages(root)
+    update_homepage_snapshot(root, [book for book in books if book.get("city", "valencia") == "valencia"])
+    city_urls = write_city_pages(root, books)
 
     latest_dates = [
         compact(book.get("updatedAt") or book.get("addedAt"))[:10]

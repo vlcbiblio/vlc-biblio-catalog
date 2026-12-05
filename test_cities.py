@@ -93,7 +93,7 @@ class CityTests(unittest.TestCase):
         self.page.evaluate("localStorage.setItem('vlc-biblio:shelf:v1:/:cart', JSON.stringify(['test-24']))")
         requested.clear()
         self.page.goto(self.base + "/barcelona/")
-        self.assertFalse(any("/data/books.js" in url for url in requested))
+        self.assertTrue(any("/data/books.js" in url for url in requested))
         self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS"), [])
         expect(self.page.locator('[data-shelf-count="cart"]')).to_have_text("0")
         self.assertEqual(self.page.locator('a[href*="t.me"]').count(), 0)
