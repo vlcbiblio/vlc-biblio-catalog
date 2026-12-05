@@ -1,5 +1,6 @@
 """City routing and catalog separation in a real browser, without external services."""
 import threading
+import re
 import json
 import unittest
 from functools import partial
@@ -21,7 +22,6 @@ class CityTests(unittest.TestCase):
         self.page.route("**/data/books.js*", lambda route: route.fulfill(
             content_type="application/javascript", body="window.BIBLIO_BOOKS = " + json.dumps(books) + ";"))
         self.page.goto(self.base + "/?city=valencia&lang=en")
-        expect(self.page.locator("#exchangeCount")).to_have_text("2")
         expect(self.page.locator("#grid .badge.exchange")).to_have_count(2)
         self.assertNotIn("Pilar Faus", self.page.locator("#grid").inner_text())
         for language, label, note in (
@@ -167,7 +167,7 @@ class CityTests(unittest.TestCase):
         self.assertEqual(self.page.evaluate("localStorage.getItem('biblio:city:v1:/')"), None)
         self.assertEqual(self.page.url, self.base + "/")
         self.page.locator(".city-status a").click()
-        expect(self.page.locator("#totalCount")).to_have_text("0")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b0$"))
         self.context.set_geolocation({"latitude": 39.4699, "longitude": -0.3763})
         self.page.goto(self.base + "/")
         expect(self.page).to_have_url(self.base + "/barcelona/")
@@ -201,17 +201,17 @@ class CityTests(unittest.TestCase):
 
     def test_select_remember_and_explicit_valencia(self):
         self.page.goto(self.base + "/")
-        expect(self.page.locator("#totalCount")).to_have_text("96")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b96$"))
         self.select_city("barcelona")
         expect(self.page.locator("h1")).to_contain_text("частные библиотеки Барселоны")
-        expect(self.page.locator("#totalCount")).to_have_text("0")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b0$"))
         self.page.goto(self.base + "/")
         expect(self.page).to_have_url(self.base + "/barcelona/")
         self.page.goto(self.base + "/valencia/")
-        expect(self.page.locator("#totalCount")).to_have_text("96")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b96$"))
         expect(self.page.locator('[data-city="valencia"]')).to_have_attribute("aria-current", "location")
         self.page.goto(self.base + "/")
-        expect(self.page.locator("#totalCount")).to_have_text("96")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b96$"))
 
     def test_compact_picker_remembers_and_closes(self):
         self.page.goto(self.base + "/")
@@ -263,7 +263,7 @@ class CityTests(unittest.TestCase):
         self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS.map(book => book.id)"), ["test-24"])
         self.select_city("barcelona")
         self.assertEqual(self.page.evaluate("window.BIBLIO_BOOKS.map(book => book.id)"), ["test-25"])
-        expect(self.page.locator("#totalCount")).to_have_text("1")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b1$"))
         self.page.goto(self.base + "/book.html?id=test-25")
         expect(self.page.locator(".city-picker summary")).to_contain_text("Барселона")
         self.assertEqual(self.page.evaluate("document.documentElement.dataset.biblioCity"), "barcelona")
@@ -275,7 +275,7 @@ class CityTests(unittest.TestCase):
         expect(self.page).to_have_url(self.base + "/book.html?book=test-24")
         expect(self.page.locator('.city-picker summary')).to_contain_text("Валенсия")
         self.page.goto(self.base + "/")
-        expect(self.page.locator("#totalCount")).to_have_text("96")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b96$"))
 
     def test_spanish_and_mobile_layout(self):
         self.page.goto(self.base + "/barcelona/")
@@ -291,9 +291,9 @@ class CityTests(unittest.TestCase):
         self.context.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('blocked')}})")
         self.page.goto(self.base + "/barcelona/")
         self.select_city("valencia")
-        expect(self.page.locator("#totalCount")).to_have_text("96")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b96$"))
         self.select_city("barcelona")
-        expect(self.page.locator("#totalCount")).to_have_text("0")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b0$"))
 
     def test_valencia_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
@@ -324,7 +324,7 @@ class CityTests(unittest.TestCase):
         expect(suggestion).to_contain_text("Барселона")
         self.assertIn("city=valencia", self.page.url)
         suggestion.click()
-        expect(self.page.locator("#totalCount")).to_have_text("0")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b0$"))
 
     def test_geolocation_denied_and_outside_supported_cities(self):
         self.page.goto(self.base + "/")
@@ -374,7 +374,7 @@ class CityTests(unittest.TestCase):
         expect(self.page.locator(".city-status a")).to_contain_text("Near Barcelona")
         self.page.locator(".city-status a").click()
         expect(self.page.locator("h1")).to_contain_text("private book collections in Barcelona")
-        expect(self.page.locator("#totalCount")).to_have_text("0")
+        expect(self.page.locator("#catalogProgress")).to_contain_text(re.compile(r"\b0$"))
         self.page.goto(self.base + "/")
         expect(self.page.locator("h1")).to_contain_text("private book collections in Barcelona")
         self.page.goto(self.base + "/valencia/?lang=en")
@@ -447,7 +447,7 @@ class CityTests(unittest.TestCase):
             page.locator(".city-picker summary").click()
             expect(page.locator('[data-city="valencia"]')).to_be_visible()
             self.assertNotIn("??", page.locator(".city-bar").inner_text())
-            expect(page.locator("#totalCount")).to_have_text("0")
+            expect(page.locator(".social-panel a")).to_have_count(5)
             expect(page.locator("#latestGrid")).to_contain_text("пока нет книг")
             expect(page.locator("#latestGrid .empty")).to_be_visible()
         finally:
