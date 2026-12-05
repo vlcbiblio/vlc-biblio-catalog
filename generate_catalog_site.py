@@ -90,6 +90,8 @@ def write_city_pages(root, books=()):
             source = re.sub(r'(<ol class="event-list"[^>]*>).*?(</ol>)', r'\1\2', source, flags=re.DOTALL)
             source = source.replace('</ol>', '</ol><p class="empty" style="display:block" data-i18n="city.noEvents">' + html.escape(translations["ru"]["city.noEvents"]) + '</p>')
         if filename == "index.html":
+            # Hide the seasonal selection and past-meetings cards in Barcelona.
+            source = re.sub(r'^[ \t]*<div class="events-overview">.*?</a>\s*</div>\s*(?=</section>)', '      ', source, count=1, flags=re.DOTALL | re.MULTILINE)
             # Barcelona does not accept private-library submissions or donations yet.
             source = re.sub(r'<section\b[^>]*\bid="add-book"[^>]*>.*?</section>\s*', '', source, count=1, flags=re.DOTALL)
             source = re.sub(r'^[ \t]*<a\b[^>]*\bdata-i18n="catalog.nav.donate"[^>]*>.*?</a>\s*\n', '', source, flags=re.MULTILINE)
