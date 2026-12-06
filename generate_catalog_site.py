@@ -74,7 +74,7 @@ def write_city_pages(root, books=()):
                                 '<meta name="viewport" content="width=device-width, initial-scale=1" />\n    <base href="../" />', 1)
         source = re.sub(r'<nav class="city-bar" data-city-selector.*?</nav>', lambda _: city_navigation("barcelona"), source, flags=re.DOTALL)
         source = re.sub(r'<script type="application/ld\+json">.*?</script>', '', source, flags=re.DOTALL)
-        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=private-libraries-20261205-1"></script>\n    <script src="./assets/i18n.js', 1)
+        source = source.replace('<script src="./assets/i18n.js', '<script src="./data/cities/barcelona-content.js?v=private-libraries-20261205-2"></script>\n    <script src="./assets/i18n.js', 1)
         # Links and back links stay in the selected city; common assets use <base>.
         for page in CITY_TEMPLATES:
             source = source.replace(f'href="./{page}"', f'href="./barcelona/{page}"')
