@@ -20,7 +20,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%98%D1%81%D1%82%D0%B8%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%B2%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D1%81%D1%82%D0%B2%D0%BE.%20%D0%94%D0%B0%D1%80%20%D0%9A%D0%BE%D1%89%D0%B5%D1%8F%20%D0%9D%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D1%8F%20%D0%A1%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%BD%D0%B0",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "наталья способина",
     "coverImage": {
       "src": "./assets/covers/optimized/e90f02c14ec38cdaac62-484.webp",
@@ -50,7 +50,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%D0%BC%D0%B0%28%D0%B9%29%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%D0%9B%D0%B5%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "виктория ледерман",
     "coverImage": {
       "src": "./assets/covers/optimized/d5ea227ca98d5896da8c-320.webp",
@@ -80,7 +80,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9D%D0%B5%D1%82%21%20%D0%A2%D1%80%D0%B5%D0%B9%D1%81%D0%B8%20%D0%9A%D0%BE%D1%80%D0%B4%D0%B5%D1%80%D0%BE%D0%B9",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "трейси кордерой",
     "coverImage": {
       "src": "./assets/covers/optimized/1aa5c7e151abf4fdf7bb-484.webp",
@@ -110,7 +110,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%92%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B8%D1%80%20%D1%84%D0%B5%D0%B9.%20%D0%92%D0%BC%D0%B5%D1%81%D1%82%D0%B5%20%D1%81%20%D1%84%D0%B5%D1%8F%D0%BC%D0%B8%20%D0%B8%D0%B7%D1%83%D1%87%D0%B0%D0%B5%D0%BC%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D1%83%2C%20%D0%BF%D0%B5%D1%87%D1%91%D0%BC%20%D0%BA%D0%B5%D0%BA%D1%81%2C%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B8%D0%BC%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%20%D0%9C%D0%B0%D0%B3%D1%80%D0%B8%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "федерика магрин",
     "coverImage": {
       "src": "./assets/covers/optimized/62358b99c4712b07e7b8-484.webp",
@@ -140,7 +140,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9D%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D1%82%D0%B5%D1%82%D1%80%D0%B0%D0%B4%D0%B8%20%D0%94%D0%B6.%20%D0%AD.%20%D0%A3%D0%B0%D0%B9%D1%82",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "дж. э. уайт",
     "coverImage": {
       "src": "./assets/covers/optimized/839971174dd32afcdfe9-720.webp",
@@ -170,7 +170,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%A3%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%20%D0%BD%D0%B5%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%21%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%D0%9B%D0%B5%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "виктория ледерман",
     "coverImage": {
       "src": "./assets/covers/optimized/e3d6b13489ad5a669627-484.webp",
@@ -200,7 +200,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%94%D0%B0%D0%BD%D0%B0%20%D0%9C%D1%8D%D0%BB%D0%BB%D0%BE%D1%80%D0%B8%20%D0%B8%20%D0%B4%D0%BE%D0%BC%20%D0%BE%D0%B6%D0%B8%D0%B2%D1%88%D0%B8%D1%85%20%D1%82%D0%B5%D0%BD%D0%B5%D0%B9%20%D0%9A%D0%BB%D0%B0%D1%83%D0%B4%D0%B8%D1%8F%20%D0%A0%D0%BE%D0%BC%D0%B5%D1%81",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "клаудия ромес",
     "coverImage": {
       "src": "./assets/covers/optimized/af1a489bc55975017da2-720.webp",
@@ -230,7 +230,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%8F%20%D1%80%D0%BE%D0%B7%D0%B0%2C%20%D0%B8%D0%BB%D0%B8%20%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%B2.%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8%20%D0%9D%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D1%8F%20%D0%9C%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "наталья малиновская (составитель)",
     "coverImage": {
       "src": "./assets/covers/optimized/22f9bfd41aade0172382-517.webp",
@@ -260,7 +260,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%91%D1%80%D1%8E%D0%BC%20%E2%80%94%20%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B0%D1%8F%20%D0%B2%D0%B5%D0%B4%D1%8C%D0%BC%D0%B0.%20%D0%A2%D0%BE%D0%BC%201.%20%D0%9F%D1%80%D0%BE%D0%B1%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D1%80%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0%20%D0%96%D0%B5%D1%80%D0%BE%D0%BC%20%D0%9F%D0%B5%D0%BB%D0%B8%D1%81%D1%81%D1%8C%D0%B5",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "жером пелиссье",
     "coverImage": {
       "src": "./assets/covers/optimized/8f1b94b591952f278b58-720.webp",
@@ -290,7 +290,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%94%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B0%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%B0%D1%8F%20%D0%BD%D0%B5%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BB%D0%B0%20%D1%81%D0%BD%D0%BE%D0%B2%20%D0%A1%D0%B0%D1%80%D0%B0%20%D0%91%D0%B5%D1%82%20%D0%94%D1%91%D1%80%D1%81%D1%82",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "сара бет дерст",
     "coverImage": {
       "src": "./assets/covers/optimized/866e4cbdbdd174601ae1-720.webp",
@@ -320,7 +320,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%A7%D0%B5%D0%BC%D1%83%20%D1%8F%20%D0%BC%D0%BE%D0%B3%D1%83%20%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D1%83%20%D0%A1%D1%82%D0%B8%D0%B2%D0%B5%D0%BD%D0%B0%20%D0%A5%D0%BE%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "сергей король",
     "coverImage": {
       "src": "./assets/covers/optimized/e8906b4b74a71a935536-720.webp",
@@ -350,7 +350,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%94%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B9%20%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82.%20%D0%9A%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%20%D0%BE%20%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B0%D1%80%D0%B0%D0%BE%D0%BD%D0%BE%D0%B2%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0%D1%85%20%D0%9D%D0%B8%D0%BB%D0%B0%20%D0%92%D0%B8%D0%B2%D0%B8%D0%B0%D0%BD%20%D0%9A%D1%91%D0%BD%D0%B8%D0%BD%D0%B3",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "вивиан кенинг",
     "coverImage": {
       "src": "./assets/covers/optimized/ec870461a22e2d543b6e-484.webp",
@@ -380,7 +380,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%92%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B8%D1%80%D1%8B%20%D0%93%D0%B0%D1%80%D1%80%D0%B8%20%D0%9F%D0%BE%D1%82%D1%82%D0%B5%D1%80%D0%B0.%20%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%B8%D1%84%D0%BE%D0%B2%2C%20%D0%BB%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%2C%20%D1%83%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%84%D0%B0%D0%BA%D1%82%D0%BE%D0%B2%20%D0%94%D1%8D%D0%B2%D0%B8%D0%B4%20%D0%9A%D0%BE%D0%BB%D0%B1%D0%B5%D1%80%D1%82",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "дэвид колберт",
     "coverImage": {
       "src": "./assets/covers/optimized/7159ab6b38810a49fb0a-200.webp",
@@ -410,7 +410,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%A2%D0%B0%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%20%D0%96%D1%8E%D0%BB%D1%8C%20%D0%92%D0%B5%D1%80%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "жюль верн",
     "coverImage": {
       "src": "./assets/covers/optimized/dbb301671a0ef7578f93-320.webp",
@@ -440,7 +440,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9C%D0%B8%D1%84%D1%8B%20%D0%94%D1%80%D0%B5%D0%B2%D0%BD%D0%B5%D0%B9%20%D0%93%D1%80%D0%B5%D1%86%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B5%D1%82%D0%B5%D0%B9.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7%D1%8B%20%D0%BE%20%D0%B1%D0%BE%D0%B3%D0%B0%D1%85%2C%20%D0%B1%D0%BE%D0%B3%D0%B8%D0%BD%D1%8F%D1%85%2C%20%D0%B3%D0%B5%D1%80%D0%BE%D1%8F%D1%85%2C%20%D1%87%D1%83%D0%B4%D0%BE%D0%B2%D0%B8%D1%89%D0%B0%D1%85%20%D0%B8%20%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%85%20%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D1%85%20%D0%A5%D0%B5%D0%B7%D0%B5%D1%80%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "хезер александр",
     "coverImage": {
       "src": "./assets/covers/optimized/8dcd4e59b73edfdec37b-410.webp",
@@ -470,7 +470,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9F%D0%BE%D1%80%D1%80%D0%B8%20%D0%93%D0%B0%D1%82%D1%82%D0%B5%D1%80.%20%D0%9B%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20%D0%B4%D0%B5%D0%BB%D0%BE%20%D0%9C%D0%B5%D1%80%D0%B3%D0%B8%D0%BE%D0%BD%D1%8B%2C%20%D0%B8%D0%BB%D0%B8%20%D0%A7%D0%B5%D1%82%D1%8B%D1%80%D0%B5%20%D1%87%D1%91%D1%80%D1%82%D0%BE%D0%B2%D1%8B%20%D0%B4%D1%8E%D0%B6%D0%B8%D0%BD%D1%8B%20%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9%20%D0%96%D0%B2%D0%B0%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "андрей жвалевский, игорь мытько",
     "coverImage": {
       "src": "./assets/covers/optimized/cefc5f765e0c6dfdc6be-200.webp",
@@ -500,7 +500,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%96%D0%B0%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C%20%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B9.%20%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%20%D0%B2%20%D0%BE%D1%82%D1%87%D0%B0%D1%8F%D0%BD%D0%B8%D0%B8%20%D0%9C%D0%B0%D0%B3%D0%B0%D0%BB%D0%B8%20%D0%BB%D0%B5%20%D0%AE%D1%88",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "магали ле юш",
     "coverImage": {
       "src": "./assets/covers/optimized/e54b68c2b195c102fe3f-484.webp",
@@ -530,7 +530,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9F%D0%B5%D1%82%D0%B8%20%D0%B8%20%D0%92%D0%BE%D0%BB%D0%BA%D0%B0.%20%D0%94%D0%B5%D0%BB%D0%BE%20%D0%BE%D0%B1%20%D0%B8%D1%81%D1%87%D0%B5%D0%B7%D0%BD%D1%83%D0%B2%D1%88%D0%B5%D0%BC%20%D0%9B%D1%83%D0%BA%D0%BE%D0%BC%D0%BE%D1%80%D1%8C%D0%B5%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%20%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "александра калинина, дмитрий севастьянов",
     "coverImage": {
       "src": "./assets/covers/optimized/7b5471438c852adf16c1-410.webp",
@@ -560,7 +560,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9F%D0%B5%D1%82%D0%B8%20%D0%B8%20%D0%92%D0%BE%D0%BB%D0%BA%D0%B0.%20%D0%94%D0%B5%D0%BB%D0%BE%20%D0%BE%20%D0%9A%D0%BE%D1%82%D0%B5%20%D0%91%D0%B0%D1%8E%D0%BD%D0%B5%20%D0%9A%D1%81%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9A%D0%BE%D0%BA%D0%BE%D1%80%D0%B5%D0%B2%D0%B0",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "ксения кокорева",
     "coverImage": {
       "src": "./assets/covers/optimized/2806b9cdf93197e6f72a-410.webp",
@@ -590,7 +590,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%90%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%C2%AB%D0%9A%D0%BE%D1%82%D0%BE%D0%B1%D0%BE%D0%B9%C2%BB%2C%20%D0%B8%D0%BB%D0%B8%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BF%D0%BE%D0%B4%D0%BE%20%D0%BB%D1%8C%D0%B4%D0%B0%D0%BC%D0%B8%20%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9%20%D0%A3%D1%81%D0%B0%D1%87%D1%91%D0%B2",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "андрей усачев",
     "coverImage": {
       "src": "./assets/covers/optimized/89355b05c847574b0ad8-320.webp",
@@ -620,7 +620,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%8F%20%E2%84%96%20113%20%D0%A1%D1%82%D1%8E%D0%B0%D1%80%D1%82%20%D0%A3%D0%B8%D0%BB%D1%81%D0%BE%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "стюарт уилсон",
     "coverImage": {
       "src": "./assets/covers/optimized/00ace149ca8191cd97fd-320.webp",
@@ -650,7 +650,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%96%D0%B0%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C%20%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B9.%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%20%D1%81%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%B2%D0%B7%D0%B3%D0%BB%D1%8F%D0%B4%D0%B0%20%D0%9C%D0%B0%D0%B3%D0%B0%D0%BB%D0%B8%20%D0%BB%D0%B5%20%D0%AE%D1%88",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "магали ле юш",
     "coverImage": {
       "src": "./assets/covers/optimized/e93654d05d45168b94af-484.webp",
@@ -680,7 +680,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9C%D1%8F%D1%83%D0%BA%D0%B8%D1%81.%20%D0%9A%D0%B0%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%8B%20%D1%83%20%D0%B1%D0%B0%D0%B1%D1%83%D1%88%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BB%D0%B4%D1%83%D0%BD%D1%8C%D0%B8%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%20%D0%B4%D0%B5%20%D0%AD%D0%B2%D0%B0%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "альба де эван, ксабье домингес",
     "coverImage": {
       "src": "./assets/covers/optimized/193b044bac00084d55ca-320.webp",
@@ -710,7 +710,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9F%D0%BE%D1%85%D0%BE%D0%B4%20%D0%BA%20%D0%BC%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D0%B3%D0%BE%D1%80%D0%B0%D0%BC%2C%20%D0%B8%D0%BB%D0%B8%20%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BE%20%D0%BB%D1%8C%D0%B2%D0%B5%2C%20%D1%81%D0%BB%D0%BE%D0%BD%D0%B5%2C%20%D0%B6%D0%B8%D1%80%D0%B0%D1%84%D0%B5%20%D0%B8%20%D0%B5%D0%B6%D0%B5%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9%20%D1%85%D0%BE%D1%82%D0%B5%D0%BB%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%90%D0%BD%D0%BD%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D1%89%D0%B8%D0%BA",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "анна красильщик, юрий сапрыкин-младший",
     "coverImage": {
       "src": "./assets/covers/optimized/8532164c71ebdd9af953-484.webp",
@@ -740,7 +740,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9C%D1%8F%D1%83%D0%BC%D1%8F%D1%83.%20%D0%A2%D0%BE%D0%BC%202.%20%D0%96%D0%B8%D0%B7%D0%BD%D1%8C%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B0...%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%3F%20%D0%9C%D0%B0%D1%80%D0%B8%20%D0%A2%D0%B8%D0%B1%D0%B8",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "мари тиби",
     "coverImage": {
       "src": "./assets/covers/optimized/250c3358b8ee35a36dc3-720.webp",
@@ -770,7 +770,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%A2%D0%B2%D0%BE%D1%8F%20%D0%B2%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B8%D0%BB%D0%B0.%2040%20%D1%80%D0%B8%D1%82%D1%83%D0%B0%D0%BB%D0%BE%D0%B2%2C%20%D1%87%D1%82%D0%BE%D0%B1%D1%8B%20%D0%BD%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D1%8C%20%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C%20%D1%87%D1%83%D0%B4%D0%B5%D1%81%D0%B0%D0%BC%D0%B8%20%D0%90%D1%80%D0%B8%D1%8D%D0%BB%D1%8C%20%D0%9A%D0%BE%D1%81%D0%B1%D0%B8",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "ариэль косби",
     "coverImage": {
       "src": "./assets/covers/optimized/00bab5b48d391b2cd08b-484.webp",
@@ -800,7 +800,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%A8%D0%B5%D0%B4%D0%B5%D0%B2%D1%80%20%D0%AD%D0%BB%D0%B8%D1%81%20%D0%91%D1%80%D0%BE%D1%83%D1%87",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "элис броуч",
     "coverImage": {
       "src": "./assets/covers/optimized/7d4df86f35bea432ae13-484.webp",
@@ -830,7 +830,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B5%20%D1%87%D0%B0%D1%80%D0%BE%D0%B4%D0%B5%D0%B9%D0%BA%D0%B8.%20%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%201.%20%D0%A2%D0%B0%D0%B9%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BB%D0%B4%D1%83%D0%BD%D0%B0%20%D0%96%D0%BE%D1%80%D0%B8%D1%81%20%D0%A8%D0%B0%D0%BC%D0%B1%D0%BB%D0%B5%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "жорис шамблен",
     "coverImage": {
       "src": "./assets/covers/optimized/aa3c924af600d291cfb2-720.webp",
@@ -860,7 +860,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9E%D0%B3%D1%83%D1%80%D1%87%D0%B8%D0%BA%20%D0%B8%20%D0%A4%D0%B0%D1%81%D0%BE%D0%BB%D1%8C%20%D0%B8%D0%B4%D1%83%D1%82%20%D0%BF%D0%BE%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83.%20%D0%A1%D1%82%D0%B5%D0%BB%D0%BB%D0%B0%20%D0%91%D0%B5%D0%BB%D0%BB%D0%B0%20%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D0%B4%D1%91%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%80%D1%82%D1%8B%D1%88%D0%BA%D0%B0%20%D0%AE%D1%80%D0%B3%20%D0%9E%D0%B1%D1%80%D0%B8%D1%81%D1%82",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "юрг обрист",
     "coverImage": {
       "src": "./assets/covers/optimized/c9ab9892c843c9c1d32e-720.webp",
@@ -890,7 +890,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9D%D0%B0%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%B0%D0%BC%D0%B0%20%D0%9C%D0%B0%D1%88%D0%B0%20%D0%A0%D1%83%D0%BF%D0%B0%D1%81%D0%BE%D0%B2%D0%B0",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "маша рупасова",
     "coverImage": {
       "src": "./assets/covers/optimized/e4dad75048f64dea1b9a-409.webp",
@@ -920,7 +920,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%C2%AB%D0%9A%D0%BE%D1%82%D0%BE%D0%B1%D0%BE%D0%B9%C2%BB%2C%20%D0%B8%D0%BB%D0%B8%20%D0%92%D0%B2%D0%B5%D1%80%D1%85%20%D0%B8%20%D0%B2%D0%BD%D0%B8%D0%B7%20%D0%BF%D0%BE%20%D0%90%D0%BC%D0%B0%D0%B7%D0%BE%D0%BD%D0%BA%D0%B5%20%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9%20%D0%A3%D1%81%D0%B0%D1%87%D1%91%D0%B2",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "андрей усачев",
     "coverImage": {
       "src": "./assets/covers/optimized/a47eed4b942a2ffee5c1-578.webp",
@@ -950,7 +950,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%96%D0%B8%D1%80%D0%B0%D1%84%D1%83%20%D1%81%D0%BD%D1%8F%D1%82%D1%81%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0%20%D0%9E%D0%BB%D0%B5%D0%B3%20%D0%9B%D0%B5%D0%BA%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "олег лекманов (составитель)",
     "coverImage": {
       "src": "./assets/covers/optimized/a4f454c0499d24c24093-320.webp",
@@ -980,7 +980,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%94%D0%BE%D0%BC%20%D0%9F%20%D0%AE%D0%BB%D0%B8%D1%8F%20%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2%D0%B0",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "юлия кузнецова",
     "coverImage": {
       "src": "./assets/covers/optimized/2476402170ecce0ff1ce-220.webp",
@@ -1010,7 +1010,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BA%D0%BE%D1%82%D0%B0-%D1%83%D0%B1%D0%B8%D0%B9%D1%86%D1%8B.%20%D0%92%D1%81%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%AD%D0%BD%D0%BD%20%D0%A4%D0%B0%D0%B9%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T12:10:00",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "энн файн",
     "coverImage": {
       "src": "./assets/covers/optimized/aa7fcba9a00982e168f2-484.webp",
@@ -1040,7 +1040,7 @@ window.BIBLIO_BOOKS = [
     "livelibUrl": "https://www.livelib.ru/search?search=%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9.%20%D0%92%D1%81%D1%8F%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%D0%B2%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B5%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%D0%9B%D0%B5%D0%B4%D0%B5%D1%80%D0%BC%D0%B0%D0%BD",
     "wildberriesUrl": "",
     "addedAt": "2026-12-09T10:21:10",
-    "updatedAt": "2026-12-09T12:50:16+01:00",
+    "updatedAt": "2026-12-09T12:55:59",
     "authorKey": "виктория ледерман",
     "coverImage": {
       "src": "./assets/covers/optimized/3149edec125fc88b5e58-682.webp",
