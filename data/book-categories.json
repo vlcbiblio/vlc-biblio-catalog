@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "review_date": "2026-11-27",
+  "review_date": "2026-12-09",
   "records": {
     "b-14eee954a1db": {
       "identity": {
@@ -39455,6 +39455,1437 @@
       "research_scope": "work_or_series_reference",
       "editorial_note": "",
       "classification_review_date": "2026-11-27"
+    },
+    "b-05659f876eb7": {
+      "identity": {
+        "title": "Теория невероятностей. Вся история в одной книге",
+        "author": "Виктория Ледерман",
+        "isbn": "978-5-00083-896-9",
+        "annotation": "Фантастическая повесть о семикласснике Матвее Добровольском, который, спасаясь от хулиганов, попадает в параллельную реальность. В этом мире его самого никогда не существовало, а вместо него у его родителей растёт дочь Милослава. Чтобы вернуться домой, Матвею предстоит разгадать тайну пространственного сдвига и заново взглянуть на себя и своих близких."
+      },
+      "reader_age_groups": [
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Фантастическая повесть о семикласснике в параллельной реальности, адресованная среднему школьному возрасту."
+      ],
+      "genres": [
+        "Научная фантастика",
+        "Подростковая проза",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Фантастическая повесть о семикласснике в параллельной реальности, адресованная среднему школьному возрасту.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-56dd00940d5d": {
+      "identity": {
+        "title": "Зеленая роза, или Двенадцать вечеров. Испанские народные сказки",
+        "author": "Наталья Малиновская (составитель)",
+        "isbn": "978-5-00087-248-2",
+        "annotation": "Антология испанских народных сказок в переводах и обработке Натальи Малиновской. Волшебные, бытовые и приключенческие истории из разных областей Испании о рыцарях, красавицах, хитрецах и чудесах, сопровождаемые вступительной статьёй испаниста Анатолия Гелескула."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Антология испанских народных сказок для семейного и самостоятельного чтения."
+      ],
+      "genres": [
+        "Сказки и фольклор"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Антология испанских народных сказок для семейного и самостоятельного чтения.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-f45870b8e47f": {
+      "identity": {
+        "title": "Жирафу снятся облака",
+        "author": "Олег Лекманов (составитель)",
+        "isbn": "978-5-4370-0400-5",
+        "annotation": "Поэтический сборник стихотворений русских поэтов XX и XXI веков, составленный литературоведом Олегом Лекмановым и проиллюстрированный Натальей Яскиной. Книга знакомит юных читателей с живой, образной и музыкальной поэзией для семейного чтения."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сборник стихотворений русских поэтов XX–XXI веков для детей и семейного чтения."
+      ],
+      "genres": [
+        "Поэзия"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сборник стихотворений русских поэтов XX–XXI веков для детей и семейного чтения.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-e0983acf8122": {
+      "identity": {
+        "title": "Последний «Котобой», или Вверх и вниз по Амазонке",
+        "author": "Андрей Усачёв",
+        "isbn": "978-5-353-09968-0",
+        "annotation": "Пятая книга о приключениях отважных котов-мореплавателей из деревни Котьма с иллюстрациями Николая Воронцова. На этот раз команда шхуны «Котобой» отправляется в Южную Америку — в путешествие вверх и вниз по загадочной реке Амазонке, полное тропических чудес, опасностей и весёлых приключений."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Юмористическая приключенческая сказка о котах-мореплавателях на Амазонке для младшего школьного возраста."
+      ],
+      "genres": [
+        "Приключения",
+        "Юмор и сатира",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Юмористическая приключенческая сказка о котах-мореплавателях на Амазонке для младшего школьного возраста.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-a607cf45ec58": {
+      "identity": {
+        "title": "Антарктический «Котобой», или Приключения подо льдами",
+        "author": "Андрей Усачёв",
+        "isbn": "978-5-353-10577-0",
+        "annotation": "Новые приключения котов-моряков из Котьмы с иллюстрациями Николая Воронцова. Капитан Котаускас и его верная команда отправляются в суровую и удивительную Антарктиду, где их ждут встречи с пингвинами, подлёдные тайны и неожиданные испытания."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Юмористическая приключенческая сказка о котах-моряках в Антарктиде для младшего школьного возраста."
+      ],
+      "genres": [
+        "Приключения",
+        "Юмор и сатира",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Юмористическая приключенческая сказка о котах-моряках в Антарктиде для младшего школьного возраста.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-d2a79c601026": {
+      "identity": {
+        "title": "Огурчик и Фасоль идут по следу. Стелла Белла и украдённая мартышка",
+        "author": "Юрг Обрист",
+        "isbn": "978-5-9614-7418-3",
+        "annotation": "Сборник из 40 коротких детективных историй-загадок для юных сыщиков. Вместе с внимательными детективами Огурчиком и Фасолью читателям предстоит искать улики на иллюстрациях, замечать несоответствия в показаниях и раскрывать хитрые преступления."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сборник коротких детективных историй-загадок с поиском улик на иллюстрациях для детей."
+      ],
+      "genres": [
+        "Детектив",
+        "Головоломки и игры"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сборник коротких детективных историй-загадок с поиском улик на иллюстрациях для детей.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-aa80f9848beb": {
+      "identity": {
+        "title": "Жан-Мишель супергерой. Любовь с первого взгляда",
+        "author": "Магали ле Юш",
+        "isbn": "978-5-00117-898-9",
+        "annotation": "Забавный французский комикс о благородном северном олене-супергерое Жан-Мишеле. На этот раз отважный защитник лесного городка сталкивается с самым неожиданным испытанием — он влюбляется в прекрасную Жизель, но робеет признаться ей в своих чувствах."
+      },
+      "reader_age_groups": [
+        "4–6 лет",
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Весёлый детский комикс о северном олене-супергерое для дошкольников и младших школьников."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Юмор и сатира",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Весёлый детский комикс о северном олене-супергерое для дошкольников и младших школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-95680b4719bd": {
+      "identity": {
+        "title": "Жан-Мишель супергерой. Дед Мороз в отчаянии",
+        "author": "Магали ле Юш",
+        "isbn": "978-5-00117-733-3",
+        "annotation": "Новогодний комикс из серии о северном олене-супергерое Жан-Мишеле. Накануне праздника Дед Мороз попадает в беду и рискует не успеть развезти подарки детям, но Жан-Мишель спешит на помощь, чтобы спасти праздник."
+      },
+      "reader_age_groups": [
+        "4–6 лет",
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Новогодний детский комикс о приключениях оленя-супергероя Жан-Мишеля."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Юмор и сатира",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Новогодний детский комикс о приключениях оленя-супергероя Жан-Мишеля.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-167a33d2d036": {
+      "identity": {
+        "title": "Нет!",
+        "author": "Трейси Кордерой",
+        "isbn": "978-5-00041-154-4",
+        "annotation": "Добрая и остроумная книжка-картинка с иллюстрациями Тима Уорнса для малышей 2–4 лет. Маленький носорожек Арчи выучил новое слово «Нет!» и отвечает им на всё подряд — пока однажды не понимает, что из-за упрямства можно пропустить самое интересное."
+      },
+      "reader_age_groups": [
+        "0–3 года",
+        "4–6 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Книжка-картинка серии «Для самых маленьких» (2–4 года) о маленьком носорожке."
+      ],
+      "genres": [
+        "Книги-картинки",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Книжка-картинка серии «Для самых маленьких» (2–4 года) о маленьком носорожке.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-b16f6d199d43": {
+      "identity": {
+        "title": "Мяумяу. Том 2. Жизнь хороша... Правда?",
+        "author": "Мари Тиби",
+        "isbn": "978-5-04-216432-3",
+        "annotation": "Второй том весёлого комикса с иллюстрациями Лейлы Бенабид о пушистом, своенравном и очаровательном коте Мяумяу. Новые смешные ситуации из кошачьей жизни, капризы, проделки и неожиданные открытия о том, так ли уж хороша жизнь домашнего любимца."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Юмористический комикс о своенравном коте Мяумяу для младших школьников."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Юмор и сатира",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Юмористический комикс о своенравном коте Мяумяу для младших школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-c3ecdea02804": {
+      "identity": {
+        "title": "Маленькие чародейки. Книга 1. Тайна колдуна",
+        "author": "Жорис Шамблен",
+        "isbn": "978-5-04-109428-7",
+        "annotation": "Первая книга атмосферного графического романа Жориса Шамблена и художницы Люсиль Тибодье о сёстрах-ведьмочках. Девочкам предстоит разгадать тайну загадочного колдуна и узнать, какие секреты хранит их волшебный мир."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Графический роман о сёстрах-ведьмочках и тайне колдуна для детей и младших подростков."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Фэнтези",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Графический роман о сёстрах-ведьмочках и тайне колдуна для детей и младших подростков.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-24ba3e1e86bf": {
+      "identity": {
+        "title": "Волшебный мир фей. Вместе с феями изучаем природу, печём кекс, мастерим подарки",
+        "author": "Федерика Магрин",
+        "isbn": "978-5-00169-994-1",
+        "annotation": "Красочно иллюстрированная книга Федерики Магрин и художницы Клаудии Бордин, приглашающая юных читателей в сказочный мир фей. На страницах книги собраны истории о природе, творческие мастер-классы, идеи подарков своими руками и простые кулинарные рецепты."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Иллюстрированная детская книга о природе, мастер-классах, подарках и рецептах в сказочной подаче."
+      ],
+      "genres": [
+        "Творчество и хобби",
+        "Познавательная литература для детей",
+        "Сказки и фольклор"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Иллюстрированная детская книга о природе, мастер-классах, подарках и рецептах в сказочной подаче.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-8922b2b00c27": {
+      "identity": {
+        "title": "Мифы Древней Греции для детей. Рассказы о богах, богинях, героях, чудовищах и других созданиях",
+        "author": "Хезер Александр",
+        "isbn": "978-5-17-096159-7",
+        "annotation": "Иллюстрированное издание древнегреческих мифов для детей в пересказе Хезер Александр. Книга живо и доступно рассказывает об олимпийских богах, подвигах героев, удивительных существах и легендарных приключениях античного мира."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Иллюстрированный пересказ древнегреческих мифов о богах и героях для детей."
+      ],
+      "genres": [
+        "Мифы и легенды",
+        "Познавательная литература для детей"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Иллюстрированный пересказ древнегреческих мифов о богах и героях для детей.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-b1037ee2bc97": {
+      "identity": {
+        "title": "Поход к мандрагорам, или История о льве, слоне, жирафе и еже, который хотел стать совой",
+        "author": "Анна Красильщик, Юрий Сапрыкин-младший",
+        "isbn": "978-5-00114-539-4",
+        "annotation": "Остроумная приключенческая сказка с иллюстрациями Тимофея Яржомбека о необычной компании зверей — льве, слоне, жирафе и еже, мечтающем стать совой. Друзья отправляются в удивительный поход к загадочным мандрагорам, полный юмора и неожиданных поворотов."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Остроумная приключенческая сказка о зверях для младшего школьного возраста."
+      ],
+      "genres": [
+        "Сказки и фольклор",
+        "Приключения",
+        "Юмор и сатира",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Остроумная приключенческая сказка о зверях для младшего школьного возраста.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-dd78a0ea468a": {
+      "identity": {
+        "title": "Наоборотная мама",
+        "author": "Маша Рупасова",
+        "isbn": "978-5-17-164250-1",
+        "annotation": "Весёлые, тёплые и озорные стихи современной детской поэтессы Маши Рупасовой о семье, игре, шалостях и необычной «наоборотной» маме, с которой никогда не бывает скучно."
+      },
+      "reader_age_groups": [
+        "4–6 лет",
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Весёлые детские стихи Маши Рупасовой о семье и игре для дошкольников и младших школьников."
+      ],
+      "genres": [
+        "Поэзия",
+        "Юмор и сатира"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Весёлые детские стихи Маши Рупасовой о семье и игре для дошкольников и младших школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-6628e9ae826f": {
+      "identity": {
+        "title": "Брюм — маленькая ведьма. Том 1. Пробуждение дракона",
+        "author": "Жером Пелиссье",
+        "isbn": "978-5-04-180027-7",
+        "annotation": "Первый том красочного фэнтези-комикса Жерома Пелиссье и художницы Карин Хиндер. Непоседливая девочка Брюм мечтает стать настоящей ведьмой, находит книгу заклинаний и случайно пробуждает древнего дракона. Вместе с другом и ручным поросёнком ей предстоит исправить последствия своего колдовства."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Фэнтези-комикс о маленькой ведьме Брюм и пробуждении дракона для детей и младших подростков."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Фэнтези",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Фэнтези-комикс о маленькой ведьме Брюм и пробуждении дракона для детей и младших подростков.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-70086e4b9f97": {
+      "identity": {
+        "title": "Древний Египет. Комикс о царстве фараонов на берегах Нила",
+        "author": "Вивиан Кёнинг",
+        "isbn": "978-5-00169-052-8",
+        "annotation": "Познавательный исторический комикс о жизни в Древнем Египте с иллюстрациями Марион Дюкло и Жерома Альвареса. Читатели узнают, как строились пирамиды, во что верили египтяне, как жили простые люди и могущественные фараоны на берегах Нила."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Познавательный исторический комикс о Древнем Египте для школьников."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Познавательная литература для детей",
+        "История и общество"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Познавательный исторический комикс о Древнем Египте для школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-6e9459c45a5d": {
+      "identity": {
+        "title": "Чему я могу научиться у Стивена Хокинга",
+        "author": "Сергей Король",
+        "isbn": "978-5-9614-2000-5",
+        "annotation": "Вдохновляющая детская биография знаменитого астрофизика Стивена Хокинга из серии «Уроки из жизни». Книга рассказывает о любознательности, силе духа, чувстве юмора и умении не сдаваться перед трудностями, изучая тайны Вселенной."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Детская биография астрофизика Стивена Хокинга из серии «Уроки из жизни»."
+      ],
+      "genres": [
+        "Биографии и мемуары",
+        "Познавательная литература для детей"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Детская биография астрофизика Стивена Хокинга из серии «Уроки из жизни».",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-b5550483ee9e": {
+      "identity": {
+        "title": "Твоя волшебная сила. 40 ритуалов, чтобы наполнить жизнь чудесами",
+        "author": "Ариэль Косби",
+        "isbn": "978-5-00169-780-0",
+        "annotation": "Уютная иллюстрированная книга для детей и подростков с 40 добрыми творческими ритуалами и практиками осознанности: как замечать красоту природы, верить в себя, дружить, справляться с тревогой и наполнять каждый день маленькими чудесами."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Иллюстрированная книга с 40 творческими ритуалами и практиками осознанности для детей и подростков."
+      ],
+      "genres": [
+        "Эмоции и общение",
+        "Творчество и хобби"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Иллюстрированная книга с 40 творческими ритуалами и практиками осознанности для детей и подростков.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-af5880be39d5": {
+      "identity": {
+        "title": "Мяукис. Каникулы у бабушки-колдуньи",
+        "author": "Альба де Эван, Ксабье Домингес",
+        "isbn": "978-5-00252-332-0",
+        "annotation": "Очаровательный детский комикс с иллюстрациями Паулы Чешир о приключениях чёрного ведьминого котёнка Мяукиса. Во время каникул у бабушки-колдуньи его ждут весёлые магические проделки, тайны и новые друзья."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Детский волшебный комикс о ведьмином котёнке Мяукисе на каникулах."
+      ],
+      "genres": [
+        "Комиксы и манга",
+        "Фэнтези",
+        "Истории о животных"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Детский волшебный комикс о ведьмином котёнке Мяукисе на каникулах.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-8e7c646d234f": {
+      "identity": {
+        "title": "Порри Гаттер. Личное дело Мергионы, или Четыре чёртовы дюжины",
+        "author": "Андрей Жвалевский, Игорь Мытько",
+        "isbn": "5-94117-046-7",
+        "annotation": "Вторая книга юмористической фэнтези-пародии о Порри Гаттере и его друзьях. На этот раз в центре головокружительных и смешных приключений оказывается Мергиона, которой предстоит распутать клубок магических интриг и неожиданных событий."
+      },
+      "reader_age_groups": [
+        "11–14 лет",
+        "15–17 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Юмористическая фэнтези-пародия из цикла о Порри Гаттере для подростков и молодёжи."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Юмор и сатира",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Юмористическая фэнтези-пародия из цикла о Порри Гаттере для подростков и молодёжи.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-7af36c343cb8": {
+      "identity": {
+        "title": "Таинственный остров",
+        "author": "Жюль Верн",
+        "isbn": "978-5-389-06318-1",
+        "annotation": "Знаменитый приключенческий роман Жюля Верна о пяти смельчаках, бежавших на воздушном шаре из осаждённого Ричмонда и оказавшихся на необитаемом острове в Тихом океане. Благодаря знаниям, изобретательности и дружбе герои обживают остров и сталкиваются с его главной тайной — невидимым покровителем капитаном Немо."
+      },
+      "reader_age_groups": [
+        "11–14 лет",
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Классический приключенческий роман Жюля Верна о выживании и изобретательности на необитаемом острове."
+      ],
+      "genres": [
+        "Приключения",
+        "Научная фантастика"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Классический приключенческий роман Жюля Верна о выживании и изобретательности на необитаемом острове.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-bdaca37e4175": {
+      "identity": {
+        "title": "Шедевр",
+        "author": "Элис Броуч",
+        "isbn": "978-5-4370-0353-4",
+        "annotation": "Захватывающий детский арт-детектив с иллюстрациями Келли Мёрфи о необычной дружбе одиннадцатилетнего мальчика Джеймса и крошечного жука Марвина, который умеет рисовать пером и тушью настоящие миниатюрные шедевры. Когда в музее Метрополитен готовят похищение рисунка Дюрера, друзьям предстоит проявить смелость и смекалку."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Детский арт-детектив о дружбе мальчика и жука-художника в музее Метрополитен."
+      ],
+      "genres": [
+        "Детектив",
+        "Детская проза",
+        "Искусство и культура"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Детский арт-детектив о дружбе мальчика и жука-художника в музее Метрополитен.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-fd129d430604": {
+      "identity": {
+        "title": "Дневник кота-убийцы. Все истории",
+        "author": "Энн Файн",
+        "isbn": "978-5-00167-394-1",
+        "annotation": "Полный сборник уморительных историй о коте Таффи, рассказанных от его собственного лица. Таффи не понимает, почему хозяева так переживают из-за принесённых им «трофеев», и с неподражаемым сарказмом комментирует жизнь своей семьи."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сборник ироничных историй от лица кота Таффи для младших и средних школьников."
+      ],
+      "genres": [
+        "Юмор и сатира",
+        "Истории о животных",
+        "Детская проза"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сборник ироничных историй от лица кота Таффи для младших и средних школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-fa8ab067ca78": {
+      "identity": {
+        "title": "Дом П",
+        "author": "Юлия Кузнецова",
+        "isbn": "978-5-00083-745-0",
+        "annotation": "Трогательная и одновременно весёлая семейная повесть о бабушке Жене, которая тайком увлекается боксом и больше всего боится огорчить близких. Когда сын решает отправить её «отдохнуть» в дом престарелых («Дом П»), всей семье предстоит научиться честно говорить о своих чувствах и слышать друг друга."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Трогательная семейная повесть о бабушке, честности и отношениях в семье."
+      ],
+      "genres": [
+        "Детская проза",
+        "Семейная проза",
+        "Юмор и сатира"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Трогательная семейная повесть о бабушке, честности и отношениях в семье.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-aa5a839cb759": {
+      "identity": {
+        "title": "Помощник библиотекаря № 113",
+        "author": "Стюарт Уилсон",
+        "isbn": "978-5-00250-078-9",
+        "annotation": "Увлекательное фэнтези о подростке Оливере, который устраивается на работу помощником в загадочную и огромную библиотеку, полную скрытых комнат, старинных тайн и живой магии книг. Вскоре ему предстоит расследовать исчезновение и защитить саму библиотеку."
+      },
+      "reader_age_groups": [
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Подростковое фэнтези-расследование о тайнах огромной волшебной библиотеки."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Приключения",
+        "Детектив"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Подростковое фэнтези-расследование о тайнах огромной волшебной библиотеки.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-4d22f16700d5": {
+      "identity": {
+        "title": "Уроков не будет!",
+        "author": "Виктория Ледерман",
+        "isbn": "978-5-00083-669-9",
+        "annotation": "Сборник весёлых и жизненных школьных рассказов о младшеклассниках: про первую дружбу, смешные недоразумения, мечты о том, чтобы уроки отменили, и важные маленькие победы, с которых начинается взросление."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сборник весёлых школьных рассказов о младшеклассниках."
+      ],
+      "genres": [
+        "Детская проза",
+        "Рассказы и повести",
+        "Юмор и сатира"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сборник весёлых школьных рассказов о младшеклассниках.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-725d6f94a5d6": {
+      "identity": {
+        "title": "Волшебные миры Гарри Поттера. Собрание мифов, легенд, удивительных фактов",
+        "author": "Дэвид Колберт",
+        "isbn": "5-353-00787-5",
+        "annotation": "Познавательный путеводитель по мифологическим, историческим и литературным истокам вселенной Гарри Поттера. Дэвид Колберт рассказывает о реальных средневековых алхимиках, древних легендах, фантастических существах и происхождении заклинаний, вдохновивших книги о юном волшебнике."
+      },
+      "reader_age_groups": [
+        "11–14 лет",
+        "15–17 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Путеводитель по мифологическим и историческим истокам вселенной Гарри Поттера."
+      ],
+      "genres": [
+        "Познавательная литература для детей",
+        "Мифы и легенды",
+        "Искусство и культура"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Путеводитель по мифологическим и историческим истокам вселенной Гарри Поттера.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-08a4c3523d57": {
+      "identity": {
+        "title": "Истинное волшебство. Дар Кощея",
+        "author": "Наталья Способина",
+        "isbn": "978-5-00214-064-0",
+        "annotation": "Первая книга славянского Young Adult фэнтези «Истинное волшебство». Юная героиня сталкивается с древней магией, тайной дара Кощея и опасными интригами, где цена ошибки — судьба целого мира и её собственное сердце."
+      },
+      "reader_age_groups": [
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Славянское Young Adult фэнтези о древней магии и даре Кощея для старших подростков и взрослых."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Подростковая проза",
+        "Любовная проза"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Славянское Young Adult фэнтези о древней магии и даре Кощея для старших подростков и взрослых.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-a32246c310a4": {
+      "identity": {
+        "title": "Приключения Пети и Волка. Дело об исчезнувшем Лукоморье",
+        "author": "Александра Калинина, Дмитрий Севастьянов",
+        "isbn": "978-5-17-159631-6",
+        "annotation": "Весёлая сказочно-детективная история по мотивам популярного мультсериала Алексея Лебедева. Школьник Петя и его необычный друг Волк отправляются расследовать загадочное исчезновение Лукоморья, встречаясь со знакомыми героями русских сказок в самых неожиданных ситуациях."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сказочно-детективная история по мотивам мультсериала о Пете и Волке для младших школьников."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Детектив",
+        "Юмор и сатира"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сказочно-детективная история по мотивам мультсериала о Пете и Волке для младших школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-a3c5519b63f4": {
+      "identity": {
+        "title": "Приключения Пети и Волка. Дело о Коте Баюне",
+        "author": "Ксения Кокорева",
+        "isbn": "978-5-17-159632-3",
+        "annotation": "Новое расследование школьника Пети и волшебного Волка из серии по мотивам мультсериала. На этот раз героям предстоит разобраться с загадочным делом о Коте Баюне и помочь сказочным персонажам, не растеряв чувства юмора."
+      },
+      "reader_age_groups": [
+        "7–10 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сказочно-детективное расследование Пети и Волка о Коте Баюне для младших школьников."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Детектив",
+        "Юмор и сатира"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сказочно-детективное расследование Пети и Волка о Коте Баюне для младших школьников.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-3148955f0168": {
+      "identity": {
+        "title": "Ночные тетради",
+        "author": "Дж. Э. Уайт",
+        "isbn": "978-5-04-096598-4",
+        "annotation": "Мрачно-увлекательная фэнтези-история о мальчике Алексе, который обожает сочинять страшные сказки. Попав в плен к коварной ведьме Наташе в заколдованной квартире, Алекс вынужден каждый вечер рассказывать ей новую страшную историю, чтобы выжить и найти путь на свободу."
+      },
+      "reader_age_groups": [
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Мрачное подростковое фэнтези о мальчике, сочиняющем страшные сказки в плену у ведьмы."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Ужасы и мистика"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Мрачное подростковое фэнтези о мальчике, сочиняющем страшные сказки в плену у ведьмы.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-69e4ede8da63": {
+      "identity": {
+        "title": "Девочка, которая не видела снов",
+        "author": "Сара Бет Дёрст",
+        "isbn": "978-5-04-103207-4",
+        "annotation": "Волшебная подростковая история о двенадцатилетней Софи, чьи родители держат тайную лавку снов под книжным магазином. Сама Софи снов не видит, но когда родители исчезают, а на волю вырываются ожившие кошмары, именно ей приходится спасать семью и раскрыть собственный необычный дар."
+      },
+      "reader_age_groups": [
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Волшебная подростковая история о тайной лавке снов и спасении семьи."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Волшебная подростковая история о тайной лавке снов и спасении семьи.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-56c397b29d0d": {
+      "identity": {
+        "title": "Дана Мэллори и дом оживших теней",
+        "author": "Клаудия Ромес",
+        "isbn": "978-5-04-104505-0",
+        "annotation": "Атмосферное мистическое фэнтези о Дане Мэллори, которая оказывается в загадочном старинном поместье, полном секретов, оживших теней и ловушек. Чтобы выбраться и разгадать тайну дома, героине предстоит проявить храбрость и узнать правду о прошлом."
+      },
+      "reader_age_groups": [
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Мистическое подростковое фэнтези о тайнах старинного поместья и оживших тенях."
+      ],
+      "genres": [
+        "Фэнтези",
+        "Ужасы и мистика",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Мистическое подростковое фэнтези о тайнах старинного поместья и оживших тенях.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-0e1d8b12a892": {
+      "identity": {
+        "title": "Календарь ма(й)я",
+        "author": "Виктория Ледерман",
+        "isbn": "978-5-00083-833-4",
+        "annotation": "Фантастическая повесть о трёх шестиклассниках — Глебе, Юре и Лене, которые после школьной экскурсии на археологические раскопки начинают проживать время в обратном порядке: из мая обратно в апрель. Чтобы остановить ход времени вспять, ребятам придётся объединиться и научиться доверять друг другу."
+      },
+      "reader_age_groups": [
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Фантастическая повесть о шестиклассниках, проживающих дни в обратном порядке."
+      ],
+      "genres": [
+        "Научная фантастика",
+        "Подростковая проза",
+        "Приключения"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Фантастическая повесть о шестиклассниках, проживающих дни в обратном порядке.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-ba5ead427f77": {
+      "identity": {
+        "title": "Танатонавты",
+        "author": "Бернар Вербер",
+        "isbn": "",
+        "annotation": "Фантастический роман о смельчаках, которые открывают способ исследовать мир после смерти. Их путешествия превращаются в освоение неведомого пространства и вызывают соперничество религиозных конфессий."
+      },
+      "reader_age_groups": [
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Философско-фантастический роман Бернара Вербера об исследовании посмертного мира для старших подростков и взрослых."
+      ],
+      "genres": [
+        "Научная фантастика",
+        "Философская проза"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Философско-фантастический роман Бернара Вербера об исследовании посмертного мира для старших подростков и взрослых.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "work_only",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-8cda91d82a36": {
+      "identity": {
+        "title": "Доктор Живаго",
+        "author": "Борис Леонидович Пастернак",
+        "isbn": "978-5-17-088220-5",
+        "annotation": "Роман о судьбе врача и поэта Юрия Живаго на фоне революции и Гражданской войны. Исторические потрясения переплетаются с любовью, семейной жизнью и размышлениями о свободе, творчестве и нравственном выборе."
+      },
+      "reader_age_groups": [
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Классический историко-психологический роман Бориса Пастернака о судьбе врача и поэта на фоне революции."
+      ],
+      "genres": [
+        "Историческая проза",
+        "Социальная и психологическая проза"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Классический историко-психологический роман Бориса Пастернака о судьбе врача и поэта на фоне революции.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-2126481d0bc7": {
+      "identity": {
+        "title": "Моя Лола. Записки мать-и-мачехи",
+        "author": "Наталья Ремиш",
+        "isbn": "978-5-00195-499-6",
+        "annotation": "Личная история Натальи Ремиш об отношениях с падчерицей: от первых трудностей совместной жизни до принятия и близости. Книга о взрослении детей, чувствах родителей и поиске доверия в семье."
+      },
+      "reader_age_groups": [
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Личная книга Натальи Ремиш об отношениях с падчерицей, взрослении детей и доверии в семье."
+      ],
+      "genres": [
+        "Воспитание и родительство",
+        "Биографии и мемуары",
+        "Психология"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Личная книга Натальи Ремиш об отношениях с падчерицей, взрослении детей и доверии в семье.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-bf35a39e216f": {
+      "identity": {
+        "title": "Испанско-русский русско-испанский визуальный мини-словарь",
+        "author": "",
+        "isbn": "978-5-699-71468-1",
+        "annotation": "Двуязычный визуальный мини-словарь: 13 500 слов и 5 500 иллюстраций в 18 тематических разделах. Подписи на испанском и русском языках помогают находить перевод и запоминать лексику по изображениям."
+      },
+      "reader_age_groups": [
+        "11–14 лет",
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Двуязычный испанско-русский визуальный словарь с иллюстрациями для изучающих язык."
+      ],
+      "genres": [
+        "Языки и учебные пособия",
+        "Изучение испанского языка",
+        "Словари"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Двуязычный испанско-русский визуальный словарь с иллюстрациями для изучающих язык.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-6ccddd40efe6": {
+      "identity": {
+        "title": "Испанская грамматика за один месяц. Базовый курс",
+        "author": "С. А. Матвеев",
+        "isbn": "978-5-17-085714-2",
+        "annotation": "Справочник по основам испанской грамматики для самостоятельного изучения. Включает основные грамматические правила, формы неправильных глаголов и полезные приложения; материал представлен в таблицах."
+      },
+      "reader_age_groups": [
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Справочник и базовый курс испанской грамматики для самостоятельного изучения."
+      ],
+      "genres": [
+        "Языки и учебные пособия",
+        "Изучение испанского языка"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Справочник и базовый курс испанской грамматики для самостоятельного изучения.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-c23a3f64f5f8": {
+      "identity": {
+        "title": "Смерть в Венеции",
+        "author": "Томас Манн",
+        "isbn": "978-5-17-105428-1",
+        "annotation": "Сборник малой прозы Томаса Манна разных периодов творчества, включая повесть «Смерть в Венеции». Любовь, разочарование, ожидание чуда и утрата иллюзий раскрываются через тонкие психологические наблюдения и выразительный язык."
+      },
+      "reader_age_groups": [
+        "16–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сборник психологической малой прозы Томаса Манна, включая повесть «Смерть в Венеции»."
+      ],
+      "genres": [
+        "Социальная и психологическая проза",
+        "Рассказы и повести",
+        "Философская проза"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сборник психологической малой прозы Томаса Манна, включая повесть «Смерть в Венеции».",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-dca9b2cc73fb": {
+      "identity": {
+        "title": "Трест, который лопнул",
+        "author": "О. Генри",
+        "isbn": "978-5-389-20167-5",
+        "annotation": "Сборник юмористической прозы О. Генри: истории о Джеффе Питерсе и Энди Таккере и пять авторских сборников — «Четыре миллиона», «Сердце Запада», «Голос Большого Города», «Деловые люди» и «Коловращение». В книгу включены иллюстрации Григория Филипповского."
+      },
+      "reader_age_groups": [
+        "15–17 лет",
+        "Взрослые"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Сборник иронических и сатирических новелл О. Генри для старших подростков и взрослых."
+      ],
+      "genres": [
+        "Рассказы и повести",
+        "Юмор и сатира"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Сборник иронических и сатирических новелл О. Генри для старших подростков и взрослых.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
+    },
+    "b-50a91e3779aa": {
+      "identity": {
+        "title": "Я воспитываю папу",
+        "author": "Барановский, Михаил",
+        "isbn": "978-5-906899-10-1",
+        "annotation": "Скажу вам по большому секрету: чем старше я становлюсь, тем больше чувствую себя ребёнком. Иногда мне кажется, что все мои знакомые намного старше меня. Не знаю, что должно произойти, чтобы кто-то из них сморозил явную глупость или не знал, как нужно поступить в той или иной ситуации. Я же говорю глупости постоянно. И почти никогда не знаю, как правильно поступить. Короче, со взрослыми мне бывает сложно. Так что я решил завести себе ребёночка, чтобы не чувствовать себя круглым дураком. Ни один взрослый не станет ждать от меня никаких советов, никто из них не захочет прислушиваться к моему мнению и беседовать о том, что интересно мне, а не им. Другое дело – собственный мальчик. На его фоне я – воплощение мудрости и ходячая энциклопедия. Ему – десять. Мне – немного за сорок. Мы отлично ладим и разговариваем на разные темы. Я стараюсь проводить с ним больше времени, пока он окончательно не повзрослел, а я совсем не впал в детство."
+      },
+      "reader_age_groups": [
+        "7–10 лет",
+        "11–14 лет"
+      ],
+      "reader_age_status": "editorial_recommendation",
+      "reader_age_basis": [
+        "Ироничная семейная книга Михаила Барановского о весёлых диалогах и приключениях ребёнка с папой."
+      ],
+      "genres": [
+        "Детская проза",
+        "Юмор и сатира",
+        "Семейная проза"
+      ],
+      "genre_status": "editorial_review",
+      "genre_basis": "Ироничная семейная книга Михаила Барановского о весёлых диалогах и приключениях ребёнка с папой.",
+      "edition_age_ratings": [],
+      "edition_rating_status": "unknown",
+      "edition_rating_sources": [],
+      "reader_age_sources": [],
+      "genre_sources": [],
+      "external_match": "edition",
+      "sources": [],
+      "research_sources": [],
+      "research_scope": "work_or_series_reference",
+      "editorial_note": "",
+      "classification_review_date": "2026-12-09"
     }
   }
 }
