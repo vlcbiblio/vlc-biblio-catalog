@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/new-year.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/new-year.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/events.html</loc></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/events-archive.html</loc></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/privacy.html</loc></url>
@@ -12,6 +12,41 @@
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/new-year.html</loc></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/privacy.html</loc></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/barcelona/legal.html</loc></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-08a4c3523d57.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-0e1d8b12a892.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-167a33d2d036.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-24ba3e1e86bf.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-3148955f0168.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-4d22f16700d5.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-56c397b29d0d.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-56dd00940d5d.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-6628e9ae826f.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-69e4ede8da63.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-6e9459c45a5d.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-70086e4b9f97.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-725d6f94a5d6.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-7af36c343cb8.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-8922b2b00c27.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-8e7c646d234f.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-95680b4719bd.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-a32246c310a4.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-a3c5519b63f4.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-a607cf45ec58.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-aa5a839cb759.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-aa80f9848beb.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-af5880be39d5.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-b1037ee2bc97.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-b16f6d199d43.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-b5550483ee9e.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-bdaca37e4175.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-c3ecdea02804.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-d2a79c601026.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-dd78a0ea468a.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-e0983acf8122.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-f45870b8e47f.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-fa8ab067ca78.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-fd129d430604.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-05659f876eb7.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-ba5ead427f77.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-8cda91d82a36.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vlcbiblio.github.io/vlc-biblio-catalog/books/b-2126481d0bc7.html</loc><lastmod>2026-12-05</lastmod></url>

@@ -1,5 +1,16 @@
 {
   "covers": {
+    "http://fantasy-worlds.org/img/preview/29/2982.jpg": {
+      "sourceBytes": 14992,
+      "variants": [
+        {
+          "bytes": 13604,
+          "height": 325,
+          "src": "./assets/covers/optimized/cefc5f765e0c6dfdc6be-200.webp",
+          "width": 200
+        }
+      ]
+    },
     "https://basket-01.wbbasket.ru/vol111/part11100/11100301/images/big/1.webp": {
       "sourceBytes": 120900,
       "variants": [
@@ -1801,6 +1812,91 @@
         }
       ]
     },
+    "https://cdn.ast.ru/v2/ASE000000000720728/COVER/cover1__w410.jpg": {
+      "sourceBytes": 55633,
+      "variants": [
+        {
+          "bytes": 40952,
+          "height": 360,
+          "src": "./assets/covers/optimized/0a7c61acc84ab79f7986-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 53612,
+          "height": 410,
+          "src": "./assets/covers/optimized/8dcd4e59b73edfdec37b-410.webp",
+          "width": 410
+        }
+      ]
+    },
+    "https://cdn.ast.ru/v2/ASE000000000832225/COVER/cover1__w410.jpg": {
+      "sourceBytes": 47763,
+      "variants": [
+        {
+          "bytes": 25718,
+          "height": 563,
+          "src": "./assets/covers/optimized/8a24ae3b4526284fb6de-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 31724,
+          "height": 641,
+          "src": "./assets/covers/optimized/53f6ff6a1a1ca0f5aeb0-410.webp",
+          "width": 410
+        }
+      ]
+    },
+    "https://cdn.ast.ru/v2/ASE000000000876184/COVER/cover1__w410.jpg": {
+      "sourceBytes": 52275,
+      "variants": [
+        {
+          "bytes": 31226,
+          "height": 518,
+          "src": "./assets/covers/optimized/f33f40c0ceaff042cdbb-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 37796,
+          "height": 590,
+          "src": "./assets/covers/optimized/7b5471438c852adf16c1-410.webp",
+          "width": 410
+        }
+      ]
+    },
+    "https://cdn.ast.ru/v2/ASE000000000876185/COVER/cover1__w410.jpg": {
+      "sourceBytes": 53851,
+      "variants": [
+        {
+          "bytes": 32058,
+          "height": 511,
+          "src": "./assets/covers/optimized/a010488ff59681e69716-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 39378,
+          "height": 582,
+          "src": "./assets/covers/optimized/2806b9cdf93197e6f72a-410.webp",
+          "width": 410
+        }
+      ]
+    },
+    "https://cdn.ast.ru/v2/ASE000000000881379/COVER/cover1__w410.jpg": {
+      "sourceBytes": 58441,
+      "variants": [
+        {
+          "bytes": 36422,
+          "height": 472,
+          "src": "./assets/covers/optimized/2048de80c669c894740f-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 48748,
+          "height": 536,
+          "src": "./assets/covers/optimized/e4dad75048f64dea1b9a-409.webp",
+          "width": 409
+        }
+      ]
+    },
     "https://cdn.azbooka.ru/cv/w1100/2b0d3151-9254-4d1c-b7b1-9da8fee19b0c.jpg": {
       "sourceBytes": 850425,
       "variants": [
@@ -1814,6 +1910,23 @@
           "bytes": 169496,
           "height": 938,
           "src": "./assets/covers/optimized/d463533d41aadf914299-720.webp",
+          "width": 720
+        }
+      ]
+    },
+    "https://cdn.azbooka.ru/cv/w1100/4518a6d1-5c57-4680-8d36-25762530f5cc.jpg": {
+      "sourceBytes": 588004,
+      "variants": [
+        {
+          "bytes": 25958,
+          "height": 543,
+          "src": "./assets/covers/optimized/569b1d929dca2d2c3fb0-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 79348,
+          "height": 1087,
+          "src": "./assets/covers/optimized/bb226a1b307083a2e57c-720.webp",
           "width": 720
         }
       ]
@@ -1835,6 +1948,57 @@
         }
       ]
     },
+    "https://cdn.eksmo.ru/v2/ITD000000000311056/COVER/cover1__w820.jpg": {
+      "sourceBytes": 235774,
+      "variants": [
+        {
+          "bytes": 21384,
+          "height": 491,
+          "src": "./assets/covers/optimized/08fb21a26e2fba72ebbe-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 35624,
+          "height": 737,
+          "src": "./assets/covers/optimized/1badd6740ece7b9c9242-540.webp",
+          "width": 540
+        }
+      ]
+    },
+    "https://cdn.eksmo.ru/v2/ITD000000000896679/COVER/cover1__w820.jpg": {
+      "sourceBytes": 217120,
+      "variants": [
+        {
+          "bytes": 46946,
+          "height": 541,
+          "src": "./assets/covers/optimized/963f55f9176854856091-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 143294,
+          "height": 1082,
+          "src": "./assets/covers/optimized/866e4cbdbdd174601ae1-720.webp",
+          "width": 720
+        }
+      ]
+    },
+    "https://cdn.eksmo.ru/v2/ITD000000000918454/COVER/cover1__w820.jpg": {
+      "sourceBytes": 98304,
+      "variants": [
+        {
+          "bytes": 22066,
+          "height": 537,
+          "src": "./assets/covers/optimized/431cec1e8c05fed93b3d-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 56408,
+          "height": 1075,
+          "src": "./assets/covers/optimized/839971174dd32afcdfe9-720.webp",
+          "width": 720
+        }
+      ]
+    },
     "https://cdn.eksmo.ru/v2/ITD000000000951317/COVER/cover1__w820.jpg": {
       "sourceBytes": 183412,
       "variants": [
@@ -1852,6 +2016,40 @@
         }
       ]
     },
+    "https://cdn.eksmo.ru/v2/ITD000000000986088/COVER/cover1__w820.jpg": {
+      "sourceBytes": 171606,
+      "variants": [
+        {
+          "bytes": 32900,
+          "height": 545,
+          "src": "./assets/covers/optimized/ffba088b47a8704dd322-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 104740,
+          "height": 1090,
+          "src": "./assets/covers/optimized/af1a489bc55975017da2-720.webp",
+          "width": 720
+        }
+      ]
+    },
+    "https://cdn.eksmo.ru/v2/ITD000000001075252/COVER/cover1__w820.jpg": {
+      "sourceBytes": 173371,
+      "variants": [
+        {
+          "bytes": 34722,
+          "height": 482,
+          "src": "./assets/covers/optimized/ae1fc76617b335c5b1e7-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 109926,
+          "height": 964,
+          "src": "./assets/covers/optimized/aa3c924af600d291cfb2-720.webp",
+          "width": 720
+        }
+      ]
+    },
     "https://cdn.eksmo.ru/v2/ITD000000001126869/COVER/cover1__w820.jpg": {
       "sourceBytes": 201871,
       "variants": [
@@ -1865,6 +2063,40 @@
           "bytes": 137048,
           "height": 947,
           "src": "./assets/covers/optimized/19ec17229be80219687c-720.webp",
+          "width": 720
+        }
+      ]
+    },
+    "https://cdn.eksmo.ru/v2/ITD000000001319477/COVER/cover1__w820.jpg": {
+      "sourceBytes": 178940,
+      "variants": [
+        {
+          "bytes": 37482,
+          "height": 473,
+          "src": "./assets/covers/optimized/4fc9fa1934581c84cc94-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 112798,
+          "height": 947,
+          "src": "./assets/covers/optimized/8f1b94b591952f278b58-720.webp",
+          "width": 720
+        }
+      ]
+    },
+    "https://cdn.eksmo.ru/v2/ITD000000001429520/COVER/cover1__w820.jpg": {
+      "sourceBytes": 160448,
+      "variants": [
+        {
+          "bytes": 38652,
+          "height": 482,
+          "src": "./assets/covers/optimized/ab7e540f9fc22edd8681-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 99298,
+          "height": 964,
+          "src": "./assets/covers/optimized/250c3358b8ee35a36dc3-720.webp",
           "width": 720
         }
       ]
@@ -2174,6 +2406,17 @@
         }
       ]
     },
+    "https://fantlab.ru/images/editions/big/183082": {
+      "sourceBytes": 44137,
+      "variants": [
+        {
+          "bytes": 13298,
+          "height": 260,
+          "src": "./assets/covers/optimized/7159ab6b38810a49fb0a-200.webp",
+          "width": 200
+        }
+      ]
+    },
     "https://fantlab.ru/images/editions/big/20285?r=1492543172": {
       "sourceBytes": 51197,
       "variants": [
@@ -2376,6 +2619,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/1028531/cover.jpg/484-0": {
+      "sourceBytes": 36056,
+      "variants": [
+        {
+          "bytes": 28880,
+          "height": 547,
+          "src": "./assets/covers/optimized/8f6e584c226ceb7a7e31-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 39112,
+          "height": 735,
+          "src": "./assets/covers/optimized/8532164c71ebdd9af953-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/117342/cover.jpg/484-0": {
       "sourceBytes": 49572,
       "variants": [
@@ -2457,6 +2717,23 @@
           "bytes": 31330,
           "height": 601,
           "src": "./assets/covers/optimized/063f194805fa4dd9dc63-484.webp",
+          "width": 484
+        }
+      ]
+    },
+    "https://imo10.labirint.ru/books/286506/cover.jpg/484-0": {
+      "sourceBytes": 30012,
+      "variants": [
+        {
+          "bytes": 22642,
+          "height": 544,
+          "src": "./assets/covers/optimized/712fc67da8fcf5ba3304-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 31636,
+          "height": 732,
+          "src": "./assets/covers/optimized/7d4df86f35bea432ae13-484.webp",
           "width": 484
         }
       ]
@@ -2563,6 +2840,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/445938/cover.jpg/484-0": {
+      "sourceBytes": 44934,
+      "variants": [
+        {
+          "bytes": 35526,
+          "height": 553,
+          "src": "./assets/covers/optimized/9aa6a50a95b608d015c2-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 49748,
+          "height": 744,
+          "src": "./assets/covers/optimized/96bc2af13c519f4a8f92-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/457915/cover.jpg/484-0": {
       "sourceBytes": 19958,
       "variants": [
@@ -2661,6 +2955,23 @@
           "bytes": 37342,
           "height": 761,
           "src": "./assets/covers/optimized/84ab26b5c8d150032b52-484.webp",
+          "width": 484
+        }
+      ]
+    },
+    "https://imo10.labirint.ru/books/493303/cover.jpg/484-0": {
+      "sourceBytes": 8864,
+      "variants": [
+        {
+          "bytes": 7472,
+          "height": 286,
+          "src": "./assets/covers/optimized/5d7a4352a10008ea98a8-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 9644,
+          "height": 384,
+          "src": "./assets/covers/optimized/1aa5c7e151abf4fdf7bb-484.webp",
           "width": 484
         }
       ]
@@ -2869,6 +3180,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/583564/cover.jpg/484-0": {
+      "sourceBytes": 24984,
+      "variants": [
+        {
+          "bytes": 20634,
+          "height": 522,
+          "src": "./assets/covers/optimized/bbd0445be7086b7d8ea5-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 26890,
+          "height": 702,
+          "src": "./assets/covers/optimized/aa7fcba9a00982e168f2-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/585825/cover.jpg/484-0": {
       "sourceBytes": 21454,
       "variants": [
@@ -2916,6 +3244,23 @@
           "bytes": 30926,
           "height": 755,
           "src": "./assets/covers/optimized/b58f8d39fd11ae89e4b8-484.webp",
+          "width": 484
+        }
+      ]
+    },
+    "https://imo10.labirint.ru/books/598193/cover.jpg/484-0": {
+      "sourceBytes": 39806,
+      "variants": [
+        {
+          "bytes": 30890,
+          "height": 536,
+          "src": "./assets/covers/optimized/1b47ecd3b74b4171fb99-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 42738,
+          "height": 720,
+          "src": "./assets/covers/optimized/e3d6b13489ad5a669627-484.webp",
           "width": 484
         }
       ]
@@ -3260,6 +3605,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/662120/cover.jpg/484-0": {
+      "sourceBytes": 28934,
+      "variants": [
+        {
+          "bytes": 23470,
+          "height": 481,
+          "src": "./assets/covers/optimized/31da844bcb6ce0b63db6-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 31162,
+          "height": 647,
+          "src": "./assets/covers/optimized/e54b68c2b195c102fe3f-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/668015/cover.jpg/484-0": {
       "sourceBytes": 50286,
       "variants": [
@@ -3324,6 +3686,23 @@
           "bytes": 48892,
           "height": 620,
           "src": "./assets/covers/optimized/5db363a3717ab23beb21-484.webp",
+          "width": 484
+        }
+      ]
+    },
+    "https://imo10.labirint.ru/books/678231/cover.jpg/484-0": {
+      "sourceBytes": 22786,
+      "variants": [
+        {
+          "bytes": 18424,
+          "height": 501,
+          "src": "./assets/covers/optimized/c8f2f59beda173a7d2f6-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 24560,
+          "height": 674,
+          "src": "./assets/covers/optimized/e93654d05d45168b94af-484.webp",
           "width": 484
         }
       ]
@@ -3583,6 +3962,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/758977/cover.jpg/484-0": {
+      "sourceBytes": 47824,
+      "variants": [
+        {
+          "bytes": 35574,
+          "height": 454,
+          "src": "./assets/covers/optimized/3d9f49682de210979316-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 52974,
+          "height": 611,
+          "src": "./assets/covers/optimized/ec870461a22e2d543b6e-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/758978/cover.jpg/484-0": {
       "sourceBytes": 38234,
       "variants": [
@@ -3753,6 +4149,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/811985/cover.jpg/484-0": {
+      "sourceBytes": 37574,
+      "variants": [
+        {
+          "bytes": 29958,
+          "height": 524,
+          "src": "./assets/covers/optimized/bcd2d766e0a8d63ae694-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 41306,
+          "height": 704,
+          "src": "./assets/covers/optimized/00bab5b48d391b2cd08b-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/813602/cover.jpg/484-0": {
       "sourceBytes": 53740,
       "variants": [
@@ -3800,6 +4213,23 @@
           "bytes": 35722,
           "height": 763,
           "src": "./assets/covers/optimized/786273ceab0e0a4b53df-484.webp",
+          "width": 484
+        }
+      ]
+    },
+    "https://imo10.labirint.ru/books/843844/cover.jpg/484-0": {
+      "sourceBytes": 31780,
+      "variants": [
+        {
+          "bytes": 25802,
+          "height": 408,
+          "src": "./assets/covers/optimized/566b3d3ba7bfc51cfffb-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 34540,
+          "height": 548,
+          "src": "./assets/covers/optimized/62358b99c4712b07e7b8-484.webp",
           "width": 484
         }
       ]
@@ -4161,6 +4591,23 @@
         }
       ]
     },
+    "https://imo10.labirint.ru/books/946804/cover.jpg/484-0": {
+      "sourceBytes": 54820,
+      "variants": [
+        {
+          "bytes": 42842,
+          "height": 566,
+          "src": "./assets/covers/optimized/f1711d5d4ec79cb93a6b-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 59780,
+          "height": 761,
+          "src": "./assets/covers/optimized/e90f02c14ec38cdaac62-484.webp",
+          "width": 484
+        }
+      ]
+    },
     "https://imo10.labirint.ru/books/946897/cover.jpg/484-0": {
       "sourceBytes": 39862,
       "variants": [
@@ -4359,6 +4806,28 @@
         }
       ]
     },
+    "https://kniga.lv/_img/product/100/8/35/1748256369/w320_h468_cover_q70.webp": {
+      "sourceBytes": 24404,
+      "variants": [
+        {
+          "bytes": 27656,
+          "height": 468,
+          "src": "./assets/covers/optimized/00ace149ca8191cd97fd-320.webp",
+          "width": 320
+        }
+      ]
+    },
+    "https://kniga.lv/_img/product/106/5/48/1757667002/w320_h437_cover_q70.webp": {
+      "sourceBytes": 20840,
+      "variants": [
+        {
+          "bytes": 23542,
+          "height": 437,
+          "src": "./assets/covers/optimized/193b044bac00084d55ca-320.webp",
+          "width": 320
+        }
+      ]
+    },
     "https://kniga.lv/_img/product/117/9/85/1774513509/w320_h505_cover_q70.webp": {
       "sourceBytes": 14358,
       "variants": [
@@ -4388,6 +4857,28 @@
           "bytes": 9000,
           "height": 461,
           "src": "./assets/covers/optimized/698355a8228b910e3df5-320.webp",
+          "width": 320
+        }
+      ]
+    },
+    "https://kniga.lv/_img/product/18/4/55/1770202624/w320_h486_cover_q70.webp": {
+      "sourceBytes": 36082,
+      "variants": [
+        {
+          "bytes": 41404,
+          "height": 486,
+          "src": "./assets/covers/optimized/d5ea227ca98d5896da8c-320.webp",
+          "width": 320
+        }
+      ]
+    },
+    "https://kniga.lv/_img/product/2/8/70/1739869776/w320_h515_cover_q70.webp": {
+      "sourceBytes": 36220,
+      "variants": [
+        {
+          "bytes": 41236,
+          "height": 515,
+          "src": "./assets/covers/optimized/dbb301671a0ef7578f93-320.webp",
           "width": 320
         }
       ]
@@ -4425,6 +4916,17 @@
         }
       ]
     },
+    "https://kniga.lv/_img/product/37/1/16/1781687819/w320_h494_cover_q70.webp": {
+      "sourceBytes": 13848,
+      "variants": [
+        {
+          "bytes": 15670,
+          "height": 494,
+          "src": "./assets/covers/optimized/11c3fdba5312f27aff3a-320.webp",
+          "width": 320
+        }
+      ]
+    },
     "https://kniga.lv/_img/product/50/1/72/1717521465/w320_h340_cover_q70.webp": {
       "sourceBytes": 17372,
       "variants": [
@@ -4432,6 +4934,17 @@
           "bytes": 19464,
           "height": 340,
           "src": "./assets/covers/optimized/ba9d6a8a0a722862677e-320.webp",
+          "width": 320
+        }
+      ]
+    },
+    "https://kniga.lv/_img/product/60/5/87/1721330767/w320_h386_cover_q70.webp": {
+      "sourceBytes": 30372,
+      "variants": [
+        {
+          "bytes": 34688,
+          "height": 386,
+          "src": "./assets/covers/optimized/89355b05c847574b0ad8-320.webp",
           "width": 320
         }
       ]
@@ -4454,6 +4967,17 @@
           "bytes": 26116,
           "height": 413,
           "src": "./assets/covers/optimized/157c7851e77852840721-320.webp",
+          "width": 320
+        }
+      ]
+    },
+    "https://kniga.lv/_img/product/77/4/86/1717521480/w320_h417_cover_q70.webp": {
+      "sourceBytes": 20810,
+      "variants": [
+        {
+          "bytes": 23804,
+          "height": 417,
+          "src": "./assets/covers/optimized/a4f454c0499d24c24093-320.webp",
           "width": 320
         }
       ]
@@ -4700,6 +5224,23 @@
         }
       ]
     },
+    "https://s1.livelib.ru/boocover/1002027039/o/dd0f/Mihail_Baranovskij__Ya_vospityvayu_papu.jpeg": {
+      "sourceBytes": 233361,
+      "variants": [
+        {
+          "bytes": 36512,
+          "height": 450,
+          "src": "./assets/covers/optimized/70f5664ed590440263e0-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 127114,
+          "height": 899,
+          "src": "./assets/covers/optimized/57d1cee70cd85c124afa-720.webp",
+          "width": 720
+        }
+      ]
+    },
     "https://simg.marwin.kz/media/catalog/product/cache/41deb699a7fea062a8915debbbb0442c/migrated/article/22062/15_tn3.jpg": {
       "sourceBytes": 60505,
       "variants": [
@@ -4765,6 +5306,23 @@
           "height": 950,
           "src": "./assets/covers/optimized/2c43e22e0dca6b80c93b-720.webp",
           "width": 720
+        }
+      ]
+    },
+    "https://static.mnogoknig.com/media/371617/de827dc8-d3c8-4020-af7c-c29f77eea224.jpg": {
+      "sourceBytes": 65524,
+      "variants": [
+        {
+          "bytes": 39858,
+          "height": 436,
+          "src": "./assets/covers/optimized/84dd20573432ca8263e2-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 76144,
+          "height": 700,
+          "src": "./assets/covers/optimized/a47eed4b942a2ffee5c1-578.webp",
+          "width": 578
         }
       ]
     },
@@ -4918,6 +5476,23 @@
           "height": 699,
           "src": "./assets/covers/optimized/3f51c0fdcf32b6132735-540.webp",
           "width": 540
+        }
+      ]
+    },
+    "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-05659f876eb7.jpg": {
+      "sourceBytes": 1403809,
+      "variants": [
+        {
+          "bytes": 55752,
+          "height": 528,
+          "src": "./assets/covers/optimized/a788f7c5030efcdece84-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 157584,
+          "height": 1000,
+          "src": "./assets/covers/optimized/3149edec125fc88b5e58-682.webp",
+          "width": 682
         }
       ]
     },
@@ -6484,6 +7059,23 @@
         }
       ]
     },
+    "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-56dd00940d5d.jpg": {
+      "sourceBytes": 134293,
+      "variants": [
+        {
+          "bytes": 29454,
+          "height": 645,
+          "src": "./assets/covers/optimized/565c0151a155cfba7924-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 45118,
+          "height": 927,
+          "src": "./assets/covers/optimized/22f9bfd41aade0172382-517.webp",
+          "width": 517
+        }
+      ]
+    },
     "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-571a8ac641a9.jpg": {
       "sourceBytes": 254157,
       "variants": [
@@ -6956,6 +7548,23 @@
           "bytes": 49956,
           "height": 966,
           "src": "./assets/covers/optimized/472f86da92481d16cdf8-720.webp",
+          "width": 720
+        }
+      ]
+    },
+    "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-6e9459c45a5d.jpg": {
+      "sourceBytes": 516990,
+      "variants": [
+        {
+          "bytes": 26244,
+          "height": 461,
+          "src": "./assets/covers/optimized/2122a1b82c581ec81e06-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 95560,
+          "height": 922,
+          "src": "./assets/covers/optimized/e8906b4b74a71a935536-720.webp",
           "width": 720
         }
       ]
@@ -7903,6 +8512,17 @@
           "height": 864,
           "src": "./assets/covers/optimized/162bfaf6baf3b780af9e-641.webp",
           "width": 641
+        }
+      ]
+    },
+    "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-a207e364645b.jpg": {
+      "sourceBytes": 11999,
+      "variants": [
+        {
+          "bytes": 12038,
+          "height": 340,
+          "src": "./assets/covers/optimized/2476402170ecce0ff1ce-220.webp",
+          "width": 220
         }
       ]
     },
@@ -8889,6 +9509,23 @@
           "height": 500,
           "src": "./assets/covers/optimized/204d7b137c9b5994deb6-467.webp",
           "width": 467
+        }
+      ]
+    },
+    "https://vlcbiblio.github.io/vlc-biblio-catalog/assets/covers/b-d2a79c601026.jpg": {
+      "sourceBytes": 302884,
+      "variants": [
+        {
+          "bytes": 73728,
+          "height": 519,
+          "src": "./assets/covers/optimized/3e487a0e1399360dfc3f-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 193954,
+          "height": 1038,
+          "src": "./assets/covers/optimized/c9ab9892c843c9c1d32e-720.webp",
+          "width": 720
         }
       ]
     },
@@ -18485,6 +19122,23 @@
           "height": 1046,
           "src": "./assets/covers/optimized/4d8f95356da1fa14061d-720.webp",
           "width": 720
+        }
+      ]
+    },
+    "https://www.mann-ivanov-ferber.ru/assets/images/covers/60/28960/1.50x-thumb.png": {
+      "sourceBytes": 663891,
+      "variants": [
+        {
+          "bytes": 24848,
+          "height": 523,
+          "src": "./assets/covers/optimized/5d3360f279bf865bd50a-360.webp",
+          "width": 360
+        },
+        {
+          "bytes": 51280,
+          "height": 896,
+          "src": "./assets/covers/optimized/72dc21e951db3f076a48-617.webp",
+          "width": 617
         }
       ]
     },
